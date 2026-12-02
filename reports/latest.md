@@ -1,5 +1,5 @@
 # 🧠 NIFTY EOD Smart Money & Directional Shift Intelligence
-**Date:** `2026-11-30` | **Market Close:** `30-Nov-2026 15:40:00` | **Weekly Expiry:** `01-Dec-2026` | **Monthly Expiry:** `29-Dec-2026`
+**Date:** `2026-12-02` | **Market Close:** `02-Dec-2026 13:40:09` | **Weekly Expiry:** `08-Dec-2026` | **Monthly Expiry:** `29-Dec-2026`
 
 > ### ⚖️ Neutral Consolidation: Option writers pinning price inside S1-R1 corridor.
 
@@ -7,33 +7,33 @@
 ![EOD Smart Money OI Intelligence Card](latest_oi_chart.png)
 
 ## 🎯 Institutional Playbook & Action Plan for Next Session
-**Market Regime:** `STRONG BEARISH EXPANSION` — *Heavy Call writing advancing lower. Bears dominating overhead supply.*
+**Market Regime:** `RANGEBOUND CONSOLIDATION` — *Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.*
 
 | Tactical Component | Strategy & Trade Trigger |
 | :--- | :--- |
-| 🟢 **Bullish Trigger** | **Break & 15-min sustain above 26,500 -> Triggers Call short covering towards 26,600** |
-| 🔴 **Bearish Trigger** | **Break & 15-min sustain below 25,800 -> Triggers Put writer panic unwinding towards 25,700** |
-| ⚖️ **Straddle Corridor** | **Range corridor: 25,800 - 26,500 (Expect mean reversion within this band until breakout occurs)** |
-| 🎯 **Expected Expiry Band** | **`25,923 - 26,377`** (ATM Straddle: `227.1` pts) |
-| 🛡️ **Major Support Floor (S1)** | **`25,800`** (Highest Put OI concentration) |
-| 🧱 **Major Resistance Wall (R1)** | **`26,500`** (Highest Call OI concentration) |
+| 🟢 **Bullish Trigger** | **Break & 15-min sustain above 26,000 -> Triggers Call short covering towards 26,100** |
+| 🔴 **Bearish Trigger** | **Break & 15-min sustain below 25,600 -> Triggers Put writer panic unwinding towards 25,500** |
+| ⚖️ **Straddle Corridor** | **Range corridor: 25,600 - 26,000 (Expect mean reversion within this band until breakout occurs)** |
+| 🎯 **Expected Expiry Band** | **`25,199 - 26,001`** (ATM Straddle: `401.4` pts) |
+| 🛡️ **Major Support Floor (S1)** | **`25,600`** (Highest Put OI concentration) |
+| 🧱 **Major Resistance Wall (R1)** | **`26,000`** (Highest Call OI concentration) |
 
 ### ⚡ Trapped Writers & Smart Money Footprint
-- **Risk Alert:** Writers comfortable between Support 25,800 and Resistance 26,500.
-- **Actionable ATM Battleground PCR (ATM ±10):** `0.71` *(Unpolluted by far OTM hedge skew)*
-- **Intraday Additions PCR (ATM ±10):** `-1.29` *(Where fresh margin was deployed today)*
-- **Full Chain PCR:** `1.27` *(Included for reference; contains far OTM wing hedges)*
+- **Risk Alert:** Writers comfortable between Support 25,600 and Resistance 26,000.
+- **Actionable ATM Battleground PCR (ATM ±10):** `1.02` *(Unpolluted by far OTM hedge skew)*
+- **Intraday Additions PCR (ATM ±10):** `0.46` *(Where fresh margin was deployed today)*
+- **Full Chain PCR:** `0.72` *(Included for reference; contains far OTM wing hedges)*
 
 ### 🔄 Day-over-Day Migration
-- Spot Close: 25,607.20 -> 26,150.55 (+543.35 pts, +2.12%)
-- Actionable ATM PCR: 0.70 -> 0.71 (+0.01)
-- Max Pain Drift: 25,700 -> 25,900 (+200 pts)
-- Range Migration: Support 25,800 (prev: 25,500) | Resistance 26,500 (prev: 26,000)
+- Spot Close: 26,150.55 -> 25,602.80 (-547.75 pts, -2.09%)
+- Actionable ATM PCR: 0.71 -> 1.02 (+0.31)
+- Max Pain Drift: 25,900 -> 25,700 (-200 pts)
+- Range Migration: Support 25,600 (prev: 25,800) | Resistance 26,000 (prev: 26,500)
 
 ### 🗓️ Tactical Weekly vs Structural Monthly Alignment
-- **Weekly Tactical View (01-Dec-2026):** `STRONG BEARISH EXPANSION` (ATM PCR: `0.71`)
-- **Monthly Structural View (29-Dec-2026):** `STRONG BEARISH EXPANSION` (ATM PCR: `0.62`)
-- **Alignment:** Weekly and Monthly trends are **congruent (STRONG BEARISH EXPANSION)**, reinforcing trend durability.
+- **Weekly Tactical View (08-Dec-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `1.02`)
+- **Monthly Structural View (29-Dec-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `1.13`)
+- **Alignment:** Weekly and Monthly trends are **congruent (RANGEBOUND CONSOLIDATION)**, reinforcing trend durability.
 
 
 ---
