@@ -1,5 +1,5 @@
 # 🧠 NIFTY EOD Smart Money & Directional Shift Intelligence
-**Date:** `2026-12-03` | **Market Close:** `03-Dec-2026 15:40:00` | **Weekly Expiry:** `08-Dec-2026` | **Monthly Expiry:** `29-Dec-2026`
+**Date:** `2026-12-04` | **Market Close:** `04-Dec-2026 15:40:00` | **Weekly Expiry:** `08-Dec-2026` | **Monthly Expiry:** `29-Dec-2026`
 
 > ### ⚖️ Neutral Consolidation: Option writers pinning price inside S1-R1 corridor.
 
@@ -12,27 +12,27 @@
 | Tactical Component | Strategy & Trade Trigger |
 | :--- | :--- |
 | 🟢 **Bullish Trigger** | **Break & 15-min sustain above 26,000 -> Triggers Call short covering towards 26,100** |
-| 🔴 **Bearish Trigger** | **Break & 15-min sustain below 25,300 -> Triggers Put writer panic unwinding towards 25,200** |
-| ⚖️ **Straddle Corridor** | **Range corridor: 25,300 - 26,000 (Expect mean reversion within this band until breakout occurs)** |
-| 🎯 **Expected Expiry Band** | **`25,306 - 25,994`** (ATM Straddle: `344.2` pts) |
-| 🛡️ **Major Support Floor (S1)** | **`25,300`** (Highest Put OI concentration) |
+| 🔴 **Bearish Trigger** | **Break & 15-min sustain below 25,500 -> Triggers Put writer panic unwinding towards 25,400** |
+| ⚖️ **Straddle Corridor** | **Range corridor: 25,500 - 26,000 (Expect mean reversion within this band until breakout occurs)** |
+| 🎯 **Expected Expiry Band** | **`25,419 - 25,981`** (ATM Straddle: `280.8` pts) |
+| 🛡️ **Major Support Floor (S1)** | **`25,500`** (Highest Put OI concentration) |
 | 🧱 **Major Resistance Wall (R1)** | **`26,000`** (Highest Call OI concentration) |
 
 ### ⚡ Trapped Writers & Smart Money Footprint
-- **Risk Alert:** Writers comfortable between Support 25,300 and Resistance 26,000.
-- **Actionable ATM Battleground PCR (ATM ±10):** `0.89` *(Unpolluted by far OTM hedge skew)*
-- **Intraday Additions PCR (ATM ±10):** `1.23` *(Where fresh margin was deployed today)*
-- **Full Chain PCR:** `0.75` *(Included for reference; contains far OTM wing hedges)*
+- **Risk Alert:** Writers comfortable between Support 25,500 and Resistance 26,000.
+- **Actionable ATM Battleground PCR (ATM ±10):** `0.99` *(Unpolluted by far OTM hedge skew)*
+- **Intraday Additions PCR (ATM ±10):** `2.33` *(Where fresh margin was deployed today)*
+- **Full Chain PCR:** `0.90` *(Included for reference; contains far OTM wing hedges)*
 
 ### 🔄 Day-over-Day Migration
-- Spot Close: 25,602.80 -> 25,648.50 (+45.70 pts, +0.18%)
-- Actionable ATM PCR: 1.02 -> 0.89 (-0.13)
+- Spot Close: 25,648.50 -> 25,698.90 (+50.40 pts, +0.20%)
+- Actionable ATM PCR: 0.89 -> 0.99 (+0.10)
 - Max Pain Drift: 25,700 -> 25,700 (+0 pts)
-- Range Migration: Support 25,300 (prev: 25,600) | Resistance 26,000 (prev: 26,000)
+- Range Migration: Support 25,500 (prev: 25,300) | Resistance 26,000 (prev: 26,000)
 
 ### 🗓️ Tactical Weekly vs Structural Monthly Alignment
-- **Weekly Tactical View (08-Dec-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `0.89`)
-- **Monthly Structural View (29-Dec-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `1.20`)
+- **Weekly Tactical View (08-Dec-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `0.99`)
+- **Monthly Structural View (29-Dec-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `1.13`)
 - **Alignment:** Weekly and Monthly trends are **congruent (RANGEBOUND CONSOLIDATION)**, reinforcing trend durability.
 
 
