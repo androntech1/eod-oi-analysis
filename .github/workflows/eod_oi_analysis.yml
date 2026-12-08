@@ -5,7 +5,9 @@ on:
   schedule:
     # 10:30 UTC = 16:00 IST (Mon-Fri after Indian Market Close)
     - cron: '30 10 * * 1-5'
-  workflow_dispatch: # Allows manual trigger from GitHub Actions UI
+
+  workflow_dispatch:
+    # Allows manual trigger from GitHub Actions UI
 
 permissions:
   contents: write
@@ -13,34 +15,43 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "eod-analysis"
+  group: eod-analysis
   cancel-in-progress: false
 
 jobs:
   analyze_and_publish:
     runs-on: ubuntu-latest
 
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
+      # 1. Checkout Repository
       - name: Checkout Repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
+      # 2. Set up Python
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: 'pip'
 
+      # 3. Install Dependencies
       - name: Install Dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      # 4. Run EOD OI Analysis
       - name: Run EOD OI Analysis
         run: |
           python main.py --symbol NIFTY
 
+      # 5. Commit and Push Updated EOD Data & Reports
       - name: Commit and Push Updated EOD Data & Reports
         env:
           BRANCH_NAME: ${{ github.ref_name }}
@@ -52,27 +63,52 @@ jobs:
 
           if git diff --staged --quiet; then
             echo "No changes to commit."
-          else
-            git commit -m "chore(eod): automated EOD OI analysis for $(date +'%Y-%m-%d') [skip ci]"
+            exit 0
+          fi
+
+          git commit -m "chore(eod): automated EOD OI analysis for $(date +'%Y-%m-%d') [skip ci]"
+
+          echo "Target branch: $BRANCH_NAME"
+          echo "Starting push with retry mechanism..."
+
+          PUSHED=false
+
+          for attempt in 1 2 3; do
+            echo "Push attempt: $attempt"
 
             # Fetch latest remote changes
             git fetch origin "$BRANCH_NAME"
 
-            # Rebase our generated-data commit on top of remote changes
+            # Rebase generated commit on latest remote branch
             git rebase "origin/$BRANCH_NAME"
 
             # Push updated branch
-            git push origin "HEAD:refs/heads/$BRANCH_NAME"
+            if git push origin "HEAD:refs/heads/$BRANCH_NAME"; then
+              echo "Successfully pushed generated EOD reports."
+              PUSHED=true
+              break
+            fi
+
+            echo "Push failed. Fetching latest changes before retry..."
+            sleep 2
+          done
+
+          if [ "$PUSHED" != "true" ]; then
+            echo "ERROR: Unable to push after 3 attempts."
+            exit 1
           fi
 
+      # 6. Setup GitHub Pages
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5
 
+      # 7. Upload GitHub Pages Artifact
       - name: Upload GitHub Pages Artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: './docs'
 
+      # 8. Deploy to GitHub Pages
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
