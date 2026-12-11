@@ -815,6 +815,22 @@
       "resistance_1": 26000.0,
       "monthly_atm_pcr": 1.06,
       "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+    },
+    {
+      "date": "2026-12-11",
+      "timestamp": "11-Dec-2026 09:14:03",
+      "underlying_price": 25590.35,
+      "active_weekly_expiry": "15-Dec-2026",
+      "active_monthly_expiry": "29-Dec-2026",
+      "atm_pcr_oi": 1.13,
+      "atm_pcr_chg_oi": 0.28,
+      "full_chain_pcr_oi": 0.61,
+      "max_pain": 25850.0,
+      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
+      "support_1": 25200.0,
+      "resistance_1": 26000.0,
+      "monthly_atm_pcr": 1.25,
+      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
     }
   ]
 }
