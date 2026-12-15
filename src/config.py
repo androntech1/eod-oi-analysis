@@ -13,11 +13,8 @@ DOCS_DIR = BASE_DIR / "docs"
 for path in [SNAPSHOT_DIR, REPORTS_DIR, DOCS_DIR]:
     path.mkdir(parents=True, exist_ok=True)
 
-# NSE Endpoints
-NSE_BASE_URL = "https://www.nseindia.com"
-NSE_OPTION_CHAIN_URL = "https://www.nseindia.com/option-chain"
-NSE_CONTRACT_INFO_API = "https://www.nseindia.com/api/option-chain-contract-info?symbol={symbol}"
-NSE_OPTION_CHAIN_V3_API = "https://www.nseindia.com/api/option-chain-v3?type={symbol_type}&symbol={symbol}&expiry={expiry}"
+# NSE's official end-of-day F&O file (one zip per trading day)
+BHAVCOPY_URL = "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_{ymd}_F_0000.csv.zip"
 
 # Symbols mapping & strike steps
 SYMBOLS_CONFIG = {
@@ -39,34 +36,6 @@ SYMBOLS_CONFIG = {
         "lot_size": 25,
         "display_name": "NIFTY FINANCIAL SERVICES"
     }
-}
-
-# Request Headers to mimic Chrome desktop
-BROWSER_HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Sec-Ch-Ua": '"Not(A:Brand";v="99", "Google Chrome";v="133", "Chromium";v="133"',
-    "Sec-Ch-Ua-Mobile": "?0",
-    "Sec-Ch-Ua-Platform": '"Windows"',
-    "Sec-Fetch-Dest": "document",
-    "Sec-Fetch-Mode": "navigate",
-    "Sec-Fetch-Site": "none",
-    "Sec-Fetch-User": "?1",
-    "Upgrade-Insecure-Requests": "1"
-}
-
-API_HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Referer": NSE_OPTION_CHAIN_URL,
-    "Sec-Ch-Ua": '"Not(A:Brand";v="99", "Google Chrome";v="133", "Chromium";v="133"',
-    "Sec-Ch-Ua-Mobile": "?0",
-    "Sec-Ch-Ua-Platform": '"Windows"',
-    "Sec-Fetch-Dest": "empty",
-    "Sec-Fetch-Mode": "cors",
-    "Sec-Fetch-Site": "same-origin"
 }
 
 # Analysis Settings

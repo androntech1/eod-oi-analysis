@@ -1,5 +1,6 @@
 """Self-contained verification test for EOD OI Analysis pipeline."""
 import sys
+from datetime import date
 from pathlib import Path
 
 # Add project root to sys.path
@@ -7,6 +8,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE_DIR))
 
 from src.analyzer import OIAnalyzer
+from src.fetcher import build_bundle
 from src.storage import StorageManager
 from src.config import SNAPSHOT_DIR
 
@@ -48,6 +50,18 @@ def test_pipeline():
     shift = analyzer.detect_market_shift(curr_summary, prev_summary)
     assert shift["shift_status"] == "BULLISH_REVERSAL", f"Expected BULLISH_REVERSAL, got {shift['shift_status']}"
     assert shift["pcr_delta"] == 0.5
+
+    # Bhavcopy -> chain: units become contracts, and expiry day advances to the next weekly
+    def row(expiry, kind, oi):
+        return {"TckrSymb": "NIFTY", "OptnTp": kind, "UndrlygPric": "22700", "NewBrdLotQty": "65", "XpryDt": expiry,
+                "StrkPric": "22700", "OpnIntrst": str(oi * 65), "ChngInOpnIntrst": "-65", "TtlTradgVol": "9",
+                "LastPric": "0", "ClsPric": "50", "PrvsClsgPric": "60"}
+    rows = [row(e, k, 10) for e in ("2026-12-08", "2026-12-15", "2026-12-29", "2027-01-26") for k in ("CE", "PE")]
+    bundle = build_bundle(rows + [{"TckrSymb": "BANKNIFTY", "OptnTp": "CE"}], "NIFTY", date(2026, 12, 8))
+    exp = bundle["classified_expiries"]
+    assert (exp["active_weekly"], exp["active_monthly"], exp["is_expiry_day"]) == ("15-Dec-2026", "29-Dec-2026", True), exp
+    leg = bundle["option_chains"]["15-Dec-2026"]["filtered"]["data"][0]["CE"]
+    assert (leg["openInterest"], leg["changeinOpenInterest"], leg["lastPrice"], leg["change"]) == (10, -1, 50, -10), leg
 
     # 3. Test Storage Manager snapshot persistence
     storage = StorageManager()

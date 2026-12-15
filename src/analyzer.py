@@ -52,8 +52,6 @@ class OIAnalyzer:
             pe_ltp = float(pe.get("lastPrice", 0) or 0)
             ce_chg = float(ce.get("change", 0) or 0)
             pe_chg = float(pe.get("change", 0) or 0)
-            ce_iv = float(ce.get("impliedVolatility", 0) or 0)
-            pe_iv = float(pe.get("impliedVolatility", 0) or 0)
 
             tot_ce_oi += ce_oi
             tot_pe_oi += pe_oi
@@ -77,14 +75,12 @@ class OIAnalyzer:
                 "ce_vol": ce_vol,
                 "ce_ltp": ce_ltp,
                 "ce_chg": ce_chg,
-                "ce_iv": ce_iv,
                 "ce_buildup": ce_buildup,
                 "pe_oi": pe_oi,
                 "pe_chg_oi": pe_chg_oi,
                 "pe_vol": pe_vol,
                 "pe_ltp": pe_ltp,
                 "pe_chg": pe_chg,
-                "pe_iv": pe_iv,
                 "pe_buildup": pe_buildup
             })
 

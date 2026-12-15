@@ -1,13 +1,12 @@
 {
   "symbol": "NIFTY",
   "date": "2026-10-23",
-  "fetch_timestamp": "2026-10-23T15:22:40.886897",
   "is_expiry_day": false,
   "expired_today": null,
   "weekly_analysis": {
     "symbol": "NIFTY",
     "expiry": "27-Oct-2026",
-    "timestamp": "23-Oct-2026 15:40:00",
+    "timestamp": "23-Oct-2026 15:30:00",
     "underlying_price": 22600.0,
     "atm_strike": 22600,
     "max_pain": 22700.0,
@@ -86,14 +85,12 @@
         "ce_vol": 12695,
         "ce_ltp": 514.35,
         "ce_chg": -109.7,
-        "ce_iv": 0.0,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 61649.0,
         "pe_chg_oi": -8041.0,
         "pe_vol": 2004441,
         "pe_ltp": 17.75,
         "pe_chg": 2.85,
-        "pe_iv": 17.09,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -103,14 +100,12 @@
         "ce_vol": 6841,
         "ce_ltp": 466.15,
         "ce_chg": -112.55,
-        "ce_iv": 0.0,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 27163.0,
         "pe_chg_oi": -16649.0,
         "pe_vol": 1584576,
         "pe_ltp": 22.0,
         "pe_chg": 4.2,
-        "pe_iv": 16.84,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -120,14 +115,12 @@
         "ce_vol": 86052,
         "ce_ltp": 421.25,
         "ce_chg": -108.45,
-        "ce_iv": 0.0,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 97299.0,
         "pe_chg_oi": -3966.0,
         "pe_vol": 3658784,
         "pe_ltp": 28.0,
         "pe_chg": 6.1,
-        "pe_iv": 16.76,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -137,14 +130,12 @@
         "ce_vol": 51697,
         "ce_ltp": 380.65,
         "ce_chg": -108.0,
-        "ce_iv": 10.28,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 36916.0,
         "pe_chg_oi": 6480.0,
         "pe_vol": 2052061,
         "pe_ltp": 33.7,
         "pe_chg": 6.7,
-        "pe_iv": 16.39,
         "pe_buildup": "Put Buying (Hedging)"
       },
       {
@@ -154,14 +145,12 @@
         "ce_vol": 288959,
         "ce_ltp": 335.45,
         "ce_chg": -106.7,
-        "ce_iv": 10.54,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 93877.0,
         "pe_chg_oi": 2634.0,
         "pe_vol": 4416337,
         "pe_ltp": 41.85,
         "pe_chg": 9.0,
-        "pe_iv": 16.23,
         "pe_buildup": "Put Buying (Hedging)"
       },
       {
@@ -171,14 +160,12 @@
         "ce_vol": 288064,
         "ce_ltp": 297.55,
         "ce_chg": -103.35,
-        "ce_iv": 11.71,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 39535.0,
         "pe_chg_oi": 6137.0,
         "pe_vol": 3321318,
         "pe_ltp": 51.3,
         "pe_chg": 10.85,
-        "pe_iv": 16.03,
         "pe_buildup": "Put Buying (Hedging)"
       },
       {
@@ -188,14 +175,12 @@
         "ce_vol": 1651864,
         "ce_ltp": 254.25,
         "ce_chg": -106.0,
-        "ce_iv": 11.32,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 119815.0,
         "pe_chg_oi": 33173.0,
         "pe_vol": 7059514,
         "pe_ltp": 64.15,
         "pe_chg": 15.2,
-        "pe_iv": 16.03,
         "pe_buildup": "Put Buying (Hedging)"
       },
       {
@@ -205,14 +190,12 @@
         "ce_vol": 1744480,
         "ce_ltp": 224.85,
         "ce_chg": -95.6,
-        "ce_iv": 12.5,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 53291.0,
         "pe_chg_oi": 22374.0,
         "pe_vol": 4956300,
         "pe_ltp": 76.2,
         "pe_chg": 16.9,
-        "pe_iv": 15.67,
         "pe_buildup": "Put Buying (Hedging)"
       },
       {
@@ -222,14 +205,12 @@
         "ce_vol": 4411314,
         "ce_ltp": 190.0,
         "ce_chg": -91.05,
-        "ce_iv": 12.46,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 185491.0,
         "pe_chg_oi": 43105.0,
         "pe_vol": 9111326,
         "pe_ltp": 95.0,
         "pe_chg": 22.95,
-        "pe_iv": 15.84,
         "pe_buildup": "Put Buying (Hedging)"
       },
       {
@@ -239,14 +220,12 @@
         "ce_vol": 2589637,
         "ce_ltp": 157.0,
         "ce_chg": -87.15,
-        "ce_iv": 12.29,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 38924.0,
         "pe_chg_oi": -10092.0,
         "pe_vol": 3776844,
         "pe_ltp": 115.05,
         "pe_chg": 28.5,
-        "pe_iv": 15.86,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -256,14 +235,12 @@
         "ce_vol": 3995812,
         "ce_ltp": 132.45,
         "ce_chg": -80.35,
-        "ce_iv": 12.69,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 96240.0,
         "pe_chg_oi": -35695.0,
         "pe_vol": 4511492,
         "pe_ltp": 137.65,
         "pe_chg": 34.7,
-        "pe_iv": 15.87,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -273,14 +250,12 @@
         "ce_vol": 2448881,
         "ce_ltp": 110.9,
         "ce_chg": -71.25,
-        "ce_iv": 13.03,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 23787.0,
         "pe_chg_oi": -32446.0,
         "pe_vol": 2112771,
         "pe_ltp": 167.2,
         "pe_chg": 44.35,
-        "pe_iv": 16.34,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -290,14 +265,12 @@
         "ce_vol": 4970835,
         "ce_ltp": 88.8,
         "ce_chg": -66.4,
-        "ce_iv": 12.98,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 78684.0,
         "pe_chg_oi": -34651.0,
         "pe_vol": 3473424,
         "pe_ltp": 190.15,
         "pe_chg": 45.2,
-        "pe_iv": 15.82,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -307,14 +280,12 @@
         "ce_vol": 3070081,
         "ce_ltp": 70.95,
         "ce_chg": -59.35,
-        "ce_iv": 13.05,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 22466.0,
         "pe_chg_oi": -10590.0,
         "pe_vol": 1558036,
         "pe_ltp": 228.0,
         "pe_chg": 58.55,
-        "pe_iv": 16.65,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -324,14 +295,12 @@
         "ce_vol": 5271868,
         "ce_ltp": 58.45,
         "ce_chg": -49.0,
-        "ce_iv": 13.43,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 66750.0,
         "pe_chg_oi": 6887.0,
         "pe_vol": 1530803,
         "pe_ltp": 262.0,
         "pe_chg": 65.15,
-        "pe_iv": 16.83,
         "pe_buildup": "Put Buying (Hedging)"
       },
       {
@@ -341,14 +310,12 @@
         "ce_vol": 2150734,
         "ce_ltp": 45.2,
         "ce_chg": -43.55,
-        "ce_iv": 13.42,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 9690.0,
         "pe_chg_oi": -3456.0,
         "pe_vol": 372846,
         "pe_ltp": 301.0,
         "pe_chg": 73.65,
-        "pe_iv": 17.36,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -358,14 +325,12 @@
         "ce_vol": 3389306,
         "ce_ltp": 37.45,
         "ce_chg": -35.1,
-        "ce_iv": 13.87,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 43968.0,
         "pe_chg_oi": -1918.0,
         "pe_vol": 335066,
         "pe_ltp": 339.85,
         "pe_chg": 79.05,
-        "pe_iv": 17.67,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -375,14 +340,12 @@
         "ce_vol": 1716210,
         "ce_ltp": 29.95,
         "ce_chg": -29.0,
-        "ce_iv": 14.13,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 9309.0,
         "pe_chg_oi": -1745.0,
         "pe_vol": 74117,
         "pe_ltp": 381.5,
         "pe_chg": 84.55,
-        "pe_iv": 18.15,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -392,14 +355,12 @@
         "ce_vol": 4812390,
         "ce_ltp": 23.5,
         "ce_chg": -24.1,
-        "ce_iv": 14.31,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 63593.0,
         "pe_chg_oi": -4376.0,
         "pe_vol": 254310,
         "pe_ltp": 428.0,
         "pe_chg": 91.5,
-        "pe_iv": 19.18,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -409,14 +370,12 @@
         "ce_vol": 1427243,
         "ce_ltp": 18.65,
         "ce_chg": -19.95,
-        "ce_iv": 14.56,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 7648.0,
         "pe_chg_oi": -1837.0,
         "pe_vol": 19936,
         "pe_ltp": 473.0,
         "pe_chg": 94.1,
-        "pe_iv": 19.9,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -426,14 +385,12 @@
         "ce_vol": 2201450,
         "ce_ltp": 15.4,
         "ce_chg": -15.4,
-        "ce_iv": 14.97,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 21237.0,
         "pe_chg_oi": -4272.0,
         "pe_vol": 35642,
         "pe_ltp": 519.3,
         "pe_chg": 100.25,
-        "pe_iv": 20.71,
         "pe_buildup": "Put Short Covering"
       }
     ],
@@ -442,7 +399,7 @@
   "monthly_analysis": {
     "symbol": "NIFTY",
     "expiry": "27-Oct-2026",
-    "timestamp": "23-Oct-2026 15:40:00",
+    "timestamp": "23-Oct-2026 15:30:00",
     "underlying_price": 22600.0,
     "atm_strike": 22600,
     "max_pain": 22700.0,
@@ -521,14 +478,12 @@
         "ce_vol": 12695,
         "ce_ltp": 514.35,
         "ce_chg": -109.7,
-        "ce_iv": 0.0,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 61649.0,
         "pe_chg_oi": -8041.0,
         "pe_vol": 2004441,
         "pe_ltp": 17.75,
         "pe_chg": 2.85,
-        "pe_iv": 17.09,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -538,14 +493,12 @@
         "ce_vol": 6841,
         "ce_ltp": 466.15,
         "ce_chg": -112.55,
-        "ce_iv": 0.0,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 27163.0,
         "pe_chg_oi": -16649.0,
         "pe_vol": 1584576,
         "pe_ltp": 22.0,
         "pe_chg": 4.2,
-        "pe_iv": 16.84,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -555,14 +508,12 @@
         "ce_vol": 86052,
         "ce_ltp": 421.25,
         "ce_chg": -108.45,
-        "ce_iv": 0.0,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 97299.0,
         "pe_chg_oi": -3966.0,
         "pe_vol": 3658784,
         "pe_ltp": 28.0,
         "pe_chg": 6.1,
-        "pe_iv": 16.76,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -572,14 +523,12 @@
         "ce_vol": 51697,
         "ce_ltp": 380.65,
         "ce_chg": -108.0,
-        "ce_iv": 10.28,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 36916.0,
         "pe_chg_oi": 6480.0,
         "pe_vol": 2052061,
         "pe_ltp": 33.7,
         "pe_chg": 6.7,
-        "pe_iv": 16.39,
         "pe_buildup": "Put Buying (Hedging)"
       },
       {
@@ -589,14 +538,12 @@
         "ce_vol": 288959,
         "ce_ltp": 335.45,
         "ce_chg": -106.7,
-        "ce_iv": 10.54,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 93877.0,
         "pe_chg_oi": 2634.0,
         "pe_vol": 4416337,
         "pe_ltp": 41.85,
         "pe_chg": 9.0,
-        "pe_iv": 16.23,
         "pe_buildup": "Put Buying (Hedging)"
       },
       {
@@ -606,14 +553,12 @@
         "ce_vol": 288064,
         "ce_ltp": 297.55,
         "ce_chg": -103.35,
-        "ce_iv": 11.71,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 39535.0,
         "pe_chg_oi": 6137.0,
         "pe_vol": 3321318,
         "pe_ltp": 51.3,
         "pe_chg": 10.85,
-        "pe_iv": 16.03,
         "pe_buildup": "Put Buying (Hedging)"
       },
       {
@@ -623,14 +568,12 @@
         "ce_vol": 1651864,
         "ce_ltp": 254.25,
         "ce_chg": -106.0,
-        "ce_iv": 11.32,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 119815.0,
         "pe_chg_oi": 33173.0,
         "pe_vol": 7059514,
         "pe_ltp": 64.15,
         "pe_chg": 15.2,
-        "pe_iv": 16.03,
         "pe_buildup": "Put Buying (Hedging)"
       },
       {
@@ -640,14 +583,12 @@
         "ce_vol": 1744480,
         "ce_ltp": 224.85,
         "ce_chg": -95.6,
-        "ce_iv": 12.5,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 53291.0,
         "pe_chg_oi": 22374.0,
         "pe_vol": 4956300,
         "pe_ltp": 76.2,
         "pe_chg": 16.9,
-        "pe_iv": 15.67,
         "pe_buildup": "Put Buying (Hedging)"
       },
       {
@@ -657,14 +598,12 @@
         "ce_vol": 4411314,
         "ce_ltp": 190.0,
         "ce_chg": -91.05,
-        "ce_iv": 12.46,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 185491.0,
         "pe_chg_oi": 43105.0,
         "pe_vol": 9111326,
         "pe_ltp": 95.0,
         "pe_chg": 22.95,
-        "pe_iv": 15.84,
         "pe_buildup": "Put Buying (Hedging)"
       },
       {
@@ -674,14 +613,12 @@
         "ce_vol": 2589637,
         "ce_ltp": 157.0,
         "ce_chg": -87.15,
-        "ce_iv": 12.29,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 38924.0,
         "pe_chg_oi": -10092.0,
         "pe_vol": 3776844,
         "pe_ltp": 115.05,
         "pe_chg": 28.5,
-        "pe_iv": 15.86,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -691,14 +628,12 @@
         "ce_vol": 3995812,
         "ce_ltp": 132.45,
         "ce_chg": -80.35,
-        "ce_iv": 12.69,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 96240.0,
         "pe_chg_oi": -35695.0,
         "pe_vol": 4511492,
         "pe_ltp": 137.65,
         "pe_chg": 34.7,
-        "pe_iv": 15.87,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -708,14 +643,12 @@
         "ce_vol": 2448881,
         "ce_ltp": 110.9,
         "ce_chg": -71.25,
-        "ce_iv": 13.03,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 23787.0,
         "pe_chg_oi": -32446.0,
         "pe_vol": 2112771,
         "pe_ltp": 167.2,
         "pe_chg": 44.35,
-        "pe_iv": 16.34,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -725,14 +658,12 @@
         "ce_vol": 4970835,
         "ce_ltp": 88.8,
         "ce_chg": -66.4,
-        "ce_iv": 12.98,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 78684.0,
         "pe_chg_oi": -34651.0,
         "pe_vol": 3473424,
         "pe_ltp": 190.15,
         "pe_chg": 45.2,
-        "pe_iv": 15.82,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -742,14 +673,12 @@
         "ce_vol": 3070081,
         "ce_ltp": 70.95,
         "ce_chg": -59.35,
-        "ce_iv": 13.05,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 22466.0,
         "pe_chg_oi": -10590.0,
         "pe_vol": 1558036,
         "pe_ltp": 228.0,
         "pe_chg": 58.55,
-        "pe_iv": 16.65,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -759,14 +688,12 @@
         "ce_vol": 5271868,
         "ce_ltp": 58.45,
         "ce_chg": -49.0,
-        "ce_iv": 13.43,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 66750.0,
         "pe_chg_oi": 6887.0,
         "pe_vol": 1530803,
         "pe_ltp": 262.0,
         "pe_chg": 65.15,
-        "pe_iv": 16.83,
         "pe_buildup": "Put Buying (Hedging)"
       },
       {
@@ -776,14 +703,12 @@
         "ce_vol": 2150734,
         "ce_ltp": 45.2,
         "ce_chg": -43.55,
-        "ce_iv": 13.42,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 9690.0,
         "pe_chg_oi": -3456.0,
         "pe_vol": 372846,
         "pe_ltp": 301.0,
         "pe_chg": 73.65,
-        "pe_iv": 17.36,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -793,14 +718,12 @@
         "ce_vol": 3389306,
         "ce_ltp": 37.45,
         "ce_chg": -35.1,
-        "ce_iv": 13.87,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 43968.0,
         "pe_chg_oi": -1918.0,
         "pe_vol": 335066,
         "pe_ltp": 339.85,
         "pe_chg": 79.05,
-        "pe_iv": 17.67,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -810,14 +733,12 @@
         "ce_vol": 1716210,
         "ce_ltp": 29.95,
         "ce_chg": -29.0,
-        "ce_iv": 14.13,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 9309.0,
         "pe_chg_oi": -1745.0,
         "pe_vol": 74117,
         "pe_ltp": 381.5,
         "pe_chg": 84.55,
-        "pe_iv": 18.15,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -827,14 +748,12 @@
         "ce_vol": 4812390,
         "ce_ltp": 23.5,
         "ce_chg": -24.1,
-        "ce_iv": 14.31,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 63593.0,
         "pe_chg_oi": -4376.0,
         "pe_vol": 254310,
         "pe_ltp": 428.0,
         "pe_chg": 91.5,
-        "pe_iv": 19.18,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -844,14 +763,12 @@
         "ce_vol": 1427243,
         "ce_ltp": 18.65,
         "ce_chg": -19.95,
-        "ce_iv": 14.56,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 7648.0,
         "pe_chg_oi": -1837.0,
         "pe_vol": 19936,
         "pe_ltp": 473.0,
         "pe_chg": 94.1,
-        "pe_iv": 19.9,
         "pe_buildup": "Put Short Covering"
       },
       {
@@ -861,14 +778,12 @@
         "ce_vol": 2201450,
         "ce_ltp": 15.4,
         "ce_chg": -15.4,
-        "ce_iv": 14.97,
         "ce_buildup": "Short Buildup (Call Writing)",
         "pe_oi": 21237.0,
         "pe_chg_oi": -4272.0,
         "pe_vol": 35642,
         "pe_ltp": 519.3,
         "pe_chg": 100.25,
-        "pe_iv": 20.71,
         "pe_buildup": "Put Short Covering"
       }
     ],

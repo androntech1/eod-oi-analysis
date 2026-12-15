@@ -1,13 +1,12 @@
 {
   "symbol": "NIFTY",
   "date": "2026-11-25",
-  "fetch_timestamp": "2026-11-25T20:03:55.017656",
   "is_expiry_day": false,
   "expired_today": null,
   "weekly_analysis": {
     "symbol": "NIFTY",
     "expiry": "01-Dec-2026",
-    "timestamp": "25-Nov-2026 15:40:00",
+    "timestamp": "25-Nov-2026 15:30:00",
     "underlying_price": 25819.25,
     "atm_strike": 25800,
     "max_pain": 25700.0,
@@ -86,14 +85,12 @@
         "ce_vol": 37200,
         "ce_ltp": 576.6,
         "ce_chg": 287.4,
-        "ce_iv": 14.71,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 57246.0,
         "pe_chg_oi": 27386.0,
         "pe_vol": 1087578,
         "pe_ltp": 49.7,
         "pe_chg": -167.1,
-        "pe_iv": 17.19,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -103,14 +100,12 @@
         "ce_vol": 29000,
         "ce_ltp": 535.2,
         "ce_chg": 271.65,
-        "ce_iv": 14.89,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 20087.0,
         "pe_chg_oi": 3629.0,
         "pe_vol": 593916,
         "pe_ltp": 58.5,
         "pe_chg": -184.4,
-        "pe_iv": 17.16,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -120,14 +115,12 @@
         "ce_vol": 87160,
         "ce_ltp": 493.5,
         "ce_chg": 254.1,
-        "ce_iv": 14.86,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 67662.0,
         "pe_chg_oi": 27809.0,
         "pe_vol": 1287478,
         "pe_ltp": 68.25,
         "pe_chg": -197.9,
-        "pe_iv": 17.11,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -137,14 +130,12 @@
         "ce_vol": 44217,
         "ce_ltp": 452.65,
         "ce_chg": 235.8,
-        "ce_iv": 14.78,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 19779.0,
         "pe_chg_oi": 12136.0,
         "pe_vol": 567859,
         "pe_ltp": 80.3,
         "pe_chg": -214.8,
-        "pe_iv": 17.17,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -154,14 +145,12 @@
         "ce_vol": 335476,
         "ce_ltp": 415.1,
         "ce_chg": 218.6,
-        "ce_iv": 14.89,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 104689.0,
         "pe_chg_oi": 47676.0,
         "pe_vol": 1972163,
         "pe_ltp": 91.75,
         "pe_chg": -231.85,
-        "pe_iv": 17.03,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -171,14 +160,12 @@
         "ce_vol": 99511,
         "ce_ltp": 378.85,
         "ce_chg": 201.05,
-        "ce_iv": 14.96,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 11774.0,
         "pe_chg_oi": 6653.0,
         "pe_vol": 627218,
         "pe_ltp": 106.95,
         "pe_chg": -249.15,
-        "pe_iv": 17.1,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -188,14 +175,12 @@
         "ce_vol": 517995,
         "ce_ltp": 347.5,
         "ce_chg": 188.2,
-        "ce_iv": 15.3,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 53070.0,
         "pe_chg_oi": 28573.0,
         "pe_vol": 1524030,
         "pe_ltp": 122.9,
         "pe_chg": -265.15,
-        "pe_iv": 17.1,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -205,14 +190,12 @@
         "ce_vol": 458999,
         "ce_ltp": 313.65,
         "ce_chg": 170.9,
-        "ce_iv": 15.25,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 18542.0,
         "pe_chg_oi": 14638.0,
         "pe_vol": 1025151,
         "pe_ltp": 141.0,
         "pe_chg": -278.0,
-        "pe_iv": 17.15,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -222,14 +205,12 @@
         "ce_vol": 1832531,
         "ce_ltp": 285.25,
         "ce_chg": 157.1,
-        "ce_iv": 15.49,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 65960.0,
         "pe_chg_oi": 44460.0,
         "pe_vol": 2768809,
         "pe_ltp": 159.75,
         "pe_chg": -295.85,
-        "pe_iv": 17.11,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -239,14 +220,12 @@
         "ce_vol": 1575507,
         "ce_ltp": 257.2,
         "ce_chg": 142.65,
-        "ce_iv": 15.6,
         "ce_buildup": "Long Buildup",
         "pe_oi": 26226.0,
         "pe_chg_oi": 22673.0,
         "pe_vol": 1586046,
         "pe_ltp": 181.8,
         "pe_chg": -307.8,
-        "pe_iv": 17.19,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -256,14 +235,12 @@
         "ce_vol": 2557428,
         "ce_ltp": 230.9,
         "ce_chg": 129.8,
-        "ce_iv": 15.69,
         "ce_buildup": "Long Buildup",
         "pe_oi": 67605.0,
         "pe_chg_oi": 42810.0,
         "pe_vol": 2099741,
         "pe_ltp": 205.1,
         "pe_chg": -322.85,
-        "pe_iv": 17.24,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -273,14 +250,12 @@
         "ce_vol": 1174117,
         "ce_ltp": 206.15,
         "ce_chg": 116.0,
-        "ce_iv": 15.75,
         "ce_buildup": "Long Buildup",
         "pe_oi": 14124.0,
         "pe_chg_oi": 12376.0,
         "pe_vol": 681078,
         "pe_ltp": 230.5,
         "pe_chg": -333.9,
-        "pe_iv": 17.31,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -290,14 +265,12 @@
         "ce_vol": 1938941,
         "ce_ltp": 182.45,
         "ce_chg": 102.2,
-        "ce_iv": 15.75,
         "ce_buildup": "Long Buildup",
         "pe_oi": 27448.0,
         "pe_chg_oi": 20591.0,
         "pe_vol": 1070041,
         "pe_ltp": 257.1,
         "pe_chg": -352.05,
-        "pe_iv": 17.34,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -307,14 +280,12 @@
         "ce_vol": 1058332,
         "ce_ltp": 160.55,
         "ce_chg": 89.5,
-        "ce_iv": 15.74,
         "ce_buildup": "Long Buildup",
         "pe_oi": 7057.0,
         "pe_chg_oi": 6391.0,
         "pe_vol": 327288,
         "pe_ltp": 287.2,
         "pe_chg": -362.9,
-        "pe_iv": 17.51,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -324,14 +295,12 @@
         "ce_vol": 3058958,
         "ce_ltp": 142.9,
         "ce_chg": 80.75,
-        "ce_iv": 15.92,
         "ce_buildup": "Long Buildup",
         "pe_oi": 37349.0,
         "pe_chg_oi": 13840.0,
         "pe_vol": 586358,
         "pe_ltp": 318.0,
         "pe_chg": -370.35,
-        "pe_iv": 17.6,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -341,14 +310,12 @@
         "ce_vol": 697804,
         "ce_ltp": 124.85,
         "ce_chg": 69.9,
-        "ce_iv": 15.93,
         "ce_buildup": "Long Buildup",
         "pe_oi": 2267.0,
         "pe_chg_oi": 1942.0,
         "pe_vol": 53647,
         "pe_ltp": 349.45,
         "pe_chg": -377.15,
-        "pe_iv": 17.63,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -358,14 +325,12 @@
         "ce_vol": 1206343,
         "ce_ltp": 109.85,
         "ce_chg": 61.75,
-        "ce_iv": 16.05,
         "ce_buildup": "Long Buildup",
         "pe_oi": 5454.0,
         "pe_chg_oi": 3564.0,
         "pe_vol": 81850,
         "pe_ltp": 383.2,
         "pe_chg": -391.7,
-        "pe_iv": 17.71,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -375,14 +340,12 @@
         "ce_vol": 732666,
         "ce_ltp": 94.75,
         "ce_chg": 52.05,
-        "ce_iv": 16.03,
         "ce_buildup": "Long Buildup",
         "pe_oi": 1460.0,
         "pe_chg_oi": 1006.0,
         "pe_vol": 19284,
         "pe_ltp": 416.9,
         "pe_chg": -394.1,
-        "pe_iv": 17.66,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -392,14 +355,12 @@
         "ce_vol": 1620251,
         "ce_ltp": 81.7,
         "ce_chg": 44.65,
-        "ce_iv": 16.05,
         "ce_buildup": "Long Buildup",
         "pe_oi": 6109.0,
         "pe_chg_oi": 102.0,
         "pe_vol": 48648,
         "pe_ltp": 453.5,
         "pe_chg": -403.45,
-        "pe_iv": 17.74,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -409,14 +370,12 @@
         "ce_vol": 634162,
         "ce_ltp": 70.85,
         "ce_chg": 37.85,
-        "ce_iv": 16.15,
         "ce_buildup": "Long Buildup",
         "pe_oi": 1137.0,
         "pe_chg_oi": 1035.0,
         "pe_vol": 7223,
         "pe_ltp": 496.2,
         "pe_chg": -411.95,
-        "pe_iv": 18.27,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -426,14 +385,12 @@
         "ce_vol": 1106368,
         "ce_ltp": 60.95,
         "ce_chg": 32.2,
-        "ce_iv": 16.22,
         "ce_buildup": "Long Buildup",
         "pe_oi": 13830.0,
         "pe_chg_oi": 908.0,
         "pe_vol": 15095,
         "pe_ltp": 535.0,
         "pe_chg": -411.4,
-        "pe_iv": 18.34,
         "pe_buildup": "Put Writing (Support Creation)"
       }
     ],
@@ -442,7 +399,7 @@
   "monthly_analysis": {
     "symbol": "NIFTY",
     "expiry": "29-Dec-2026",
-    "timestamp": "25-Nov-2026 15:40:00",
+    "timestamp": "25-Nov-2026 15:30:00",
     "underlying_price": 25819.25,
     "atm_strike": 25800,
     "max_pain": 25500.0,
@@ -452,7 +409,7 @@
       "range_upper": 26746
     },
     "totals": {
-      "ce_oi": 919643.8461538462,
+      "ce_oi": 919643.8461538461,
       "pe_oi": 1077283.2307692308,
       "pcr_oi": 1.17,
       "pcr_vol": 0.97,
@@ -521,14 +478,12 @@
         "ce_vol": 3847,
         "ce_ltp": 866.0,
         "ce_chg": 294.4,
-        "ce_iv": 14.7,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 12908.0,
         "pe_chg_oi": 853.0,
         "pe_vol": 19328,
         "pe_ltp": 232.2,
         "pe_chg": -152.55,
-        "pe_iv": 16.0,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -538,14 +493,12 @@
         "ce_vol": 474,
         "ce_ltp": 829.0,
         "ce_chg": 284.15,
-        "ce_iv": 14.62,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 894.0,
         "pe_chg_oi": 40.0,
         "pe_vol": 2210,
         "pe_ltp": 245.2,
         "pe_chg": -161.3,
-        "pe_iv": 15.91,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -555,14 +508,12 @@
         "ce_vol": 8244,
         "ce_ltp": 800.5,
         "ce_chg": 283.8,
-        "ce_iv": 14.84,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 18005.0,
         "pe_chg_oi": -849.0,
         "pe_vol": 17861,
         "pe_ltp": 259.85,
         "pe_chg": -171.75,
-        "pe_iv": 15.86,
         "pe_buildup": "Put Long Unwinding"
       },
       {
@@ -572,14 +523,12 @@
         "ce_vol": 1199,
         "ce_ltp": 763.3,
         "ce_chg": 274.9,
-        "ce_iv": 14.7,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 1220.0,
         "pe_chg_oi": -77.0,
         "pe_vol": 1910,
         "pe_ltp": 272.35,
         "pe_chg": -177.9,
-        "pe_iv": 15.71,
         "pe_buildup": "Put Long Unwinding"
       },
       {
@@ -589,14 +538,12 @@
         "ce_vol": 63857,
         "ce_ltp": 725.0,
         "ce_chg": 258.75,
-        "ce_iv": 14.51,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 96031.0,
         "pe_chg_oi": -5994.0,
         "pe_vol": 101557,
         "pe_ltp": 290.55,
         "pe_chg": -187.85,
-        "pe_iv": 15.73,
         "pe_buildup": "Put Long Unwinding"
       },
       {
@@ -606,14 +553,12 @@
         "ce_vol": 1834,
         "ce_ltp": 691.9,
         "ce_chg": 250.35,
-        "ce_iv": 14.47,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 892.0,
         "pe_chg_oi": -95.0,
         "pe_vol": 1630,
         "pe_ltp": 305.75,
         "pe_chg": -191.25,
-        "pe_iv": 15.63,
         "pe_buildup": "Put Long Unwinding"
       },
       {
@@ -623,14 +568,12 @@
         "ce_vol": 28262,
         "ce_ltp": 665.8,
         "ce_chg": 248.3,
-        "ce_iv": 14.64,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 19768.0,
         "pe_chg_oi": -206.0,
         "pe_vol": 37996,
         "pe_ltp": 325.5,
         "pe_chg": -202.45,
-        "pe_iv": 15.65,
         "pe_buildup": "Put Long Unwinding"
       },
       {
@@ -640,14 +583,12 @@
         "ce_vol": 1846,
         "ce_ltp": 631.0,
         "ce_chg": 238.45,
-        "ce_iv": 14.49,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 899.0,
         "pe_chg_oi": 50.0,
         "pe_vol": 2825,
         "pe_ltp": 342.15,
         "pe_chg": -210.7,
-        "pe_iv": 15.55,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -657,14 +598,12 @@
         "ce_vol": 42229,
         "ce_ltp": 602.45,
         "ce_chg": 231.15,
-        "ce_iv": 14.53,
         "ce_buildup": "Long Buildup",
         "pe_oi": 14799.0,
         "pe_chg_oi": 3895.0,
         "pe_vol": 47027,
         "pe_ltp": 361.8,
         "pe_chg": -220.25,
-        "pe_iv": 15.52,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -674,14 +613,12 @@
         "ce_vol": 5747,
         "ce_ltp": 571.45,
         "ce_chg": 220.7,
-        "ce_iv": 14.45,
         "ce_buildup": "Long Buildup",
         "pe_oi": 5364.0,
         "pe_chg_oi": 1060.0,
         "pe_vol": 7242,
         "pe_ltp": 380.6,
         "pe_chg": -232.45,
-        "pe_iv": 15.44,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -691,14 +628,12 @@
         "ce_vol": 61548,
         "ce_ltp": 542.0,
         "ce_chg": 213.25,
-        "ce_iv": 14.4,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 18203.0,
         "pe_chg_oi": 2267.0,
         "pe_vol": 58921,
         "pe_ltp": 404.05,
         "pe_chg": -235.8,
-        "pe_iv": 15.48,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -708,14 +643,12 @@
         "ce_vol": 3875,
         "ce_ltp": 515.85,
         "ce_chg": 205.15,
-        "ce_iv": 14.43,
         "ce_buildup": "Long Buildup",
         "pe_oi": 706.0,
         "pe_chg_oi": 465.0,
         "pe_vol": 6932,
         "pe_ltp": 422.1,
         "pe_chg": -252.95,
-        "pe_iv": 15.32,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -725,14 +658,12 @@
         "ce_vol": 39148,
         "ce_ltp": 489.0,
         "ce_chg": 199.3,
-        "ce_iv": 14.4,
         "ce_buildup": "Long Buildup",
         "pe_oi": 8019.0,
         "pe_chg_oi": 3906.0,
         "pe_vol": 33460,
         "pe_ltp": 448.4,
         "pe_chg": -250.6,
-        "pe_iv": 15.4,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -742,14 +673,12 @@
         "ce_vol": 3925,
         "ce_ltp": 463.0,
         "ce_chg": 191.25,
-        "ce_iv": 14.38,
         "ce_buildup": "Long Buildup",
         "pe_oi": 469.0,
         "pe_chg_oi": 272.0,
         "pe_vol": 1892,
         "pe_ltp": 473.05,
         "pe_chg": -254.6,
-        "pe_iv": 15.41,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -759,14 +688,12 @@
         "ce_vol": 142528,
         "ce_ltp": 437.0,
         "ce_chg": 180.4,
-        "ce_iv": 14.33,
         "ce_buildup": "Short Covering (Bullish Squeeze)",
         "pe_oi": 69655.69230769231,
         "pe_chg_oi": 9086.0,
         "pe_vol": 77165,
         "pe_ltp": 493.55,
         "pe_chg": -269.6,
-        "pe_iv": 15.25,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -776,14 +703,12 @@
         "ce_vol": 1633,
         "ce_ltp": 411.45,
         "ce_chg": 172.25,
-        "ce_iv": 14.26,
         "ce_buildup": "Long Buildup",
         "pe_oi": 313.0,
         "pe_chg_oi": 122.0,
         "pe_vol": 633,
         "pe_ltp": 520.15,
         "pe_chg": -278.9,
-        "pe_iv": 15.27,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -793,14 +718,12 @@
         "ce_vol": 18524,
         "ce_ltp": 386.85,
         "ce_chg": 163.0,
-        "ce_iv": 14.2,
         "ce_buildup": "Long Buildup",
         "pe_oi": 4193.0,
         "pe_chg_oi": -348.0,
         "pe_vol": 7062,
         "pe_ltp": 545.15,
         "pe_chg": -283.2,
-        "pe_iv": 15.2,
         "pe_buildup": "Put Long Unwinding"
       },
       {
@@ -810,14 +733,12 @@
         "ce_vol": 917,
         "ce_ltp": 364.75,
         "ce_chg": 153.5,
-        "ce_iv": 14.19,
         "ce_buildup": "Long Buildup",
         "pe_oi": 225.0,
         "pe_chg_oi": -15.0,
         "pe_vol": 314,
         "pe_ltp": 566.0,
         "pe_chg": -298.0,
-        "pe_iv": 14.98,
         "pe_buildup": "Put Long Unwinding"
       },
       {
@@ -827,14 +748,12 @@
         "ce_vol": 19184,
         "ce_ltp": 346.0,
         "ce_chg": 148.15,
-        "ce_iv": 14.26,
         "ce_buildup": "Long Buildup",
         "pe_oi": 1948.0,
         "pe_chg_oi": 704.0,
         "pe_vol": 3630,
         "pe_ltp": 603.95,
         "pe_chg": -300.2,
-        "pe_iv": 15.28,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -844,14 +763,12 @@
         "ce_vol": 2099,
         "ce_ltp": 325.25,
         "ce_chg": 141.6,
-        "ce_iv": 14.23,
         "ce_buildup": "Long Buildup",
         "pe_oi": 209.0,
         "pe_chg_oi": 68.0,
         "pe_vol": 286,
         "pe_ltp": 626.7,
         "pe_chg": -308.3,
-        "pe_iv": 15.06,
         "pe_buildup": "Put Writing (Support Creation)"
       },
       {
@@ -861,14 +778,12 @@
         "ce_vol": 15937,
         "ce_ltp": 306.2,
         "ce_chg": 134.3,
-        "ce_iv": 14.24,
         "ce_buildup": "Long Buildup",
         "pe_oi": 1145.0,
         "pe_chg_oi": 350.0,
         "pe_vol": 4122,
         "pe_ltp": 658.65,
         "pe_chg": -312.9,
-        "pe_iv": 15.12,
         "pe_buildup": "Put Writing (Support Creation)"
       }
     ],

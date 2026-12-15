@@ -1,8 +1,10 @@
 # 📈 NSE EOD Open Interest & Directional Shift Analyzer
 
-An automated, quantitative Open Interest (OI) analysis engine for the National Stock Exchange of India (NSE). It fetches live official option chain data via official v3 APIs using `curl_cffi` browser TLS impersonation, computes Put-Call Ratios, Max Pain, Support/Resistance zones, and derivative buildups, and tracks day-over-day market regime shifts.
+**Live dashboard: https://androntech1.github.io/eod-oi-analysis/**
 
-Runs automatically every trading day at **16:00 IST** via GitHub Actions, publishing daily Markdown reports, publication-grade dark mode charts, and an interactive GitHub Pages dashboard.
+An automated Open Interest (OI) analysis engine for NSE index options. It reads NSE's official end-of-day F&O file (bhavcopy), computes Put-Call Ratios, Max Pain, Support/Resistance walls and derivative buildups, and tracks day-over-day regime shifts.
+
+GitHub Actions runs it every weekday evening (20:17 IST) with a catch-up the next morning (07:53 IST). Each run fills in every session missing since the last one, so late or skipped runs never lose or mislabel a day.
 
 ---
 
@@ -10,17 +12,11 @@ Runs automatically every trading day at **16:00 IST** via GitHub Actions, publis
 
 ![Latest EOD OI Chart](reports/latest_oi_chart.png)
 
-> **Live Interactive Dashboard:** Check out the full web dashboard at `https://<your-username>.github.io/eod-oi-analysis/` (deployed automatically from `docs/`).
-
 ---
 
 ## 🚀 Key Features
 
-- **Official NSE v3 Endpoints**: Uses official endpoints:
-  - `https://www.nseindia.com/option-chain` (cookie handshake)
-  - `https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY`
-  - `https://www.nseindia.com/api/option-chain-v3?type=Indices&symbol=NIFTY&expiry=...`
-- **Browser TLS Impersonation**: Uses `curl_cffi` (`impersonate="chrome124"`) to reliably bypass anti-bot and Akamai rate guards without browser automation overhead.
+- **Official NSE source**: `BhavCopy_NSE_FO` from `nsearchives.nseindia.com`, one file per trading day. OI is converted from units to contracts.
 - **Weekly & Monthly Timeframes**:
   - Automatically isolates nearest upcoming weekly expiry vs current/next monthly expiries.
   - Distinguishes tactical intraday/weekly momentum from structural monthly trends.
@@ -34,26 +30,13 @@ Runs automatically every trading day at **16:00 IST** via GitHub Actions, publis
 - **Multi-Format Reporting**:
   - 🎨 **PNG Chart**: High-resolution dark-mode visual card for GitHub README.
   - 📝 **Markdown**: Comprehensive EOD summary in `reports/` and GitHub Job Summary.
-  - 🌐 **HTML Dashboard**: Deployed automatically to GitHub Pages (`docs/index.html`).
-- **Fully Automated CI/CD**:
-  - GitHub Actions runs Monday–Friday at 16:00 IST (10:30 UTC), commits updated data, and deploys GitHub Pages.
+  - 🌐 **Interactive dashboard**: `docs/index.html`, a static page that reads `data/`. Trends, per-strike OI, session comparison.
 
 ---
 
-## 🌐 Multiple Repositories on GitHub Pages
+## 🌐 Deployment
 
-> **Yes! You can have multiple GitHub Pages across different repositories.**
->
-> - Your user site resides at: `https://<username>.github.io`
-> - This project's dashboard resides at: `https://<username>.github.io/eod-oi-analysis/`
->
-> They operate completely independently and do not conflict.
->
-> **To enable GitHub Pages for this repo:**
->
-> 1. Go to repository **Settings** -> **Pages**.
-> 2. Under **Build and deployment** -> **Source**, select **GitHub Actions**.
-> 3. The included workflow will automatically build and deploy `docs/` on every run.
+**Settings → Pages → Source** must be **GitHub Actions**. The workflow publishes `docs/` together with `data/` on every run, and on every push to `main` that touches the code or dashboard.
 
 ---
 
@@ -62,7 +45,7 @@ Runs automatically every trading day at **16:00 IST** via GitHub Actions, publis
 ### 1. Prerequisites & Virtual Environment
 
 ```bash
-git clone https://github.com/<your-username>/eod-oi-analysis.git
+git clone https://github.com/androntech1/eod-oi-analysis.git
 cd eod-oi-analysis
 
 # Create virtual environment
@@ -81,20 +64,28 @@ pip install -r requirements.txt
 ### 2. Run Analysis
 
 ```bash
-# Default: Analyze NIFTY for today's session
+# Default: every session published since the last saved one
 python main.py --symbol NIFTY
 
 # Analyze BANKNIFTY
 python main.py --symbol BANKNIFTY
 
-# Run for a specific historical date (if raw data available)
-python main.py --symbol NIFTY --date 2026-09-29
+# One specific date, or re-fetch everything from a date
+python main.py --date 2026-09-29
+python main.py --since 2026-09-28
 ```
 
 ### 3. Run Self-Verification Tests
 
 ```bash
 python tests/test_pipeline.py
+```
+
+### 4. Preview the dashboard
+
+```bash
+mkdir _site && cp -r docs/. _site/ && cp -r data _site/data
+python -m http.server -d _site
 ```
 
 ---
@@ -123,11 +114,11 @@ eod-oi-analysis/
 │   └── EOD_OI_ANALYSIS_*.md         # Historical Markdown archive
 ├── src/
 │   ├── config.py                    # URLs, symbols, headers & thresholds
-│   ├── fetcher.py                   # curl_cffi Chrome-TLS impersonation client
+│   ├── fetcher.py                   # NSE bhavcopy download & chain builder
 │   ├── analyzer.py                  # PCR, Max Pain, Buildup & Shift detector
 │   ├── storage.py                   # Historical persistence & lookup
 │   ├── visualizer.py                # Publication-grade dark-mode chart plotter
-│   └── reporter.py                  # Markdown, HTML & CLI formatters
+│   └── reporter.py                  # Markdown & CLI formatters
 ├── tests/
 │   └── test_pipeline.py             # Pipeline self-check verification
 ├── main.py                          # CLI runner entrypoint

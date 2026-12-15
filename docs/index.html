@@ -1,467 +1,278 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NIFTY EOD Smart Money OI Intelligence</title>
-    <style>
-        :root {
-            --bg: #0b0f19;
-            --surface: #111827;
-            --surface-elevated: #1f2937;
-            --border: #374151;
-            --text: #f9fafb;
-            --text-muted: #9ca3af;
-            --accent: #38bdf8;
-            --success: #10b981;
-            --danger: #ef4444;
-            --warning: #f59e0b;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            line-height: 1.5;
-            padding: 24px;
-        }
-        .container { max-width: 1300px; margin: 0 auto; }
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 24px;
-            padding-bottom: 16px;
-            border-bottom: 1px solid var(--border);
-        }
-        h1 { font-size: 24px; font-weight: 700; }
-        .meta { color: var(--text-muted); font-size: 14px; margin-top: 4px; }
-        .banner {
-            background: linear-gradient(135deg, rgba(31, 41, 55, 0.9), rgba(17, 24, 39, 0.9));
-            border-left: 4px solid #f59e0b;
-            border-radius: 8px;
-            padding: 16px 20px;
-            margin-bottom: 24px;
-            font-size: 16px;
-            font-weight: 600;
-        }
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-            gap: 16px;
-            margin-bottom: 24px;
-        }
-        .card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 18px;
-        }
-        .card-label { font-size: 12px; text-transform: uppercase; color: var(--text-muted); letter-spacing: 0.05em; }
-        .card-value { font-size: 24px; font-weight: 700; margin-top: 6px; }
-        .badge {
-            display: inline-block;
-            padding: 4px 10px;
-            border-radius: 9999px;
-            font-size: 12px;
-            font-weight: 600;
-        }
-        .badge-verdict { background: #f59e0b; color: #000; }
-        .badge-atm { background: var(--accent); color: #000; margin-left: 6px; }
-        .badge-subtle { background: var(--surface-elevated); color: var(--text-muted); font-size: 11px; }
-        .playbook-box {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 20px;
-            margin-bottom: 24px;
-        }
-        .playbook-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 16px;
-            margin-top: 14px;
-        }
-        .trigger-card {
-            background: var(--surface-elevated);
-            border-radius: 8px;
-            padding: 14px;
-            border-left: 4px solid var(--border);
-        }
-        .trigger-bull { border-left-color: var(--success); }
-        .trigger-bear { border-left-color: var(--danger); }
-        .chart-box {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 20px;
-            margin-bottom: 24px;
-            text-align: center;
-        }
-        .chart-box img { max-width: 100%; height: auto; border-radius: 6px; }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 13px;
-        }
-        th, td {
-            padding: 10px 12px;
-            text-align: center;
-            border-bottom: 1px solid var(--border);
-        }
-        th { background: var(--surface-elevated); color: var(--text-muted); font-weight: 600; }
-        tr:hover { background: rgba(255, 255, 255, 0.02); }
-        .atm-row { background: rgba(56, 189, 248, 0.12) !important; font-weight: 600; }
-        .strike-val { font-weight: 700; color: var(--text); }
-        .text-success { color: var(--success); font-weight: 600; }
-        .text-danger { color: var(--danger); font-weight: 600; }
-        footer {
-            text-align: center;
-            color: var(--text-muted);
-            font-size: 13px;
-            margin-top: 36px;
-            padding-top: 20px;
-            border-top: 1px solid var(--border);
-        }
-        @media (max-width: 768px) {
-            .playbook-grid { grid-template-columns: 1fr; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIFTY Open Interest Dashboard</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='2' y='7' width='5' height='8' fill='%23f47230'/><rect x='9' y='2' width='5' height='13' fill='%23257de0'/></svg>">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.min.js" integrity="sha384-pPi0zxBAoDu6+JXW/C68UZLvBUUtU+7zonhif43rqj7pxsGyqyqzcian2Rj37Rss" crossorigin="anonymous"></script>
+<style>
+:root {
+  color-scheme: light;
+  --page:#f9f9f9; --surface:#fff; --ink:#191919; --ink2:#666; --grid:#e7e7e7; --axis:#c2c2c2; --border:rgba(11,11,11,.1);
+  --put:#257de0; --call:#f47230; --pain:#00b894; --up:#006c10; --down:#b3261e;
+  --bear2:#f47230; --bear1:#f9bd9b; --flat:#dcdcdc; --bull1:#9dc8f7; --bull2:#257de0;
+}
+@media (prefers-color-scheme: dark) { :root {
+  color-scheme: dark;
+  --page:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c; --grid:#303030; --axis:#474747; --border:rgba(255,255,255,.1);
+  --put:#338ced; --call:#e76624; --pain:#00a888; --up:#53c556; --down:#f08080;
+  --bear2:#e76624; --bear1:#85401d; --flat:#454545; --bull1:#1b4f86; --bull2:#338ced;
+} }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--page); color:var(--ink); font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+.wrap { max-width:1240px; margin:0 auto; padding:20px; }
+header, .row { display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px; }
+header { justify-content:space-between; }
+h1 { font-size:22px; margin:0; } h2 { font-size:16px; margin:0; }
+p { margin:0; } .muted { color:var(--ink2); font-size:13px; }
+a { color:var(--put); }
+.bar { position:sticky; top:0; z-index:5; background:var(--page); padding:12px 0; margin-bottom:4px; }
+button, select { font:inherit; font-size:14px; color:var(--ink); background:var(--surface); border:1px solid var(--axis); border-radius:6px; padding:5px 11px; min-height:34px; cursor:pointer; }
+button:disabled { opacity:.4; cursor:default; }
+button:focus-visible, select:focus-visible, summary:focus-visible, a:focus-visible { outline:2px solid var(--put); outline-offset:2px; }
+.seg { display:inline-flex; } .seg button { border-radius:0; margin-left:-1px; }
+.seg button:first-child { border-radius:6px 0 0 6px; margin-left:0; } .seg button:last-child { border-radius:0 6px 6px 0; }
+.seg button[aria-pressed=true] { background:var(--ink); color:var(--page); border-color:var(--ink); }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:16px; margin-bottom:14px; }
+.card > .row { justify-content:space-between; } #stripKey { justify-content:flex-start; }
+.tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:14px; margin-bottom:14px; }
+.tiles .card { margin:0; } .val { font-size:24px; font-weight:650; line-height:1.3; }
+.up { color:var(--up); } .down { color:var(--down); }
+.chart { width:100%; } .two { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+#strip { display:flex; gap:2px; margin:12px 0 8px; } #strip button { flex:1; min-width:0; min-height:30px; padding:0; border:0; border-radius:2px; }
+#strip button[aria-current=true] { outline:2px solid var(--ink); outline-offset:1px; }
+.key { display:inline-flex; align-items:center; gap:5px; } .key i { width:11px; height:11px; border-radius:2px; }
+dl { display:grid; grid-template-columns:max-content 1fr; gap:8px 18px; margin:12px 0 0; } dt { color:var(--ink2); } dd { margin:0; }
+.scroll { overflow-x:auto; margin-top:12px; } table { border-collapse:collapse; width:100%; font-size:13px; font-variant-numeric:tabular-nums; white-space:nowrap; }
+th, td { padding:6px 10px; text-align:right; border-bottom:1px solid var(--grid); } th { color:var(--ink2); font-weight:500; }
+#hist td:first-child, #hist th:first-child, #hist td:last-child, #hist th:last-child { text-align:left; }
+tr.sel td { background:var(--grid); font-weight:600; } summary { cursor:pointer; font-weight:600; }
+#err { border-color:var(--down); }
+@media (max-width:760px) { .tiles { grid-template-columns:1fr 1fr; gap:10px; } .val { font-size:19px; } .two { grid-template-columns:1fr; } .wrap { padding:12px; } dl { grid-template-columns:1fr; gap:2px; } dd { margin-bottom:8px; } .bar { position:static; } }
+</style>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <div>
-                <h1>🧠 NIFTY EOD Smart Money OI Intelligence</h1>
-                <div class="meta">NSE Official v3 API &bull; Weekly Expiry: 22-Dec-2026 &bull; Close: 15-Dec-2026 13:22:09</div>
-            </div>
-            <div>
-                <span class="badge badge-verdict">RANGEBOUND CONSOLIDATION</span>
-            </div>
-        </header>
+<div class="wrap">
+  <header>
+    <div><h1>NIFTY Open Interest</h1><p class="muted" id="meta">Loading…</p></div>
+    <nav class="row"><a href="https://androntech1.github.io/btst/">BTST Scanner</a><a href="https://github.com/androntech1/eod-oi-analysis">Source</a></nav>
+  </header>
 
-        <div class="banner">
-            ⚖️ Neutral Consolidation: Option writers pinning price inside S1-R1 corridor.
-        </div>
+  <div class="bar row">
+    <span class="seg" id="range" role="group" aria-label="Trend range"><button data-v="22">1M</button><button data-v="44">2M</button><button data-v="0">All</button></span>
+    <span class="row" style="gap:6px"><button id="prev" aria-label="Previous session">←</button><select id="date" aria-label="Trading session"></select><button id="next" aria-label="Next session">→</button></span>
+    <span class="muted">Click any point in a trend chart to open that session.</span>
+  </div>
 
-        <div class="grid">
-            <div class="card">
-                <div class="card-label">Spot Price</div>
-                <div class="card-value" style="color: var(--accent);">25,994.75</div>
-            </div>
-            <div class="card">
-                <div class="card-label">Max Pain</div>
-                <div class="card-value" style="color: var(--warning);">25,950</div>
-            </div>
-            <div class="card">
-                <div class="card-label">Actionable ATM PCR (±10)</div>
-                <div class="card-value" style="color: var(--danger);">0.94</div>
-            </div>
-            <div class="card">
-                <div class="card-label">ATM Chg PCR (Intraday)</div>
-                <div class="card-value" style="color: var(--success);">2.06</div>
-            </div>
-            <div class="card">
-                <div class="card-label">Expected Expiry Band</div>
-                <div class="card-value" style="font-size: 18px;">25,610 - 26,390</div>
-            </div>
-        </div>
+  <div class="card" id="err" role="alert" hidden></div>
+  <main id="main">
+    <section class="tiles" id="tiles" aria-label="Session summary"></section>
 
-        <div class="playbook-box">
-            <h3>🎯 Tactical Playbook & Trade Setups for Next Session</h3>
-            <p style="margin-top: 6px; color: var(--text-muted); font-size: 14px;">Active battleground (ATM ±10) shows an actionable PCR of 0.94 (Chg PCR: 2.06). The primary ceiling is locked at 26,000 (Highest Call OI), while the major institutional floor sits at 26,000 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 25,610 and 26,390.</p>
-            <div class="playbook-grid">
-                <div class="trigger-card trigger-bull">
-                    <div style="font-size: 11px; text-transform: uppercase; color: var(--success); font-weight: 700;">🟢 Bullish Confirmation Trigger</div>
-                    <div style="margin-top: 6px; font-weight: 600;">Break & 15-min sustain above 26,000 -> Triggers Call short covering towards 26,100</div>
-                </div>
-                <div class="trigger-card trigger-bear">
-                    <div style="font-size: 11px; text-transform: uppercase; color: var(--danger); font-weight: 700;">🔴 Bearish Breakdown Trigger</div>
-                    <div style="margin-top: 6px; font-weight: 600;">Break & 15-min sustain below 26,000 -> Triggers Put writer panic unwinding towards 25,900</div>
-                </div>
-            </div>
-        </div>
+    <section class="card">
+      <h2>Spot against the OI walls</h2>
+      <p class="muted">Support is the strike with the most put OI, resistance the most call OI, both within 10 strikes of spot. Walls that move together show where writers expect the market to go.</p>
+      <div class="chart" id="cWalls" style="height:360px"></div>
+    </section>
 
-        <div class="chart-box">
-            <h3 style="margin-bottom: 16px; text-align: left;">📊 Executive Market Intelligence Card</h3>
-            <img src="latest_oi_chart.png" alt="EOD OI Intelligence Card">
-        </div>
-
-        <div class="card" style="margin-bottom: 24px; overflow-x: auto;">
-            <h3 style="margin-bottom: 16px;">🎯 Strike-by-Strike Buildup (Actionable ATM Battleground)</h3>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Call OI (L)</th>
-                        <th>Call Chg OI (L)</th>
-                        <th>Call Buildup</th>
-                        <th>Strike</th>
-                        <th>Put Buildup</th>
-                        <th>Put Chg OI (L)</th>
-                        <th>Put OI (L)</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    
-            <tr class="">
-                <td>0.04</td>
-                <td class="text-danger">+0.01</td>
-                <td><span class="badge badge-subtle">Long Buildup</span></td>
-                <td class="strike-val">25,600 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.25</td>
-                <td>0.39</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.02</td>
-                <td class="text-danger">+0.00</td>
-                <td><span class="badge badge-subtle">Long Buildup</span></td>
-                <td class="strike-val">25,650 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.27</td>
-                <td>0.32</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.11</td>
-                <td class="text-success">-0.02</td>
-                <td><span class="badge badge-subtle">Short Covering (Bullish Squeeze)</span></td>
-                <td class="strike-val">25,700 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.25</td>
-                <td>0.43</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.04</td>
-                <td class="text-success">-0.00</td>
-                <td><span class="badge badge-subtle">Short Covering (Bullish Squeeze)</span></td>
-                <td class="strike-val">25,750 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.05</td>
-                <td>0.09</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.24</td>
-                <td class="text-success">-0.03</td>
-                <td><span class="badge badge-subtle">Short Covering (Bullish Squeeze)</span></td>
-                <td class="strike-val">25,800 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.10</td>
-                <td>0.42</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.08</td>
-                <td class="text-danger">+0.01</td>
-                <td><span class="badge badge-subtle">Long Buildup</span></td>
-                <td class="strike-val">25,850 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.06</td>
-                <td>0.13</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.44</td>
-                <td class="text-success">-0.00</td>
-                <td><span class="badge badge-subtle">Short Covering (Bullish Squeeze)</span></td>
-                <td class="strike-val">25,900 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.12</td>
-                <td>0.51</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.15</td>
-                <td class="text-danger">+0.05</td>
-                <td><span class="badge badge-subtle">Long Buildup</span></td>
-                <td class="strike-val">25,950 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.08</td>
-                <td>0.13</td>
-            </tr>
-            
-            <tr class="atm-row">
-                <td>0.75</td>
-                <td class="text-danger">+0.14</td>
-                <td><span class="badge badge-subtle">Long Buildup</span></td>
-                <td class="strike-val">26,000 <span class="badge badge-atm">ATM</span></td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.25</td>
-                <td>0.68</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.12</td>
-                <td class="text-danger">+0.03</td>
-                <td><span class="badge badge-subtle">Long Buildup</span></td>
-                <td class="strike-val">26,050 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.02</td>
-                <td>0.04</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.32</td>
-                <td class="text-danger">+0.13</td>
-                <td><span class="badge badge-subtle">Long Buildup</span></td>
-                <td class="strike-val">26,100 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.10</td>
-                <td>0.16</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.08</td>
-                <td class="text-danger">+0.03</td>
-                <td><span class="badge badge-subtle">Long Buildup</span></td>
-                <td class="strike-val">26,150 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.01</td>
-                <td>0.01</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.38</td>
-                <td class="text-danger">+0.09</td>
-                <td><span class="badge badge-subtle">Long Buildup</span></td>
-                <td class="strike-val">26,200 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.01</td>
-                <td>0.07</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.08</td>
-                <td class="text-danger">+0.03</td>
-                <td><span class="badge badge-subtle">Long Buildup</span></td>
-                <td class="strike-val">26,250 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.00</td>
-                <td>0.01</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.34</td>
-                <td class="text-success">-0.09</td>
-                <td><span class="badge badge-subtle">Short Covering (Bullish Squeeze)</span></td>
-                <td class="strike-val">26,300 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.01</td>
-                <td>0.05</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.07</td>
-                <td class="text-danger">+0.00</td>
-                <td><span class="badge badge-subtle">Long Buildup</span></td>
-                <td class="strike-val">26,350 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.00</td>
-                <td>0.00</td>
-            </tr>
-            
-            <tr class="">
-                <td>0.42</td>
-                <td class="text-danger">+0.15</td>
-                <td><span class="badge badge-subtle">Long Buildup</span></td>
-                <td class="strike-val">26,400 </td>
-                <td><span class="badge badge-subtle">Put Writing (Support Creation)</span></td>
-                <td class="text-success">+0.00</td>
-                <td>0.01</td>
-            </tr>
-            
-                </tbody>
-            </table>
-        </div>
-
-        <div class="card" style="margin-bottom: 24px; overflow-x: auto;">
-            <h3 style="margin-bottom: 16px;">🗓️ Recent Historical Snapshots</h3>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Date</th>
-                        <th>Spot Close</th>
-                        <th>ATM PCR</th>
-                        <th>Max Pain</th>
-                        <th>Range (S1 - R1)</th>
-                        <th>Verdict</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    
-            <tr>
-                <td>2026-12-15</td>
-                <td><b>25,994.75</b></td>
-                <td>1.00</td>
-                <td>0</td>
-                <td>0 - 0</td>
-                <td><span class="badge badge-subtle">N/A</span></td>
-            </tr>
-            
-            <tr>
-                <td>2026-12-12</td>
-                <td><b>25,921.80</b></td>
-                <td>1.00</td>
-                <td>0</td>
-                <td>0 - 0</td>
-                <td><span class="badge badge-subtle">N/A</span></td>
-            </tr>
-            
-            <tr>
-                <td>2026-12-11</td>
-                <td><b>25,590.35</b></td>
-                <td>1.00</td>
-                <td>0</td>
-                <td>0 - 0</td>
-                <td><span class="badge badge-subtle">N/A</span></td>
-            </tr>
-            
-            <tr>
-                <td>2026-12-10</td>
-                <td><b>25,963.35</b></td>
-                <td>1.00</td>
-                <td>0</td>
-                <td>0 - 0</td>
-                <td><span class="badge badge-subtle">N/A</span></td>
-            </tr>
-            
-            <tr>
-                <td>2026-12-07</td>
-                <td><b>25,921.20</b></td>
-                <td>1.00</td>
-                <td>0</td>
-                <td>0 - 0</td>
-                <td><span class="badge badge-subtle">N/A</span></td>
-            </tr>
-            
-            <tr>
-                <td>2026-12-04</td>
-                <td><b>25,698.90</b></td>
-                <td>1.00</td>
-                <td>0</td>
-                <td>0 - 0</td>
-                <td><span class="badge badge-subtle">N/A</span></td>
-            </tr>
-            
-            <tr>
-                <td>2026-12-03</td>
-                <td><b>25,648.50</b></td>
-                <td>1.00</td>
-                <td>0</td>
-                <td>0 - 0</td>
-                <td><span class="badge badge-subtle">N/A</span></td>
-            </tr>
-            
-                </tbody>
-            </table>
-        </div>
-
-        <footer>
-            Automated NSE EOD Open Interest Analyzer &bull; Hosted on GitHub Pages &bull; Powered by curl_cffi & Python
-        </footer>
+    <div class="two">
+      <section class="card"><h2>Put-call ratio</h2><p class="muted">Above 1, puts outnumber calls near spot (supportive). Below 1, calls dominate.</p><div class="chart" id="cPcr" style="height:260px"></div></section>
+      <section class="card"><h2>Net fresh OI (puts added − calls added)</h2><p class="muted">The day's new positions near spot, in contracts. Above zero leans bullish.</p><div class="chart" id="cNet" style="height:260px"></div></section>
     </div>
+
+    <section class="card">
+      <h2>Market regime by session</h2>
+      <div id="strip"></div>
+      <div class="row muted" id="stripKey"></div>
+    </section>
+
+    <section class="card">
+      <div class="row"><div><h2>Open interest by strike</h2><p class="muted" id="strikeSub"></p></div>
+        <div class="row">
+          <span class="seg" id="expiry" role="group" aria-label="Expiry"><button data-v="weekly_analysis">Weekly</button><button data-v="monthly_analysis">Monthly</button></span>
+          <span class="seg" id="metric" role="group" aria-label="Measure"><button data-v="oi">OI</button><button data-v="chg_oi">1-day change</button><button data-v="vol">Volume</button></span>
+          <select id="cmp" aria-label="Compare with session"></select>
+        </div></div>
+      <div class="chart" id="cStrike" style="height:380px"></div>
+      <details><summary>Strike table</summary><div class="scroll"><table id="strikes"></table></div></details>
+    </section>
+
+    <section class="card"><h2>Reading for the next session</h2><dl id="play"></dl></section>
+    <details class="card"><summary>All sessions</summary><div class="scroll"><table id="hist"></table></div></details>
+    <p class="muted">Source: NSE end-of-day F&amp;O bhavcopy, updated after each session. For research only, not investment advice.</p>
+  </main>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const num = (v, d = 0) => v == null ? '–' : v.toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d });
+const sign = (v, d = 0) => (v > 0 ? '+' : v < 0 ? '−' : '') + num(Math.abs(v), d);
+const day = s => new Date(s + 'T00:00').toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+const REGIMES = {
+  STRONG_BEARISH_EXPANSION: ['Strong bearish', '--bear2'], MILD_BEARISH_PRESSURE: ['Mild bearish', '--bear1'],
+  RANGEBOUND_CONSOLIDATION: ['Rangebound', '--flat'],
+  MILD_BULLISH_BIAS: ['Mild bullish', '--bull1'], STRONG_BULLISH_EXPANSION: ['Strong bullish', '--bull2'] };
+const regime = r => (REGIMES[r] || [r, '--flat'])[0];
+
+let H = [], S = null, cur, loading = 0;
+const ui = { range: '0', expiry: 'weekly_analysis', metric: 'oi', cmp: '' };
+const cache = {};
+const snap = d => cache[d] ??= fetch(`data/snapshots/${d}_NIFTY.json`).then(r => { if (!r.ok) throw Error(`HTTP ${r.status}`); return r.json(); })
+  .catch(e => { delete cache[d]; throw e; });
+const charts = Object.fromEntries(['cWalls', 'cPcr', 'cNet', 'cStrike'].map(id => [id, echarts.init($(id))]));
+const visible = () => H.slice(-(+ui.range || H.length));
+
+function fail(msg) { $('err').hidden = !msg; $('err').textContent = msg || ''; }
+
+function base(dates, fmt) {
+  const text = { color: css('--ink2'), fontFamily: 'system-ui, sans-serif' };
+  return {
+    animation: false, textStyle: text, aria: { enabled: true },
+    grid: { left: 8, right: 14, top: 40, bottom: 8, containLabel: true },
+    legend: { top: 4, left: 0, textStyle: text, itemWidth: 16, itemHeight: 10 },
+    tooltip: { trigger: 'axis', backgroundColor: css('--surface'), borderColor: css('--axis'), textStyle: { color: css('--ink') }, valueFormatter: fmt },
+    xAxis: { type: 'category', data: dates, axisLine: { lineStyle: { color: css('--axis') } }, axisTick: { show: false }, axisLabel: { color: css('--ink2'), hideOverlap: true } },
+    yAxis: { type: 'value', scale: true, splitLine: { lineStyle: { color: css('--grid') } }, axisLabel: { color: css('--ink2'), formatter: v => fmt(v) } },
+  };
+}
+const line = (name, color, data, extra = {}) => ({ name, type: 'line', data, showSymbol: false, symbolSize: 8, color: css(color), lineStyle: { width: 2, ...extra.lineStyle }, step: extra.step, markLine: extra.markLine });
+const mark = (data, label) => ({ silent: true, symbol: 'none', data, lineStyle: { color: css('--ink2'), type: 'dashed', width: 1 }, label: { color: css('--ink2'), ...label } });
+
+function drawTrends() {
+  const v = visible(), dates = v.map(h => h.date);
+  const short = d => new Date(d + 'T00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
+  const sel = dates.includes(cur) ? [{ xAxis: cur }] : [];
+  const put = (id, fmt, series) => {
+    const o = base(dates, fmt);
+    o.xAxis.axisLabel.formatter = short;
+    if (series.length < 2) { o.legend.show = false; o.grid.top = 16; }
+    charts[id].setOption({ ...o, series }, true);
+  };
+  const selMark = mark(sel, { show: false });
+  put('cWalls', x => num(x), [
+    line('Resistance', '--call', v.map(h => h.resistance_1), { step: 'middle' }),
+    line('Spot', '--ink', v.map(h => h.underlying_price), { lineStyle: { width: 2.5 }, markLine: selMark }),
+    line('Max pain', '--pain', v.map(h => h.max_pain), { lineStyle: { type: 'dashed' } }),
+    line('Support', '--put', v.map(h => h.support_1), { step: 'middle' })]);
+  put('cPcr', x => num(x, 2), [
+    line('Weekly expiry', '--put', v.map(h => h.atm_pcr_oi), { markLine: mark([{ yAxis: 1 }, ...sel], { show: false }) }),
+    line('Monthly expiry', '--call', v.map(h => h.monthly_atm_pcr))]);
+  put('cNet', x => num(x), [{
+    name: 'Net fresh OI', type: 'bar', barMaxWidth: 18, markLine: selMark,
+    data: v.map(h => { const n = h.atm_pe_chg - h.atm_ce_chg; return { value: n, itemStyle: { color: css(n < 0 ? '--call' : '--put'), borderRadius: n < 0 ? [0, 0, 3, 3] : [3, 3, 0, 0] } }; }) }]);
+  $('strip').replaceChildren(...v.map(h => {
+    const b = el('button'); b.style.background = css((REGIMES[h.tactical_regime] || [0, '--flat'])[1]);
+    b.title = `${day(h.date)}: ${regime(h.tactical_regime)}`; b.setAttribute('aria-label', b.title);
+    b.setAttribute('aria-current', h.date === cur); b.onclick = () => select(h.date); return b;
+  }));
+}
+
+function tile(label, value, sub, dir) {
+  const c = el('div', null, 'card'); c.append(el('div', label, 'muted'), el('div', value, 'val'), el('div', sub, 'muted' + (dir > 0 ? ' up' : dir < 0 ? ' down' : ''))); return c;
+}
+
+function drawSession() {
+  const i = H.findIndex(h => h.date === cur), h = H[i], p = H[i - 1], w = S.weekly_analysis;
+  const vs = (k, d) => p ? `${sign(h[k] - p[k], d)} on the day` : 'first session';
+  const net = h.atm_pe_chg - h.atm_ce_chg;
+  $('tiles').replaceChildren(
+    tile('Spot close', num(h.underlying_price, 2), p ? `${sign(h.underlying_price - p.underlying_price, 2)} (${sign((h.underlying_price / p.underlying_price - 1) * 100, 2)}%)` : 'first session', p && h.underlying_price - p.underlying_price),
+    tile('Regime', regime(h.tactical_regime), p ? `was ${regime(p.tactical_regime).toLowerCase()}` : 'first session'),
+    tile('PCR near spot', num(h.atm_pcr_oi, 2), vs('atm_pcr_oi', 2)),
+    tile('Net fresh OI', sign(net), net >= 0 ? 'more puts added' : 'more calls added'),
+    tile('Support – resistance', `${num(h.support_1)} – ${num(h.resistance_1)}`, `max pain ${num(h.max_pain)}`),
+    tile('Expected move', `±${num(h.atm_straddle)} pts`, `by ${h.active_weekly_expiry}`));
+
+  const b = w.playbook, m = S.monthly_analysis;
+  const rows = [['Shift', S.market_shift.headline], ['Regime', b.regime_desc], ['Above resistance', b.bullish_trigger], ['Below support', b.bearish_trigger],
+    ['Writers', b.trapped_writers.join(' ')], ['Monthly view', `${regime(m.playbook.regime)} (${m.expiry}, PCR ${num(m.totals.atm_pcr_oi, 2)})`]];
+  $('play').replaceChildren(...rows.flatMap(([k, v]) => [el('dt', k), el('dd', v)]));
+  $('prev').disabled = i === 0; $('next').disabled = i === H.length - 1; $('date').value = cur;
+
+  // Only sessions on the same expiry are comparable strike by strike
+  const key = ui.expiry === 'weekly_analysis' ? 'active_weekly_expiry' : 'active_monthly_expiry';
+  const opts = H.filter(x => x.date < cur && x[key] === h[key]).reverse();
+  if (!opts.some(x => x.date === ui.cmp)) ui.cmp = '';
+  $('cmp').replaceChildren(new Option(opts.length ? 'Compare with…' : 'No earlier session', ''), ...opts.map(x => new Option('vs ' + day(x.date), x.date)));
+  $('cmp').value = ui.cmp; $('cmp').disabled = !opts.length;
+}
+
+async function drawStrikes() {
+  const a = S[ui.expiry], ks = a.atm_window_strikes, sel = cur, cmpDate = ui.cmp;
+  let old = null;
+  if (cmpDate) {
+    try { old = (await snap(cmpDate))[ui.expiry].atm_window_strikes; } catch (e) { fail(`Could not load ${cmpDate} for comparison (${e.message}).`); }
+    if (sel !== cur || cmpDate !== ui.cmp || a !== S[ui.expiry]) return;
+  }
+  const o = base(ks.map(k => num(k.strikePrice)), x => num(x));
+  o.yAxis.scale = false;
+  const bars = (name, color, side) => ({ name, type: 'bar', color: css(color), barGap: '8%', barCategoryGap: '28%', itemStyle: { borderRadius: ui.metric === 'chg_oi' ? 0 : [3, 3, 0, 0] }, data: ks.map(k => k[`${side}_${ui.metric}`]) });
+  const ghost = (name, color, side) => ({ name, type: 'line', color: css(color), lineStyle: { width: 2, type: 'dotted' }, symbolSize: 6, data: ks.map(k => old.find(x => x.strikePrice === k.strikePrice)?.[`${side}_${ui.metric}`] ?? null) });
+  const series = [bars('Calls', '--call', 'ce'), bars('Puts', '--put', 'pe')];
+  series[0].markLine = mark([{ xAxis: num(a.atm_strike) }], { formatter: 'Nearest to spot' });
+  if (old) series.push(ghost(`Calls, ${cmpDate}`, '--call', 'ce'), ghost(`Puts, ${cmpDate}`, '--put', 'pe'));
+  charts.cStrike.setOption({ ...o, series }, true);
+  $('strikeSub').textContent = `${a.expiry} expiry at the close of ${day(cur)}. Spot ${num(a.underlying_price, 2)}. Figures in contracts.`;
+
+  const head = ['Call buildup', 'Call volume', 'Call 1-day', 'Call OI', 'Strike', 'Put OI', 'Put 1-day', 'Put volume', 'Put buildup'];
+  table('strikes', head, ks.map(k => ({ sel: k.strikePrice === a.atm_strike, cells: [k.ce_buildup, num(k.ce_vol), sign(k.ce_chg_oi), num(k.ce_oi), num(k.strikePrice), num(k.pe_oi), sign(k.pe_chg_oi), num(k.pe_vol), k.pe_buildup] })));
+}
+
+function table(id, head, rows) {
+  const t = el('table'), tr = el('tr'); head.forEach(h => { const th = el('th', h); th.scope = 'col'; tr.append(th); });
+  const thead = el('thead'), body = el('tbody'); thead.append(tr);
+  rows.forEach(r => { const x = el('tr', null, r.sel ? 'sel' : ''); r.cells.forEach(c => x.append(el('td', c))); body.append(x); });
+  $(id).replaceChildren(thead, body);
+}
+
+function drawHistory() {
+  table('hist', ['Date', 'Spot', 'PCR', 'Monthly PCR', 'Net fresh OI', 'Max pain', 'Support', 'Resistance', 'Straddle', 'Regime'],
+    [...H].reverse().map(h => ({ sel: h.date === cur, cells: [day(h.date), num(h.underlying_price, 2), num(h.atm_pcr_oi, 2), num(h.monthly_atm_pcr, 2), sign(h.atm_pe_chg - h.atm_ce_chg), num(h.max_pain), num(h.support_1), num(h.resistance_1), num(h.atm_straddle), regime(h.tactical_regime)] })));
+}
+
+async function select(d) {
+  const token = ++loading;
+  try {
+    const s = await snap(d);
+    if (token !== loading) return; // a newer choice has already been made
+    cur = d; S = s; fail(''); history.replaceState(null, '', '#' + d);
+    drawTrends(); drawSession(); drawHistory(); await drawStrikes();
+  } catch (e) { if (token === loading) fail(`Could not load the ${d} session (${e.message}).`); }
+}
+
+function seg(id, redraw) {
+  const sync = () => $(id).querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === ui[id]));
+  $(id).onclick = e => { const b = e.target.closest('button'); if (b) { ui[id] = b.dataset.v; sync(); redraw(); } };
+  sync();
+}
+
+(async () => {
+  try {
+    const r = await fetch('data/history.json', { cache: 'no-cache' });
+    if (!r.ok) throw Error(`HTTP ${r.status}`);
+    H = (await r.json()).NIFTY;
+  } catch (e) { $('main').hidden = true; $('meta').textContent = ''; return fail(`Could not load the session history (${e.message}).`); }
+  $('meta').textContent = `${H.length} sessions, latest ${day(H.at(-1).date)}`;
+  $('date').append(...[...H].reverse().map(h => new Option(day(h.date), h.date)));
+  $('stripKey').replaceChildren(...Object.values(REGIMES).map(([n, c]) => { const k = el('span', null, 'key'), i = el('i'); i.style.background = `var(${c})`; k.append(i, n); return k; }));
+  seg('range', drawTrends); seg('expiry', () => { drawSession(); drawStrikes(); }); seg('metric', drawStrikes);
+  $('cmp').onchange = e => { ui.cmp = e.target.value; drawStrikes(); };
+  $('date').onchange = e => select(e.target.value);
+  const step = n => select(H[H.findIndex(h => h.date === cur) + n].date);
+  $('prev').onclick = () => step(-1); $('next').onclick = () => step(1);
+  const trends = ['cWalls', 'cPcr', 'cNet'];
+  echarts.connect(trends.map(id => charts[id]));
+  trends.forEach(id => charts[id].getZr().on('click', e => {
+    const p = [e.offsetX, e.offsetY];
+    if (charts[id].containPixel('grid', p)) { const h = visible()[charts[id].convertFromPixel({ seriesIndex: 0 }, p)[0]]; if (h) select(h.date); }
+  }));
+  addEventListener('resize', () => Object.values(charts).forEach(c => c.resize()));
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { drawTrends(); drawStrikes(); });
+  const want = location.hash.slice(1);
+  select(H.some(h => h.date === want) ? want : H.at(-1).date);
+})();
+</script>
 </body>
 </html>
