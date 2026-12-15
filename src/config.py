@@ -7,10 +7,10 @@ DATA_DIR = BASE_DIR / "data"
 SNAPSHOT_DIR = DATA_DIR / "snapshots"
 HISTORY_FILE = DATA_DIR / "history.json"
 REPORTS_DIR = BASE_DIR / "reports"
-DOCS_DIR = BASE_DIR / "docs"
+README_FILE = BASE_DIR / "README.md"
 
 # Ensure directories exist
-for path in [SNAPSHOT_DIR, REPORTS_DIR, DOCS_DIR]:
+for path in [SNAPSHOT_DIR, REPORTS_DIR]:
     path.mkdir(parents=True, exist_ok=True)
 
 # NSE's official end-of-day F&O file (one zip per trading day)

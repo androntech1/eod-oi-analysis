@@ -1,8 +1,9 @@
 import os
 from pathlib import Path
+from datetime import datetime
 from typing import Dict, Any
 
-from .config import REPORTS_DIR
+from .config import README_FILE, REPORTS_DIR
 
 class OIReporter:
     """Generates deep institutional Markdown reports and CLI summaries."""
@@ -92,6 +93,27 @@ class OIReporter:
             f.write(content)
 
         return dated_path
+
+    def update_readme(self, entry: Dict[str, Any]) -> None:
+        """Rewrite the latest-session block in README.md, between its two marker comments."""
+        start, end = "<!-- latest:start -->", "<!-- latest:end -->"
+        readme = README_FILE.read_text(encoding="utf-8")
+        head, rest = readme.split(start, 1)
+        tail = rest.split(end, 1)[1]
+        day = datetime.strptime(entry["date"], "%Y-%m-%d")
+        net = entry["atm_pe_chg"] - entry["atm_ce_chg"]
+        block = f"""
+## Latest session: {day:%A}, {day.day} {day:%B %Y}
+
+| Spot | Regime | PCR near spot | Net fresh OI | Support | Resistance | Max pain |
+| ---: | :--- | ---: | ---: | ---: | ---: | ---: |
+| {entry["underlying_price"]:,.2f} | {entry["tactical_regime"].replace("_", " ").capitalize()} | {entry["atm_pcr_oi"]:.2f} | {net:+,.0f} | {entry["support_1"]:,.0f} | {entry["resistance_1"]:,.0f} | {entry["max_pain"]:,.0f} |
+
+[![NIFTY open interest at the latest close](reports/latest_oi_chart.png)](https://androntech1.github.io/eod-oi-analysis/)
+
+[Open the interactive dashboard](https://androntech1.github.io/eod-oi-analysis/) or read the [full report](reports/latest.md).
+"""
+        README_FILE.write_text(head + start + block + end + tail, encoding="utf-8", newline="\n")
 
     def print_cli_summary(self, analysis_result: Dict[str, Any]) -> None:
         """Concise, high-impact terminal summary."""

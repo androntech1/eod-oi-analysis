@@ -7,7 +7,7 @@ from datetime import datetime, date, timedelta, timezone
 from src.fetcher import build_bundle, fetch_bhavcopy
 from src.analyzer import OIAnalyzer
 from src.storage import StorageManager
-from src.visualizer import OIVisualizer
+from src.visualizer import generate_chart
 from src.reporter import OIReporter
 from src.config import REPORTS_DIR, SYMBOLS_CONFIG
 
@@ -123,7 +123,11 @@ def run(symbol: str = "NIFTY", date_str: str = None, since: str = None, skip_cha
         return None
 
     if not skip_chart:
-        OIVisualizer().generate_chart(result, history=storage.get_history(symbol, limit=15), filename="latest_oi_chart.png")
+        history = storage.get_history(symbol, limit=44)  # about two months
+        # README and its chart always show the newest NIFTY session, even after re-running an old date
+        if symbol == "NIFTY" and history[-1]["date"] == result["date"]:
+            generate_chart(result, history)
+            OIReporter().update_readme(history[-1])
     OIReporter().print_cli_summary(result)
 
     step_summary = os.getenv("GITHUB_STEP_SUMMARY")
@@ -139,7 +143,7 @@ def main():
     parser.add_argument("--history", action="store_true", help="Print table of all past recorded EOD sessions")
     parser.add_argument("--compare", nargs=2, metavar=("DATE_NEW", "DATE_OLD"), help="Compare two historical dates side-by-side (e.g. --compare 2026-09-29 2026-09-28)")
     parser.add_argument("--since", type=str, default=None, help="Re-fetch every session from YYYY-MM-DD to today")
-    parser.add_argument("--skip-chart", action="store_true", help="Skip matplotlib chart generation")
+    parser.add_argument("--skip-chart", action="store_true", help="Skip the README chart and summary")
     args = parser.parse_args()
 
     if args.history:

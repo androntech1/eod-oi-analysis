@@ -1,6 +1,8 @@
 # 📈 NSE EOD Open Interest & Directional Shift Analyzer
 
-**Live dashboard: https://androntech1.github.io/eod-oi-analysis/**
+[![EOD analysis](https://github.com/androntech1/eod-oi-analysis/actions/workflows/eod_oi_analysis.yml/badge.svg)](https://github.com/androntech1/eod-oi-analysis/actions/workflows/eod_oi_analysis.yml)
+
+**[Live dashboard](https://androntech1.github.io/eod-oi-analysis/)** | [BTST scanner](https://androntech1.github.io/btst/)
 
 An automated Open Interest (OI) analysis engine for NSE index options. It reads NSE's official end-of-day F&O file (bhavcopy), computes Put-Call Ratios, Max Pain, Support/Resistance walls and derivative buildups, and tracks day-over-day regime shifts.
 
@@ -8,9 +10,17 @@ GitHub Actions runs it every weekday evening (20:17 IST) with a catch-up the nex
 
 ---
 
-## 📊 Latest EOD Analysis Chart
+<!-- latest:start -->
+## Latest session: Tuesday, 15 December 2026
 
-![Latest EOD OI Chart](reports/latest_oi_chart.png)
+| Spot | Regime | PCR near spot | Net fresh OI | Support | Resistance | Max pain |
+| ---: | :--- | ---: | ---: | ---: | ---: | ---: |
+| 25,900.60 | Mild bullish bias | 1.10 | +100,656 | 26,000 | 26,000 | 26,000 |
+
+[![NIFTY open interest at the latest close](reports/latest_oi_chart.png)](https://androntech1.github.io/eod-oi-analysis/)
+
+[Open the interactive dashboard](https://androntech1.github.io/eod-oi-analysis/) or read the [full report](reports/latest.md).
+<!-- latest:end -->
 
 ---
 
@@ -28,7 +38,7 @@ GitHub Actions runs it every weekday evening (20:17 IST) with a catch-up the nex
 - **Directional Shift Detector**:
   - Compares today's snapshot with previous session to detect trend continuation or reversal (`BULLISH_REVERSAL`, `BEARISH_REVERSAL`, `BULL_CONTINUATION`, `BEAR_CONTINUATION`, `BREAKOUT`, `CONSOLIDATION`).
 - **Multi-Format Reporting**:
-  - 🎨 **PNG Chart**: High-resolution dark-mode visual card for GitHub README.
+  - 🎨 **PNG Chart**: The chart at the top of this README, redrawn after every session.
   - 📝 **Markdown**: Comprehensive EOD summary in `reports/` and GitHub Job Summary.
   - 🌐 **Interactive dashboard**: `docs/index.html`, a static page that reads `data/`. Trends, per-strike OI, session comparison.
 
@@ -106,8 +116,7 @@ eod-oi-analysis/
 │   ├── history.json                 # Fast-lookup historical time series
 │   └── snapshots/                   # Raw & analyzed EOD JSON snapshots
 ├── docs/
-│   ├── index.html                   # Interactive GitHub Pages Web Dashboard
-│   └── latest_oi_chart.png          # Visual chart for dashboard
+│   └── index.html                   # Interactive GitHub Pages Web Dashboard
 ├── reports/
 │   ├── latest.md                    # Latest EOD Markdown summary
 │   ├── latest_oi_chart.png          # Visual chart image embedded in README
