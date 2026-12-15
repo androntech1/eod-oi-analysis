@@ -791,13 +791,13 @@
   },
   "market_shift": {
     "has_previous_data": true,
-    "shift_status": "BULLISH_REVERSAL",
-    "headline": "\u26a1 MARKET DIRECTION SHIFT DETECTED: Bearish phase flipped to Bullish accumulation!",
+    "shift_status": "BULLISH_BREAKOUT",
+    "headline": "\ud83d\ude80 BREAKOUT EXPANSION: Rangebound trading resolved into Bullish expansion!",
     "spot_change": -257.2999999999993,
     "spot_change_pct": -0.98,
     "pcr_delta": 0.4,
     "pain_shift": 50.0,
-    "prev_verdict": "STRONG_BEARISH_EXPANSION",
+    "prev_verdict": "RANGEBOUND_CONSOLIDATION",
     "curr_verdict": "MILD_BULLISH_BIAS",
     "details": [
       "Spot Close: 26,150.55 -> 25,893.25 (-257.30 pts, -0.98%)",

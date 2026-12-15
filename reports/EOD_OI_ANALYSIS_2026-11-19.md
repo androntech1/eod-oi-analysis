@@ -1,13 +1,13 @@
 # 🧠 NIFTY EOD Smart Money & Directional Shift Intelligence
 **Date:** `2026-11-19` | **Market Close:** `19-Nov-2026 15:30:00` | **Weekly Expiry:** `23-Nov-2026` | **Monthly Expiry:** `23-Nov-2026`
 
-> ### ⚖️ Neutral Consolidation: Option writers pinning price inside S1-R1 corridor.
+> ### ⚡ MARKET DIRECTION SHIFT DETECTED: Bearish phase flipped to Bullish accumulation!
 
 ## 📈 Executive Intelligence Card
 ![EOD Smart Money OI Intelligence Card](latest_oi_chart.png)
 
 ## 🎯 Institutional Playbook & Action Plan for Next Session
-**Market Regime:** `RANGEBOUND CONSOLIDATION` — *Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.*
+**Market Regime:** `MILD BULLISH BIAS` — *Support holding firm with steady Put writing. Buy on dips towards S1.*
 
 | Tactical Component | Strategy & Trade Trigger |
 | :--- | :--- |
@@ -21,7 +21,7 @@
 ### ⚡ Trapped Writers & Smart Money Footprint
 - **Risk Alert:** Writers comfortable between Support 25,000 and Resistance 26,000.
 - **Actionable ATM Battleground PCR (ATM ±10):** `1.09` *(Unpolluted by far OTM hedge skew)*
-- **Intraday Additions PCR (ATM ±10):** `-2.40` *(Where fresh margin was deployed today)*
+- **Intraday Additions PCR (ATM ±10):** `9.99` *(Where fresh margin was deployed today)*
 - **Full Chain PCR:** `1.47` *(Included for reference; contains far OTM wing hedges)*
 
 ### 🔄 Day-over-Day Migration
@@ -31,9 +31,9 @@
 - Range Migration: Support 25,000 (prev: 25,000) | Resistance 26,000 (prev: 25,500)
 
 ### 🗓️ Tactical Weekly vs Structural Monthly Alignment
-- **Weekly Tactical View (23-Nov-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `1.09`)
-- **Monthly Structural View (23-Nov-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `1.09`)
-- **Alignment:** Weekly and Monthly trends are **congruent (RANGEBOUND CONSOLIDATION)**, reinforcing trend durability.
+- **Weekly Tactical View (23-Nov-2026):** `MILD BULLISH BIAS` (ATM PCR: `1.09`)
+- **Monthly Structural View (23-Nov-2026):** `MILD BULLISH BIAS` (ATM PCR: `1.09`)
+- **Alignment:** Weekly and Monthly trends are **congruent (MILD BULLISH BIAS)**, reinforcing trend durability.
 
 
 ---

@@ -100,7 +100,7 @@ class OIAnalyzer:
         atm_pe_chg = sum(s["pe_chg_oi"] for s in atm_window_strikes)
 
         atm_pcr_oi = round(atm_pe_oi / atm_ce_oi, 2) if atm_ce_oi > 0 else 1.0
-        atm_pcr_chg = round(atm_pe_chg / atm_ce_chg, 2) if atm_ce_chg != 0 else 1.0
+        atm_pcr_chg = self._flow_ratio(atm_pe_chg, atm_ce_chg)
 
         # Overall (Full Chain) PCR
         total_pcr_oi = round(tot_pe_oi / tot_ce_oi, 2) if tot_ce_oi > 0 else 1.0
@@ -159,6 +159,19 @@ class OIAnalyzer:
             "atm_window_strikes": atm_window_strikes,
             "all_strikes_count": len(parsed_strikes)
         }
+
+    @staticmethod
+    def _flow_ratio(pe_chg: float, ce_chg: float) -> float:
+        """
+        Bullish vs bearish OI flow: (puts added + calls closed) / (calls added + puts closed).
+        Equals pe_chg / ce_chg when both sides add. A plain quotient turns negative when one
+        side closes positions, which read as bearish even when it was calls being closed.
+        """
+        bullish = max(pe_chg, 0) + max(-ce_chg, 0)
+        bearish = max(ce_chg, 0) + max(-pe_chg, 0)
+        if bearish == 0:
+            return 9.99 if bullish else 1.0  # capped: nothing on the bearish side
+        return min(round(bullish / bearish, 2), 9.99)
 
     @staticmethod
     def _classify_buildup(price_change: float, oi_change: float, is_call: bool) -> str:

@@ -21,7 +21,7 @@
 ### ⚡ Trapped Writers & Smart Money Footprint
 - **Risk Alert:** Writers comfortable between Support 23,000 and Resistance 23,500.
 - **Actionable ATM Battleground PCR (ATM ±10):** `0.74` *(Unpolluted by far OTM hedge skew)*
-- **Intraday Additions PCR (ATM ±10):** `132.86` *(Where fresh margin was deployed today)*
+- **Intraday Additions PCR (ATM ±10):** `9.99` *(Where fresh margin was deployed today)*
 - **Full Chain PCR:** `1.67` *(Included for reference; contains far OTM wing hedges)*
 
 ### 🔄 Day-over-Day Migration

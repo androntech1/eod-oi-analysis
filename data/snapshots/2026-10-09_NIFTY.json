@@ -23,8 +23,8 @@
       "atm_ce_oi": 1352421.0,
       "atm_pe_oi": 1524892.0,
       "atm_pcr_oi": 1.13,
-      "atm_pcr_chg_oi": -1.34,
-      "pcr_chg_oi": -1.34
+      "atm_pcr_chg_oi": 9.99,
+      "pcr_chg_oi": 9.99
     },
     "sr_levels": {
       "resistance_1": 23000.0,
@@ -43,21 +43,21 @@
       "max_put_unwinding_strike": 22900.0
     },
     "sentiment": {
-      "verdict": "RANGEBOUND_CONSOLIDATION",
-      "badge_color": "#f59e0b",
+      "verdict": "MILD_BULLISH_BIAS",
+      "badge_color": "#34d399",
       "atm_pcr_oi": 1.13,
-      "atm_pcr_chg": -1.34,
+      "atm_pcr_chg": 9.99,
       "signals": [
-        "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
+        "Support holding firm with steady Put writing. Buy on dips towards S1.",
         "Writers comfortable between Support 22,500 and Resistance 23,000."
       ]
     },
     "playbook": {
-      "regime": "RANGEBOUND_CONSOLIDATION",
-      "regime_desc": "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
-      "color": "#f59e0b",
+      "regime": "MILD_BULLISH_BIAS",
+      "regime_desc": "Support holding firm with steady Put writing. Buy on dips towards S1.",
+      "color": "#34d399",
       "line_in_the_sand": 22500,
-      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 1.13 (Chg PCR: -1.34). The primary ceiling is locked at 23,000 (Highest Call OI), while the major institutional floor sits at 22,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 22,288 and 22,712.",
+      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 1.13 (Chg PCR: 9.99). The primary ceiling is locked at 23,000 (Highest Call OI), while the major institutional floor sits at 22,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 22,288 and 22,712.",
       "trapped_writers": [
         "Writers comfortable between Support 22,500 and Resistance 23,000."
       ],
@@ -67,12 +67,12 @@
       "expected_range": "22,288 - 22,712",
       "atm_straddle_pts": 211.8,
       "sentiment_meta": {
-        "verdict": "RANGEBOUND_CONSOLIDATION",
-        "badge_color": "#f59e0b",
+        "verdict": "MILD_BULLISH_BIAS",
+        "badge_color": "#34d399",
         "atm_pcr_oi": 1.13,
-        "atm_pcr_chg": -1.34,
+        "atm_pcr_chg": 9.99,
         "signals": [
-          "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
+          "Support holding firm with steady Put writing. Buy on dips towards S1.",
           "Writers comfortable between Support 22,500 and Resistance 23,000."
         ]
       }
@@ -416,8 +416,8 @@
       "atm_ce_oi": 412141.0,
       "atm_pe_oi": 457131.0,
       "atm_pcr_oi": 1.11,
-      "atm_pcr_chg_oi": 0.18,
-      "pcr_chg_oi": 0.18
+      "atm_pcr_chg_oi": 5.41,
+      "pcr_chg_oi": 5.41
     },
     "sr_levels": {
       "resistance_1": 23000.0,
@@ -436,21 +436,21 @@
       "max_put_unwinding_strike": 22200.0
     },
     "sentiment": {
-      "verdict": "RANGEBOUND_CONSOLIDATION",
-      "badge_color": "#f59e0b",
+      "verdict": "MILD_BULLISH_BIAS",
+      "badge_color": "#34d399",
       "atm_pcr_oi": 1.11,
-      "atm_pcr_chg": 0.18,
+      "atm_pcr_chg": 5.41,
       "signals": [
-        "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
+        "Support holding firm with steady Put writing. Buy on dips towards S1.",
         "Writers comfortable between Support 22,000 and Resistance 23,000."
       ]
     },
     "playbook": {
-      "regime": "RANGEBOUND_CONSOLIDATION",
-      "regime_desc": "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
-      "color": "#f59e0b",
+      "regime": "MILD_BULLISH_BIAS",
+      "regime_desc": "Support holding firm with steady Put writing. Buy on dips towards S1.",
+      "color": "#34d399",
       "line_in_the_sand": 22500,
-      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 1.11 (Chg PCR: 0.18). The primary ceiling is locked at 23,000 (Highest Call OI), while the major institutional floor sits at 22,000 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 21,963 and 23,037.",
+      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 1.11 (Chg PCR: 5.41). The primary ceiling is locked at 23,000 (Highest Call OI), while the major institutional floor sits at 22,000 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 21,963 and 23,037.",
       "trapped_writers": [
         "Writers comfortable between Support 22,000 and Resistance 23,000."
       ],
@@ -460,12 +460,12 @@
       "expected_range": "21,963 - 23,037",
       "atm_straddle_pts": 537.1,
       "sentiment_meta": {
-        "verdict": "RANGEBOUND_CONSOLIDATION",
-        "badge_color": "#f59e0b",
+        "verdict": "MILD_BULLISH_BIAS",
+        "badge_color": "#34d399",
         "atm_pcr_oi": 1.11,
-        "atm_pcr_chg": 0.18,
+        "atm_pcr_chg": 5.41,
         "signals": [
-          "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
+          "Support holding firm with steady Put writing. Buy on dips towards S1.",
           "Writers comfortable between Support 22,000 and Resistance 23,000."
         ]
       }
@@ -791,14 +791,14 @@
   },
   "market_shift": {
     "has_previous_data": true,
-    "shift_status": "RANGEBOUND_CONSOLIDATION",
-    "headline": "\u2696\ufe0f Neutral Consolidation: Option writers pinning price inside S1-R1 corridor.",
+    "shift_status": "BULLISH_REVERSAL",
+    "headline": "\u26a1 MARKET DIRECTION SHIFT DETECTED: Bearish phase flipped to Bullish accumulation!",
     "spot_change": 288.65000000000146,
     "spot_change_pct": 1.3,
     "pcr_delta": 0.38,
     "pain_shift": 100.0,
     "prev_verdict": "STRONG_BEARISH_EXPANSION",
-    "curr_verdict": "RANGEBOUND_CONSOLIDATION",
+    "curr_verdict": "MILD_BULLISH_BIAS",
     "details": [
       "Spot Close: 22,231.80 -> 22,520.45 (+288.65 pts, +1.30%)",
       "Actionable ATM PCR: 0.75 -> 1.13 (+0.38)",

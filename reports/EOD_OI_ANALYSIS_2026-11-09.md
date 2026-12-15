@@ -32,8 +32,8 @@
 
 ### 🗓️ Tactical Weekly vs Structural Monthly Alignment
 - **Weekly Tactical View (17-Nov-2026):** `MILD BEARISH PRESSURE` (ATM PCR: `0.71`)
-- **Monthly Structural View (23-Nov-2026):** `STRONG BEARISH EXPANSION` (ATM PCR: `0.68`)
-- **Alignment:** **Tactical divergence detected** between weekly momentum (`MILD BEARISH PRESSURE`) and monthly backdrop (`STRONG BEARISH EXPANSION`). Anticipate chop at S1/R1 boundaries.
+- **Monthly Structural View (23-Nov-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `0.68`)
+- **Alignment:** **Tactical divergence detected** between weekly momentum (`MILD BEARISH PRESSURE`) and monthly backdrop (`RANGEBOUND CONSOLIDATION`). Anticipate chop at S1/R1 boundaries.
 
 
 ---

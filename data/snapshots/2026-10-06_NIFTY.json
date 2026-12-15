@@ -416,8 +416,8 @@
       "atm_ce_oi": 371601.0,
       "atm_pe_oi": 396158.0,
       "atm_pcr_oi": 1.07,
-      "atm_pcr_chg_oi": -2.97,
-      "pcr_chg_oi": -2.97
+      "atm_pcr_chg_oi": 9.99,
+      "pcr_chg_oi": 9.99
     },
     "sr_levels": {
       "resistance_1": 23000.0,
@@ -436,21 +436,21 @@
       "max_put_unwinding_strike": 23100.0
     },
     "sentiment": {
-      "verdict": "RANGEBOUND_CONSOLIDATION",
-      "badge_color": "#f59e0b",
+      "verdict": "MILD_BULLISH_BIAS",
+      "badge_color": "#34d399",
       "atm_pcr_oi": 1.07,
-      "atm_pcr_chg": -2.97,
+      "atm_pcr_chg": 9.99,
       "signals": [
-        "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
+        "Support holding firm with steady Put writing. Buy on dips towards S1.",
         "Call writers trapped at 22,700 (Spot is trading above fresh call addition). Short covering trigger active!"
       ]
     },
     "playbook": {
-      "regime": "RANGEBOUND_CONSOLIDATION",
-      "regime_desc": "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
-      "color": "#f59e0b",
+      "regime": "MILD_BULLISH_BIAS",
+      "regime_desc": "Support holding firm with steady Put writing. Buy on dips towards S1.",
+      "color": "#34d399",
       "line_in_the_sand": 22800,
-      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 1.07 (Chg PCR: -2.97). The primary ceiling is locked at 23,000 (Highest Call OI), while the major institutional floor sits at 22,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 22,255 and 23,345.",
+      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 1.07 (Chg PCR: 9.99). The primary ceiling is locked at 23,000 (Highest Call OI), while the major institutional floor sits at 22,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 22,255 and 23,345.",
       "trapped_writers": [
         "Call writers trapped at 22,700 (Spot is trading above fresh call addition). Short covering trigger active!"
       ],
@@ -460,12 +460,12 @@
       "expected_range": "22,255 - 23,345",
       "atm_straddle_pts": 545.0,
       "sentiment_meta": {
-        "verdict": "RANGEBOUND_CONSOLIDATION",
-        "badge_color": "#f59e0b",
+        "verdict": "MILD_BULLISH_BIAS",
+        "badge_color": "#34d399",
         "atm_pcr_oi": 1.07,
-        "atm_pcr_chg": -2.97,
+        "atm_pcr_chg": 9.99,
         "signals": [
-          "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
+          "Support holding firm with steady Put writing. Buy on dips towards S1.",
           "Call writers trapped at 22,700 (Spot is trading above fresh call addition). Short covering trigger active!"
         ]
       }

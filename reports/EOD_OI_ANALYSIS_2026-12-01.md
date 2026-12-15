@@ -1,7 +1,7 @@
 # 🧠 NIFTY EOD Smart Money & Directional Shift Intelligence
 **Date:** `2026-12-01` | **Market Close:** `01-Dec-2026 15:30:00` | **Weekly Expiry:** `08-Dec-2026` | **Monthly Expiry:** `29-Dec-2026`
 
-> ### ⚡ MARKET DIRECTION SHIFT DETECTED: Bearish phase flipped to Bullish accumulation!
+> ### 🚀 BREAKOUT EXPANSION: Rangebound trading resolved into Bullish expansion!
 
 ## 📈 Executive Intelligence Card
 ![EOD Smart Money OI Intelligence Card](latest_oi_chart.png)

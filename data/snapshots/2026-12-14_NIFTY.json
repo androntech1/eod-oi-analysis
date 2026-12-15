@@ -23,8 +23,8 @@
       "atm_ce_oi": 1955365.0,
       "atm_pe_oi": 1269600.0,
       "atm_pcr_oi": 0.65,
-      "atm_pcr_chg_oi": -0.03,
-      "pcr_chg_oi": -0.03
+      "atm_pcr_chg_oi": 0.0,
+      "pcr_chg_oi": 0.0
     },
     "sr_levels": {
       "resistance_1": 26000.0,
@@ -46,7 +46,7 @@
       "verdict": "STRONG_BEARISH_EXPANSION",
       "badge_color": "#ef4444",
       "atm_pcr_oi": 0.65,
-      "atm_pcr_chg": -0.03,
+      "atm_pcr_chg": 0.0,
       "signals": [
         "Heavy Call writing advancing lower. Bears dominating overhead supply.",
         "Writers comfortable between Support 25,500 and Resistance 26,000."
@@ -57,7 +57,7 @@
       "regime_desc": "Heavy Call writing advancing lower. Bears dominating overhead supply.",
       "color": "#ef4444",
       "line_in_the_sand": 25950,
-      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 0.65 (Chg PCR: -0.03). The primary ceiling is locked at 26,000 (Highest Call OI), while the major institutional floor sits at 25,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 25,748 and 26,152.",
+      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 0.65 (Chg PCR: 0.00). The primary ceiling is locked at 26,000 (Highest Call OI), while the major institutional floor sits at 25,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 25,748 and 26,152.",
       "trapped_writers": [
         "Writers comfortable between Support 25,500 and Resistance 26,000."
       ],
@@ -70,7 +70,7 @@
         "verdict": "STRONG_BEARISH_EXPANSION",
         "badge_color": "#ef4444",
         "atm_pcr_oi": 0.65,
-        "atm_pcr_chg": -0.03,
+        "atm_pcr_chg": 0.0,
         "signals": [
           "Heavy Call writing advancing lower. Bears dominating overhead supply.",
           "Writers comfortable between Support 25,500 and Resistance 26,000."
@@ -791,13 +791,13 @@
   },
   "market_shift": {
     "has_previous_data": true,
-    "shift_status": "BEARISH_BREAKDOWN",
-    "headline": "\ud83d\udd3b BREAKDOWN EXPANSION: Support gave way to aggressive Bearish selling!",
+    "shift_status": "BEARISH_REVERSAL",
+    "headline": "\u26a0\ufe0f MARKET DIRECTION SHIFT DETECTED: Bull run rejected into Bearish distribution!",
     "spot_change": 9.700000000000728,
     "spot_change_pct": 0.04,
     "pcr_delta": -0.56,
     "pain_shift": 0.0,
-    "prev_verdict": "RANGEBOUND_CONSOLIDATION",
+    "prev_verdict": "MILD_BULLISH_BIAS",
     "curr_verdict": "STRONG_BEARISH_EXPANSION",
     "details": [
       "Spot Close: 25,921.80 -> 25,931.50 (+9.70 pts, +0.04%)",

@@ -7,7 +7,7 @@
 ![EOD Smart Money OI Intelligence Card](latest_oi_chart.png)
 
 ## 🎯 Institutional Playbook & Action Plan for Next Session
-**Market Regime:** `STRONG BEARISH EXPANSION` — *Heavy Call writing advancing lower. Bears dominating overhead supply.*
+**Market Regime:** `RANGEBOUND CONSOLIDATION` — *Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.*
 
 | Tactical Component | Strategy & Trade Trigger |
 | :--- | :--- |
@@ -21,7 +21,7 @@
 ### ⚡ Trapped Writers & Smart Money Footprint
 - **Risk Alert:** Writers comfortable between Support 24,600 and Resistance 25,000.
 - **Actionable ATM Battleground PCR (ATM ±10):** `0.59` *(Unpolluted by far OTM hedge skew)*
-- **Intraday Additions PCR (ATM ±10):** `-4.61` *(Where fresh margin was deployed today)*
+- **Intraday Additions PCR (ATM ±10):** `9.99` *(Where fresh margin was deployed today)*
 - **Full Chain PCR:** `1.65` *(Included for reference; contains far OTM wing hedges)*
 
 ### 🔄 Day-over-Day Migration
@@ -31,9 +31,9 @@
 - Range Migration: Support 24,600 (prev: 24,400) | Resistance 25,000 (prev: 25,000)
 
 ### 🗓️ Tactical Weekly vs Structural Monthly Alignment
-- **Weekly Tactical View (09-Nov-2026):** `STRONG BEARISH EXPANSION` (ATM PCR: `0.59`)
+- **Weekly Tactical View (09-Nov-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `0.59`)
 - **Monthly Structural View (23-Nov-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `0.50`)
-- **Alignment:** **Tactical divergence detected** between weekly momentum (`STRONG BEARISH EXPANSION`) and monthly backdrop (`RANGEBOUND CONSOLIDATION`). Anticipate chop at S1/R1 boundaries.
+- **Alignment:** Weekly and Monthly trends are **congruent (RANGEBOUND CONSOLIDATION)**, reinforcing trend durability.
 
 
 ---

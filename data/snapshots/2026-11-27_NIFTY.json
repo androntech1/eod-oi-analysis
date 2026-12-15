@@ -23,8 +23,8 @@
       "atm_ce_oi": 1481127.0,
       "atm_pe_oi": 1038771.0,
       "atm_pcr_oi": 0.7,
-      "atm_pcr_chg_oi": -0.12,
-      "pcr_chg_oi": -0.12
+      "atm_pcr_chg_oi": 0.0,
+      "pcr_chg_oi": 0.0
     },
     "sr_levels": {
       "resistance_1": 26000.0,
@@ -46,7 +46,7 @@
       "verdict": "STRONG_BEARISH_EXPANSION",
       "badge_color": "#ef4444",
       "atm_pcr_oi": 0.7,
-      "atm_pcr_chg": -0.12,
+      "atm_pcr_chg": 0.0,
       "signals": [
         "Heavy Call writing advancing lower. Bears dominating overhead supply.",
         "Writers comfortable between Support 25,500 and Resistance 26,000."
@@ -57,7 +57,7 @@
       "regime_desc": "Heavy Call writing advancing lower. Bears dominating overhead supply.",
       "color": "#ef4444",
       "line_in_the_sand": 25600,
-      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 0.70 (Chg PCR: -0.12). The primary ceiling is locked at 26,000 (Highest Call OI), while the major institutional floor sits at 25,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 25,298 and 25,902.",
+      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 0.70 (Chg PCR: 0.00). The primary ceiling is locked at 26,000 (Highest Call OI), while the major institutional floor sits at 25,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 25,298 and 25,902.",
       "trapped_writers": [
         "Writers comfortable between Support 25,500 and Resistance 26,000."
       ],
@@ -70,7 +70,7 @@
         "verdict": "STRONG_BEARISH_EXPANSION",
         "badge_color": "#ef4444",
         "atm_pcr_oi": 0.7,
-        "atm_pcr_chg": -0.12,
+        "atm_pcr_chg": 0.0,
         "signals": [
           "Heavy Call writing advancing lower. Bears dominating overhead supply.",
           "Writers comfortable between Support 25,500 and Resistance 26,000."

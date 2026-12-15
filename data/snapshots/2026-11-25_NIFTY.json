@@ -416,8 +416,8 @@
       "atm_ce_oi": 262360.8461538461,
       "atm_pe_oi": 275865.6923076923,
       "atm_pcr_oi": 1.05,
-      "atm_pcr_chg_oi": -1.89,
-      "pcr_chg_oi": -1.89
+      "atm_pcr_chg_oi": 9.99,
+      "pcr_chg_oi": 9.99
     },
     "sr_levels": {
       "resistance_1": 26000.0,
@@ -436,21 +436,21 @@
       "max_put_unwinding_strike": 25500.0
     },
     "sentiment": {
-      "verdict": "RANGEBOUND_CONSOLIDATION",
-      "badge_color": "#f59e0b",
+      "verdict": "MILD_BULLISH_BIAS",
+      "badge_color": "#34d399",
       "atm_pcr_oi": 1.05,
-      "atm_pcr_chg": -1.89,
+      "atm_pcr_chg": 9.99,
       "signals": [
-        "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
+        "Support holding firm with steady Put writing. Buy on dips towards S1.",
         "Put writers trapped at 26,000 (Spot closed below fresh put addition). Long liquidation pressure elevated!"
       ]
     },
     "playbook": {
-      "regime": "RANGEBOUND_CONSOLIDATION",
-      "regime_desc": "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
-      "color": "#f59e0b",
+      "regime": "MILD_BULLISH_BIAS",
+      "regime_desc": "Support holding firm with steady Put writing. Buy on dips towards S1.",
+      "color": "#34d399",
       "line_in_the_sand": 25800,
-      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 1.05 (Chg PCR: -1.89). The primary ceiling is locked at 26,000 (Highest Call OI), while the major institutional floor sits at 25,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 24,854 and 26,746.",
+      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 1.05 (Chg PCR: 9.99). The primary ceiling is locked at 26,000 (Highest Call OI), while the major institutional floor sits at 25,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 24,854 and 26,746.",
       "trapped_writers": [
         "Put writers trapped at 26,000 (Spot closed below fresh put addition). Long liquidation pressure elevated!"
       ],
@@ -460,12 +460,12 @@
       "expected_range": "24,854 - 26,746",
       "atm_straddle_pts": 946.0,
       "sentiment_meta": {
-        "verdict": "RANGEBOUND_CONSOLIDATION",
-        "badge_color": "#f59e0b",
+        "verdict": "MILD_BULLISH_BIAS",
+        "badge_color": "#34d399",
         "atm_pcr_oi": 1.05,
-        "atm_pcr_chg": -1.89,
+        "atm_pcr_chg": 9.99,
         "signals": [
-          "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
+          "Support holding firm with steady Put writing. Buy on dips towards S1.",
           "Put writers trapped at 26,000 (Spot closed below fresh put addition). Long liquidation pressure elevated!"
         ]
       }

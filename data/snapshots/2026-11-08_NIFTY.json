@@ -791,13 +791,13 @@
   },
   "market_shift": {
     "has_previous_data": true,
-    "shift_status": "BEAR_CONTINUATION",
-    "headline": "\ud83d\udd34 Bear Phase Continues: Persistent Call additions capping rallies.",
+    "shift_status": "BEARISH_BREAKDOWN",
+    "headline": "\ud83d\udd3b BREAKDOWN EXPANSION: Support gave way to aggressive Bearish selling!",
     "spot_change": -43.94999999999709,
     "spot_change_pct": -0.18,
     "pcr_delta": 0.15,
     "pain_shift": 100.0,
-    "prev_verdict": "STRONG_BEARISH_EXPANSION",
+    "prev_verdict": "RANGEBOUND_CONSOLIDATION",
     "curr_verdict": "MILD_BEARISH_PRESSURE",
     "details": [
       "Spot Close: 25,030.35 -> 24,986.40 (-43.95 pts, -0.18%)",

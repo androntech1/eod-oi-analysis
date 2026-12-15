@@ -32,8 +32,8 @@
 
 ### 🗓️ Tactical Weekly vs Structural Monthly Alignment
 - **Weekly Tactical View (13-Oct-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `0.78`)
-- **Monthly Structural View (27-Oct-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `1.07`)
-- **Alignment:** Weekly and Monthly trends are **congruent (RANGEBOUND CONSOLIDATION)**, reinforcing trend durability.
+- **Monthly Structural View (27-Oct-2026):** `MILD BULLISH BIAS` (ATM PCR: `1.07`)
+- **Alignment:** **Tactical divergence detected** between weekly momentum (`RANGEBOUND CONSOLIDATION`) and monthly backdrop (`MILD BULLISH BIAS`). Anticipate chop at S1/R1 boundaries.
 
 
 ---

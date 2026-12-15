@@ -21,7 +21,7 @@
 ### ⚡ Trapped Writers & Smart Money Footprint
 - **Risk Alert:** Call writers trapped at 22,600 (Spot is trading above fresh call addition). Short covering trigger active!
 - **Actionable ATM Battleground PCR (ATM ±10):** `0.91` *(Unpolluted by far OTM hedge skew)*
-- **Intraday Additions PCR (ATM ±10):** `25.96` *(Where fresh margin was deployed today)*
+- **Intraday Additions PCR (ATM ±10):** `9.99` *(Where fresh margin was deployed today)*
 - **Full Chain PCR:** `0.82` *(Included for reference; contains far OTM wing hedges)*
 
 ### 🔄 Day-over-Day Migration

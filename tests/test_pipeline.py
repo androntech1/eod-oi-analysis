@@ -30,6 +30,14 @@ def test_pipeline():
     assert analyzer._classify_buildup(-10, 5000, is_call=True) == "Short Buildup (Call Writing)"
     assert analyzer._classify_buildup(10, -5000, is_call=True) == "Short Covering (Bullish Squeeze)"
 
+    # Flow ratio keeps its direction when a side closes positions
+    flow = analyzer._flow_ratio
+    assert flow(150, 100) == 1.5           # both added: plain ratio
+    assert flow(714046, -80840) == 9.99    # puts added, calls closed: bullish
+    assert flow(-99344, 827369) == 0       # puts closed, calls added: bearish
+    assert flow(-100, -200) == 2           # both closed, more calls: bullish
+    assert flow(0, 0) == 1
+
     # 2. Test Directional Shift Detection
     prev_summary = {
         "underlying_price": 22600.0,

@@ -1,7 +1,7 @@
 # 🧠 NIFTY EOD Smart Money & Directional Shift Intelligence
 **Date:** `2026-12-14` | **Market Close:** `14-Dec-2026 15:30:00` | **Weekly Expiry:** `15-Dec-2026` | **Monthly Expiry:** `29-Dec-2026`
 
-> ### 🔻 BREAKDOWN EXPANSION: Support gave way to aggressive Bearish selling!
+> ### ⚠️ MARKET DIRECTION SHIFT DETECTED: Bull run rejected into Bearish distribution!
 
 ## 📈 Executive Intelligence Card
 ![EOD Smart Money OI Intelligence Card](latest_oi_chart.png)
@@ -21,7 +21,7 @@
 ### ⚡ Trapped Writers & Smart Money Footprint
 - **Risk Alert:** Writers comfortable between Support 25,500 and Resistance 26,000.
 - **Actionable ATM Battleground PCR (ATM ±10):** `0.65` *(Unpolluted by far OTM hedge skew)*
-- **Intraday Additions PCR (ATM ±10):** `-0.03` *(Where fresh margin was deployed today)*
+- **Intraday Additions PCR (ATM ±10):** `0.00` *(Where fresh margin was deployed today)*
 - **Full Chain PCR:** `0.75` *(Included for reference; contains far OTM wing hedges)*
 
 ### 🔄 Day-over-Day Migration

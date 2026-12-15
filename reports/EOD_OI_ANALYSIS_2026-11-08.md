@@ -1,7 +1,7 @@
 # 🧠 NIFTY EOD Smart Money & Directional Shift Intelligence
 **Date:** `2026-11-08` | **Market Close:** `08-Nov-2026 15:30:00` | **Weekly Expiry:** `09-Nov-2026` | **Monthly Expiry:** `23-Nov-2026`
 
-> ### 🔴 Bear Phase Continues: Persistent Call additions capping rallies.
+> ### 🔻 BREAKDOWN EXPANSION: Support gave way to aggressive Bearish selling!
 
 ## 📈 Executive Intelligence Card
 ![EOD Smart Money OI Intelligence Card](latest_oi_chart.png)

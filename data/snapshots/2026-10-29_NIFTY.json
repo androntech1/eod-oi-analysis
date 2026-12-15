@@ -23,8 +23,8 @@
       "atm_ce_oi": 1011769.0,
       "atm_pe_oi": 1043858.0,
       "atm_pcr_oi": 1.03,
-      "atm_pcr_chg_oi": 13.13,
-      "pcr_chg_oi": 13.13
+      "atm_pcr_chg_oi": 9.99,
+      "pcr_chg_oi": 9.99
     },
     "sr_levels": {
       "resistance_1": 23400.0,
@@ -46,7 +46,7 @@
       "verdict": "RANGEBOUND_CONSOLIDATION",
       "badge_color": "#f59e0b",
       "atm_pcr_oi": 1.03,
-      "atm_pcr_chg": 13.13,
+      "atm_pcr_chg": 9.99,
       "signals": [
         "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
         "Writers comfortable between Support 22,700 and Resistance 23,400."
@@ -57,7 +57,7 @@
       "regime_desc": "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
       "color": "#f59e0b",
       "line_in_the_sand": 22950,
-      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 1.03 (Chg PCR: 13.13). The primary ceiling is locked at 23,400 (Highest Call OI), while the major institutional floor sits at 22,700 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 22,670 and 23,230.",
+      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 1.03 (Chg PCR: 9.99). The primary ceiling is locked at 23,400 (Highest Call OI), while the major institutional floor sits at 22,700 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 22,670 and 23,230.",
       "trapped_writers": [
         "Writers comfortable between Support 22,700 and Resistance 23,400."
       ],
@@ -70,7 +70,7 @@
         "verdict": "RANGEBOUND_CONSOLIDATION",
         "badge_color": "#f59e0b",
         "atm_pcr_oi": 1.03,
-        "atm_pcr_chg": 13.13,
+        "atm_pcr_chg": 9.99,
         "signals": [
           "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
           "Writers comfortable between Support 22,700 and Resistance 23,400."
@@ -416,8 +416,8 @@
       "atm_ce_oi": 321662.0,
       "atm_pe_oi": 353472.0,
       "atm_pcr_oi": 1.1,
-      "atm_pcr_chg_oi": 0.08,
-      "pcr_chg_oi": 0.08
+      "atm_pcr_chg_oi": 9.99,
+      "pcr_chg_oi": 9.99
     },
     "sr_levels": {
       "resistance_1": 23000.0,
@@ -436,21 +436,21 @@
       "max_put_unwinding_strike": 22600.0
     },
     "sentiment": {
-      "verdict": "RANGEBOUND_CONSOLIDATION",
-      "badge_color": "#f59e0b",
+      "verdict": "MILD_BULLISH_BIAS",
+      "badge_color": "#34d399",
       "atm_pcr_oi": 1.1,
-      "atm_pcr_chg": 0.08,
+      "atm_pcr_chg": 9.99,
       "signals": [
-        "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
+        "Support holding firm with steady Put writing. Buy on dips towards S1.",
         "Writers comfortable between Support 23,000 and Resistance 23,000."
       ]
     },
     "playbook": {
-      "regime": "RANGEBOUND_CONSOLIDATION",
-      "regime_desc": "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
-      "color": "#f59e0b",
+      "regime": "MILD_BULLISH_BIAS",
+      "regime_desc": "Support holding firm with steady Put writing. Buy on dips towards S1.",
+      "color": "#34d399",
       "line_in_the_sand": 22950,
-      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 1.10 (Chg PCR: 0.08). The primary ceiling is locked at 23,000 (Highest Call OI), while the major institutional floor sits at 23,000 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 22,262 and 23,638.",
+      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 1.10 (Chg PCR: 9.99). The primary ceiling is locked at 23,000 (Highest Call OI), while the major institutional floor sits at 23,000 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 22,262 and 23,638.",
       "trapped_writers": [
         "Writers comfortable between Support 23,000 and Resistance 23,000."
       ],
@@ -460,12 +460,12 @@
       "expected_range": "22,262 - 23,638",
       "atm_straddle_pts": 688.5,
       "sentiment_meta": {
-        "verdict": "RANGEBOUND_CONSOLIDATION",
-        "badge_color": "#f59e0b",
+        "verdict": "MILD_BULLISH_BIAS",
+        "badge_color": "#34d399",
         "atm_pcr_oi": 1.1,
-        "atm_pcr_chg": 0.08,
+        "atm_pcr_chg": 9.99,
         "signals": [
-          "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
+          "Support holding firm with steady Put writing. Buy on dips towards S1.",
           "Writers comfortable between Support 23,000 and Resistance 23,000."
         ]
       }

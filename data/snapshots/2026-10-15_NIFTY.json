@@ -23,8 +23,8 @@
       "atm_ce_oi": 1182669.0,
       "atm_pe_oi": 1212154.0,
       "atm_pcr_oi": 1.02,
-      "atm_pcr_chg_oi": -2.63,
-      "pcr_chg_oi": -2.63
+      "atm_pcr_chg_oi": 9.99,
+      "pcr_chg_oi": 9.99
     },
     "sr_levels": {
       "resistance_1": 23500.0,
@@ -46,7 +46,7 @@
       "verdict": "RANGEBOUND_CONSOLIDATION",
       "badge_color": "#f59e0b",
       "atm_pcr_oi": 1.02,
-      "atm_pcr_chg": -2.63,
+      "atm_pcr_chg": 9.99,
       "signals": [
         "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
         "Writers comfortable between Support 22,500 and Resistance 23,500."
@@ -57,7 +57,7 @@
       "regime_desc": "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
       "color": "#f59e0b",
       "line_in_the_sand": 23000,
-      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 1.02 (Chg PCR: -2.63). The primary ceiling is locked at 23,500 (Highest Call OI), while the major institutional floor sits at 22,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 22,768 and 23,232.",
+      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 1.02 (Chg PCR: 9.99). The primary ceiling is locked at 23,500 (Highest Call OI), while the major institutional floor sits at 22,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 22,768 and 23,232.",
       "trapped_writers": [
         "Writers comfortable between Support 22,500 and Resistance 23,500."
       ],
@@ -70,7 +70,7 @@
         "verdict": "RANGEBOUND_CONSOLIDATION",
         "badge_color": "#f59e0b",
         "atm_pcr_oi": 1.02,
-        "atm_pcr_chg": -2.63,
+        "atm_pcr_chg": 9.99,
         "signals": [
           "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
           "Writers comfortable between Support 22,500 and Resistance 23,500."
@@ -416,8 +416,8 @@
       "atm_ce_oi": 627917.0,
       "atm_pe_oi": 554508.0,
       "atm_pcr_oi": 0.88,
-      "atm_pcr_chg_oi": -0.45,
-      "pcr_chg_oi": -0.45
+      "atm_pcr_chg_oi": 9.99,
+      "pcr_chg_oi": 9.99
     },
     "sr_levels": {
       "resistance_1": 23500.0,
@@ -436,21 +436,21 @@
       "max_put_unwinding_strike": 23300.0
     },
     "sentiment": {
-      "verdict": "MILD_BEARISH_PRESSURE",
-      "badge_color": "#f87171",
+      "verdict": "RANGEBOUND_CONSOLIDATION",
+      "badge_color": "#f59e0b",
       "atm_pcr_oi": 0.88,
-      "atm_pcr_chg": -0.45,
+      "atm_pcr_chg": 9.99,
       "signals": [
-        "Overhead Call supply capping upside rallies. Sell on rise near R1.",
+        "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
         "Writers comfortable between Support 22,500 and Resistance 23,500."
       ]
     },
     "playbook": {
-      "regime": "MILD_BEARISH_PRESSURE",
-      "regime_desc": "Overhead Call supply capping upside rallies. Sell on rise near R1.",
-      "color": "#f87171",
+      "regime": "RANGEBOUND_CONSOLIDATION",
+      "regime_desc": "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
+      "color": "#f59e0b",
       "line_in_the_sand": 23000,
-      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 0.88 (Chg PCR: -0.45). The primary ceiling is locked at 23,500 (Highest Call OI), while the major institutional floor sits at 22,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 22,593 and 23,407.",
+      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 0.88 (Chg PCR: 9.99). The primary ceiling is locked at 23,500 (Highest Call OI), while the major institutional floor sits at 22,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 22,593 and 23,407.",
       "trapped_writers": [
         "Writers comfortable between Support 22,500 and Resistance 23,500."
       ],
@@ -460,12 +460,12 @@
       "expected_range": "22,593 - 23,407",
       "atm_straddle_pts": 407.0,
       "sentiment_meta": {
-        "verdict": "MILD_BEARISH_PRESSURE",
-        "badge_color": "#f87171",
+        "verdict": "RANGEBOUND_CONSOLIDATION",
+        "badge_color": "#f59e0b",
         "atm_pcr_oi": 0.88,
-        "atm_pcr_chg": -0.45,
+        "atm_pcr_chg": 9.99,
         "signals": [
-          "Overhead Call supply capping upside rallies. Sell on rise near R1.",
+          "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
           "Writers comfortable between Support 22,500 and Resistance 23,500."
         ]
       }

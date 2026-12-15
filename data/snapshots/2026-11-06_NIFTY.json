@@ -23,8 +23,8 @@
       "atm_ce_oi": 1116232.0,
       "atm_pe_oi": 656183.0,
       "atm_pcr_oi": 0.59,
-      "atm_pcr_chg_oi": -4.61,
-      "pcr_chg_oi": -4.61
+      "atm_pcr_chg_oi": 9.99,
+      "pcr_chg_oi": 9.99
     },
     "sr_levels": {
       "resistance_1": 25000.0,
@@ -43,21 +43,21 @@
       "max_put_unwinding_strike": null
     },
     "sentiment": {
-      "verdict": "STRONG_BEARISH_EXPANSION",
-      "badge_color": "#ef4444",
+      "verdict": "RANGEBOUND_CONSOLIDATION",
+      "badge_color": "#f59e0b",
       "atm_pcr_oi": 0.59,
-      "atm_pcr_chg": -4.61,
+      "atm_pcr_chg": 9.99,
       "signals": [
-        "Heavy Call writing advancing lower. Bears dominating overhead supply.",
+        "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
         "Writers comfortable between Support 24,600 and Resistance 25,000."
       ]
     },
     "playbook": {
-      "regime": "STRONG_BEARISH_EXPANSION",
-      "regime_desc": "Heavy Call writing advancing lower. Bears dominating overhead supply.",
-      "color": "#ef4444",
+      "regime": "RANGEBOUND_CONSOLIDATION",
+      "regime_desc": "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
+      "color": "#f59e0b",
       "line_in_the_sand": 25050,
-      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 0.59 (Chg PCR: -4.61). The primary ceiling is locked at 25,000 (Highest Call OI), while the major institutional floor sits at 24,600 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 24,686 and 25,414.",
+      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 0.59 (Chg PCR: 9.99). The primary ceiling is locked at 25,000 (Highest Call OI), while the major institutional floor sits at 24,600 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 24,686 and 25,414.",
       "trapped_writers": [
         "Writers comfortable between Support 24,600 and Resistance 25,000."
       ],
@@ -67,12 +67,12 @@
       "expected_range": "24,686 - 25,414",
       "atm_straddle_pts": 364.0,
       "sentiment_meta": {
-        "verdict": "STRONG_BEARISH_EXPANSION",
-        "badge_color": "#ef4444",
+        "verdict": "RANGEBOUND_CONSOLIDATION",
+        "badge_color": "#f59e0b",
         "atm_pcr_oi": 0.59,
-        "atm_pcr_chg": -4.61,
+        "atm_pcr_chg": 9.99,
         "signals": [
-          "Heavy Call writing advancing lower. Bears dominating overhead supply.",
+          "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
           "Writers comfortable between Support 24,600 and Resistance 25,000."
         ]
       }
@@ -797,8 +797,8 @@
     "spot_change_pct": 2.01,
     "pcr_delta": -0.1,
     "pain_shift": 350.0,
-    "prev_verdict": "STRONG_BEARISH_EXPANSION",
-    "curr_verdict": "STRONG_BEARISH_EXPANSION",
+    "prev_verdict": "RANGEBOUND_CONSOLIDATION",
+    "curr_verdict": "RANGEBOUND_CONSOLIDATION",
     "details": [
       "Spot Close: 24,536.60 -> 25,030.35 (+493.75 pts, +2.01%)",
       "Actionable ATM PCR: 0.69 -> 0.59 (-0.10)",

@@ -21,7 +21,7 @@
 ### ⚡ Trapped Writers & Smart Money Footprint
 - **Risk Alert:** Writers comfortable between Support 22,700 and Resistance 23,400.
 - **Actionable ATM Battleground PCR (ATM ±10):** `1.03` *(Unpolluted by far OTM hedge skew)*
-- **Intraday Additions PCR (ATM ±10):** `13.13` *(Where fresh margin was deployed today)*
+- **Intraday Additions PCR (ATM ±10):** `9.99` *(Where fresh margin was deployed today)*
 - **Full Chain PCR:** `1.44` *(Included for reference; contains far OTM wing hedges)*
 
 ### 🔄 Day-over-Day Migration
@@ -32,8 +32,8 @@
 
 ### 🗓️ Tactical Weekly vs Structural Monthly Alignment
 - **Weekly Tactical View (03-Nov-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `1.03`)
-- **Monthly Structural View (23-Nov-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `1.10`)
-- **Alignment:** Weekly and Monthly trends are **congruent (RANGEBOUND CONSOLIDATION)**, reinforcing trend durability.
+- **Monthly Structural View (23-Nov-2026):** `MILD BULLISH BIAS` (ATM PCR: `1.10`)
+- **Alignment:** **Tactical divergence detected** between weekly momentum (`RANGEBOUND CONSOLIDATION`) and monthly backdrop (`MILD BULLISH BIAS`). Anticipate chop at S1/R1 boundaries.
 
 
 ---
