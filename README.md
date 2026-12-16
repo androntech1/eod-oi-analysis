@@ -11,11 +11,11 @@ GitHub Actions runs it every weekday evening (20:17 IST) with a catch-up the nex
 ---
 
 <!-- latest:start -->
-## Latest session: Tuesday, 15 December 2026
+## Latest session: Wednesday, 16 December 2026
 
 | Spot | Regime | PCR near spot | Net fresh OI | Support | Resistance | Max pain |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| 25,900.60 | Mild bullish bias | 1.10 | +100,656 | 26,000 | 26,000 | 26,000 |
+| 25,666.70 | Mild bearish pressure | 0.87 | -463,338 | 25,200 | 26,000 | 25,800 |
 
 [![NIFTY open interest at the latest close](reports/latest_oi_chart.png)](https://androntech1.github.io/eod-oi-analysis/)
 
