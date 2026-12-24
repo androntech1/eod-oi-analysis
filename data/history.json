@@ -1139,6 +1139,25 @@
       "resistance_1": 26000.0,
       "monthly_atm_pcr": 0.78,
       "shift_verdict": "BEARISH_BREAKDOWN"
+    },
+    {
+      "date": "2026-12-24",
+      "timestamp": "24-Dec-2026 15:30:00",
+      "underlying_price": 25280.4,
+      "active_weekly_expiry": "29-Dec-2026",
+      "active_monthly_expiry": "29-Dec-2026",
+      "atm_pcr_oi": 0.78,
+      "atm_ce_chg": 601302.8461538461,
+      "atm_pe_chg": -52343.07692307694,
+      "atm_straddle": 215.4,
+      "atm_pcr_chg_oi": 0.0,
+      "full_chain_pcr_oi": 0.64,
+      "max_pain": 25400.0,
+      "tactical_regime": "MILD_BEARISH_PRESSURE",
+      "support_1": 25000.0,
+      "resistance_1": 25500.0,
+      "monthly_atm_pcr": 0.78,
+      "shift_verdict": "BEAR_CONTINUATION"
     }
   ]
 }

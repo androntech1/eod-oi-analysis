@@ -1,7 +1,7 @@
 # 🧠 NIFTY EOD Smart Money & Directional Shift Intelligence
-**Date:** `2026-12-23` | **Market Close:** `23-Dec-2026 15:30:00` | **Weekly Expiry:** `29-Dec-2026` | **Monthly Expiry:** `29-Dec-2026`
+**Date:** `2026-12-24` | **Market Close:** `24-Dec-2026 15:30:00` | **Weekly Expiry:** `29-Dec-2026` | **Monthly Expiry:** `29-Dec-2026`
 
-> ### 🔻 BREAKDOWN EXPANSION: Support gave way to aggressive Bearish selling!
+> ### 🔴 Bear Phase Continues: Persistent Call additions capping rallies.
 
 ## 📈 Executive Intelligence Card
 ![EOD Smart Money OI Intelligence Card](latest_oi_chart.png)
@@ -11,24 +11,24 @@
 
 | Tactical Component | Strategy & Trade Trigger |
 | :--- | :--- |
-| 🟢 **Bullish Trigger** | **Break & 15-min sustain above 26,000 -> Triggers Call short covering towards 26,100** |
-| 🔴 **Bearish Trigger** | **Break & 15-min sustain below 25,500 -> Triggers Put writer panic unwinding towards 25,400** |
-| ⚖️ **Straddle Corridor** | **Range corridor: 25,500 - 26,000 (Expect mean reversion within this band until breakout occurs)** |
-| 🎯 **Expected Expiry Band** | **`25,290 - 25,810`** (ATM Straddle: `260.2` pts) |
-| 🛡️ **Major Support Floor (S1)** | **`25,500`** (Highest Put OI concentration) |
-| 🧱 **Major Resistance Wall (R1)** | **`26,000`** (Highest Call OI concentration) |
+| 🟢 **Bullish Trigger** | **Break & 15-min sustain above 25,500 -> Triggers Call short covering towards 25,600** |
+| 🔴 **Bearish Trigger** | **Break & 15-min sustain below 25,000 -> Triggers Put writer panic unwinding towards 24,900** |
+| ⚖️ **Straddle Corridor** | **Range corridor: 25,000 - 25,500 (Expect mean reversion within this band until breakout occurs)** |
+| 🎯 **Expected Expiry Band** | **`25,085 - 25,515`** (ATM Straddle: `215.4` pts) |
+| 🛡️ **Major Support Floor (S1)** | **`25,000`** (Highest Put OI concentration) |
+| 🧱 **Major Resistance Wall (R1)** | **`25,500`** (Highest Call OI concentration) |
 
 ### ⚡ Trapped Writers & Smart Money Footprint
-- **Risk Alert:** Call writers trapped at 25,500 (Spot is trading above fresh call addition). Short covering trigger active!
+- **Risk Alert:** Writers comfortable between Support 25,000 and Resistance 25,500.
 - **Actionable ATM Battleground PCR (ATM ±10):** `0.78` *(Unpolluted by far OTM hedge skew)*
-- **Intraday Additions PCR (ATM ±10):** `0.94` *(Where fresh margin was deployed today)*
-- **Full Chain PCR:** `0.83` *(Included for reference; contains far OTM wing hedges)*
+- **Intraday Additions PCR (ATM ±10):** `0.00` *(Where fresh margin was deployed today)*
+- **Full Chain PCR:** `0.64` *(Included for reference; contains far OTM wing hedges)*
 
 ### 🔄 Day-over-Day Migration
-- Spot Close: 25,465.20 -> 25,526.00 (+60.80 pts, +0.24%)
-- Actionable ATM PCR: 0.95 -> 0.78 (-0.17)
-- Max Pain Drift: 25,500 -> 25,500 (+0 pts)
-- Range Migration: Support 25,500 (prev: 25,500) | Resistance 26,000 (prev: 25,500)
+- Spot Close: 25,526.00 -> 25,280.40 (-245.60 pts, -0.96%)
+- Actionable ATM PCR: 0.78 -> 0.78 (+0.00)
+- Max Pain Drift: 25,500 -> 25,400 (-100 pts)
+- Range Migration: Support 25,000 (prev: 25,500) | Resistance 25,500 (prev: 26,000)
 
 ### 🗓️ Tactical Weekly vs Structural Monthly Alignment
 - **Weekly Tactical View (29-Dec-2026):** `MILD BEARISH PRESSURE` (ATM PCR: `0.78`)
