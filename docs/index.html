@@ -11,13 +11,11 @@
   color-scheme: light;
   --page:#f9f9f9; --surface:#fff; --ink:#191919; --ink2:#666; --grid:#e7e7e7; --axis:#c2c2c2; --border:rgba(11,11,11,.1);
   --put:#257de0; --call:#f47230; --pain:#00b894; --up:#006c10; --down:#b3261e;
-  --bear2:#f47230; --bear1:#f9bd9b; --flat:#dcdcdc; --bull1:#9dc8f7; --bull2:#257de0;
 }
 @media (prefers-color-scheme: dark) { :root {
   color-scheme: dark;
   --page:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c; --grid:#303030; --axis:#474747; --border:rgba(255,255,255,.1);
   --put:#338ced; --call:#e76624; --pain:#00a888; --up:#53c556; --down:#f08080;
-  --bear2:#e76624; --bear1:#85401d; --flat:#454545; --bull1:#1b4f86; --bull2:#338ced;
 } }
 * { box-sizing:border-box; }
 body { margin:0; background:var(--page); color:var(--ink); font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
@@ -35,21 +33,17 @@ button:focus-visible, select:focus-visible, summary:focus-visible, a:focus-visib
 .seg button:first-child { border-radius:6px 0 0 6px; margin-left:0; } .seg button:last-child { border-radius:0 6px 6px 0; }
 .seg button[aria-pressed=true] { background:var(--ink); color:var(--page); border-color:var(--ink); }
 .card { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:16px; margin-bottom:14px; }
-.card > .row { justify-content:space-between; } #stripKey { justify-content:flex-start; }
+.card > .row { justify-content:space-between; }
 .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:14px; margin-bottom:14px; }
 .tiles .card { margin:0; } .val { font-size:24px; font-weight:650; line-height:1.3; }
 .up { color:var(--up); } .down { color:var(--down); }
 .chart { width:100%; } .two { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-#strip { display:flex; gap:2px; margin:12px 0 8px; } #strip button { flex:1; min-width:0; min-height:30px; padding:0; border:0; border-radius:2px; }
-#strip button[aria-current=true] { outline:2px solid var(--ink); outline-offset:1px; }
-.key { display:inline-flex; align-items:center; gap:5px; } .key i { width:11px; height:11px; border-radius:2px; }
-dl { display:grid; grid-template-columns:max-content 1fr; gap:8px 18px; margin:12px 0 0; } dt { color:var(--ink2); } dd { margin:0; }
 .scroll { overflow-x:auto; margin-top:12px; } table { border-collapse:collapse; width:100%; font-size:13px; font-variant-numeric:tabular-nums; white-space:nowrap; }
 th, td { padding:6px 10px; text-align:right; border-bottom:1px solid var(--grid); } th { color:var(--ink2); font-weight:500; }
-#hist td:first-child, #hist th:first-child, #hist td:last-child, #hist th:last-child { text-align:left; }
+#hist td:first-child, #hist th:first-child { text-align:left; }
 tr.sel td { background:var(--grid); font-weight:600; } summary { cursor:pointer; font-weight:600; }
 #err { border-color:var(--down); }
-@media (max-width:760px) { .tiles { grid-template-columns:1fr 1fr; gap:10px; } .val { font-size:19px; } .two { grid-template-columns:1fr; } .wrap { padding:12px; } dl { grid-template-columns:1fr; gap:2px; } dd { margin-bottom:8px; } .bar { position:static; } }
+@media (max-width:760px) { .tiles { grid-template-columns:1fr 1fr; gap:10px; } .val { font-size:19px; } .two { grid-template-columns:1fr; } .wrap { padding:12px; } .bar { position:static; } }
 </style>
 </head>
 <body>
@@ -70,21 +64,15 @@ tr.sel td { background:var(--grid); font-weight:600; } summary { cursor:pointer;
     <section class="tiles" id="tiles" aria-label="Session summary"></section>
 
     <section class="card">
-      <h2>Spot against the OI walls</h2>
-      <p class="muted">Support is the strike with the most put OI, resistance the most call OI, both within 10 strikes of spot. Walls that move together show where writers expect the market to go.</p>
+      <h2>Spot and the strikes with the most OI</h2>
+      <p class="muted">The strikes with the most call and put OI within 10 strikes of spot, and max pain, the strike where option buyers would collect the least at expiry.</p>
       <div class="chart" id="cWalls" style="height:360px"></div>
     </section>
 
     <div class="two">
-      <section class="card"><h2>Put-call ratio</h2><p class="muted">Above 1, puts outnumber calls near spot (supportive). Below 1, calls dominate.</p><div class="chart" id="cPcr" style="height:260px"></div></section>
-      <section class="card"><h2>Net fresh OI (puts added − calls added)</h2><p class="muted">The day's new positions near spot, in contracts. Above zero leans bullish.</p><div class="chart" id="cNet" style="height:260px"></div></section>
+      <section class="card"><h2>Put-call ratio</h2><p class="muted">Put OI divided by call OI near spot. Above 1, there are more puts than calls.</p><div class="chart" id="cPcr" style="height:260px"></div></section>
+      <section class="card"><h2>Net OI change (puts − calls)</h2><p class="muted">The day's change in put OI minus the change in call OI near spot, in contracts.</p><div class="chart" id="cNet" style="height:260px"></div></section>
     </div>
-
-    <section class="card">
-      <h2>Market regime by session</h2>
-      <div id="strip"></div>
-      <div class="row muted" id="stripKey"></div>
-    </section>
 
     <section class="card">
       <div class="row"><div><h2>Open interest by strike</h2><p class="muted" id="strikeSub"></p></div>
@@ -97,9 +85,8 @@ tr.sel td { background:var(--grid); font-weight:600; } summary { cursor:pointer;
       <details><summary>Strike table</summary><div class="scroll"><table id="strikes"></table></div></details>
     </section>
 
-    <section class="card"><h2>Reading for the next session</h2><dl id="play"></dl></section>
     <details class="card"><summary>All sessions</summary><div class="scroll"><table id="hist"></table></div></details>
-    <p class="muted">Source: NSE end-of-day F&amp;O bhavcopy, updated after each session. For research only, not investment advice.</p>
+    <p class="muted">Source: NSE end-of-day F&amp;O bhavcopy, updated after each session. These figures describe positions at the close. They are not a forecast or investment advice.</p>
   </main>
 </div>
 
@@ -110,11 +97,6 @@ const num = (v, d = 0) => v == null ? '–' : v.toLocaleString('en-IN', { minimu
 const sign = (v, d = 0) => (v > 0 ? '+' : v < 0 ? '−' : '') + num(Math.abs(v), d);
 const day = s => new Date(s + 'T00:00').toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
 const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
-const REGIMES = {
-  STRONG_BEARISH_EXPANSION: ['Strong bearish', '--bear2'], MILD_BEARISH_PRESSURE: ['Mild bearish', '--bear1'],
-  RANGEBOUND_CONSOLIDATION: ['Rangebound', '--flat'],
-  MILD_BULLISH_BIAS: ['Mild bullish', '--bull1'], STRONG_BULLISH_EXPANSION: ['Strong bullish', '--bull2'] };
-const regime = r => (REGIMES[r] || [r, '--flat'])[0];
 
 let H = [], S = null, cur, loading = 0;
 const ui = { range: '0', expiry: 'weekly_analysis', metric: 'oi', cmp: '' };
@@ -152,21 +134,16 @@ function drawTrends() {
   };
   const selMark = mark(sel, { show: false });
   put('cWalls', x => num(x), [
-    line('Resistance', '--call', v.map(h => h.resistance_1), { step: 'middle' }),
+    line('Most call OI', '--call', v.map(h => h.resistance_1), { step: 'middle' }),
     line('Spot', '--ink', v.map(h => h.underlying_price), { lineStyle: { width: 2.5 }, markLine: selMark }),
     line('Max pain', '--pain', v.map(h => h.max_pain), { lineStyle: { type: 'dashed' } }),
-    line('Support', '--put', v.map(h => h.support_1), { step: 'middle' })]);
+    line('Most put OI', '--put', v.map(h => h.support_1), { step: 'middle' })]);
   put('cPcr', x => num(x, 2), [
     line('Weekly expiry', '--put', v.map(h => h.atm_pcr_oi), { markLine: mark([{ yAxis: 1 }, ...sel], { show: false }) }),
     line('Monthly expiry', '--call', v.map(h => h.monthly_atm_pcr))]);
   put('cNet', x => num(x), [{
-    name: 'Net fresh OI', type: 'bar', barMaxWidth: 18, markLine: selMark,
+    name: 'Net OI change', type: 'bar', barMaxWidth: 18, markLine: selMark,
     data: v.map(h => { const n = h.atm_pe_chg - h.atm_ce_chg; return { value: n, itemStyle: { color: css(n < 0 ? '--call' : '--put'), borderRadius: n < 0 ? [0, 0, 3, 3] : [3, 3, 0, 0] } }; }) }]);
-  $('strip').replaceChildren(...v.map(h => {
-    const b = el('button'); b.style.background = css((REGIMES[h.tactical_regime] || [0, '--flat'])[1]);
-    b.title = `${day(h.date)}: ${regime(h.tactical_regime)}`; b.setAttribute('aria-label', b.title);
-    b.setAttribute('aria-current', h.date === cur); b.onclick = () => select(h.date); return b;
-  }));
 }
 
 function tile(label, value, sub, dir) {
@@ -174,21 +151,17 @@ function tile(label, value, sub, dir) {
 }
 
 function drawSession() {
-  const i = H.findIndex(h => h.date === cur), h = H[i], p = H[i - 1], w = S.weekly_analysis;
+  const i = H.findIndex(h => h.date === cur), h = H[i], p = H[i - 1];
   const vs = (k, d) => p ? `${sign(h[k] - p[k], d)} on the day` : 'first session';
   const net = h.atm_pe_chg - h.atm_ce_chg;
   $('tiles').replaceChildren(
     tile('Spot close', num(h.underlying_price, 2), p ? `${sign(h.underlying_price - p.underlying_price, 2)} (${sign((h.underlying_price / p.underlying_price - 1) * 100, 2)}%)` : 'first session', p && h.underlying_price - p.underlying_price),
-    tile('Regime', regime(h.tactical_regime), p ? `was ${regime(p.tactical_regime).toLowerCase()}` : 'first session'),
     tile('PCR near spot', num(h.atm_pcr_oi, 2), vs('atm_pcr_oi', 2)),
-    tile('Net fresh OI', sign(net), net >= 0 ? 'more puts added' : 'more calls added'),
-    tile('Support – resistance', `${num(h.support_1)} – ${num(h.resistance_1)}`, `max pain ${num(h.max_pain)}`),
-    tile('Expected move', `±${num(h.atm_straddle)} pts`, `by ${h.active_weekly_expiry}`));
+    tile('PCR, full chain', num(h.full_chain_pcr_oi, 2), vs('full_chain_pcr_oi', 2)),
+    tile('Net OI change', sign(net), 'puts minus calls, near spot'),
+    tile('Most put / call OI', `${num(h.support_1)} / ${num(h.resistance_1)}`, `max pain ${num(h.max_pain)}`),
+    tile('ATM straddle', `${num(h.atm_straddle)} pts`, `${h.active_weekly_expiry} expiry`));
 
-  const b = w.playbook, m = S.monthly_analysis;
-  const rows = [['Shift', S.market_shift.headline], ['Regime', b.regime_desc], ['Above resistance', b.bullish_trigger], ['Below support', b.bearish_trigger],
-    ['Writers', b.trapped_writers.join(' ')], ['Monthly view', `${regime(m.playbook.regime)} (${m.expiry}, PCR ${num(m.totals.atm_pcr_oi, 2)})`]];
-  $('play').replaceChildren(...rows.flatMap(([k, v]) => [el('dt', k), el('dd', v)]));
   $('prev').disabled = i === 0; $('next').disabled = i === H.length - 1; $('date').value = cur;
 
   // Only sessions on the same expiry are comparable strike by strike
@@ -216,7 +189,7 @@ async function drawStrikes() {
   charts.cStrike.setOption({ ...o, series }, true);
   $('strikeSub').textContent = `${a.expiry} expiry at the close of ${day(cur)}. Spot ${num(a.underlying_price, 2)}. Figures in contracts.`;
 
-  const head = ['Call buildup', 'Call volume', 'Call 1-day', 'Call OI', 'Strike', 'Put OI', 'Put 1-day', 'Put volume', 'Put buildup'];
+  const head = ['Call price / OI', 'Call volume', 'Call 1-day', 'Call OI', 'Strike', 'Put OI', 'Put 1-day', 'Put volume', 'Put price / OI'];
   table('strikes', head, ks.map(k => ({ sel: k.strikePrice === a.atm_strike, cells: [k.ce_buildup, num(k.ce_vol), sign(k.ce_chg_oi), num(k.ce_oi), num(k.strikePrice), num(k.pe_oi), sign(k.pe_chg_oi), num(k.pe_vol), k.pe_buildup] })));
 }
 
@@ -228,8 +201,8 @@ function table(id, head, rows) {
 }
 
 function drawHistory() {
-  table('hist', ['Date', 'Spot', 'PCR', 'Monthly PCR', 'Net fresh OI', 'Max pain', 'Support', 'Resistance', 'Straddle', 'Regime'],
-    [...H].reverse().map(h => ({ sel: h.date === cur, cells: [day(h.date), num(h.underlying_price, 2), num(h.atm_pcr_oi, 2), num(h.monthly_atm_pcr, 2), sign(h.atm_pe_chg - h.atm_ce_chg), num(h.max_pain), num(h.support_1), num(h.resistance_1), num(h.atm_straddle), regime(h.tactical_regime)] })));
+  table('hist', ['Date', 'Spot', 'PCR', 'Monthly PCR', 'Net OI change', 'Max pain', 'Most put OI', 'Most call OI', 'Straddle'],
+    [...H].reverse().map(h => ({ sel: h.date === cur, cells: [day(h.date), num(h.underlying_price, 2), num(h.atm_pcr_oi, 2), num(h.monthly_atm_pcr, 2), sign(h.atm_pe_chg - h.atm_ce_chg), num(h.max_pain), num(h.support_1), num(h.resistance_1), num(h.atm_straddle)] })));
 }
 
 async function select(d) {
@@ -256,7 +229,6 @@ function seg(id, redraw) {
   } catch (e) { $('main').hidden = true; $('meta').textContent = ''; return fail(`Could not load the session history (${e.message}).`); }
   $('meta').textContent = `${H.length} sessions, latest ${day(H.at(-1).date)}`;
   $('date').append(...[...H].reverse().map(h => new Option(day(h.date), h.date)));
-  $('stripKey').replaceChildren(...Object.values(REGIMES).map(([n, c]) => { const k = el('span', null, 'key'), i = el('i'); i.style.background = `var(${c})`; k.append(i, n); return k; }));
   seg('range', drawTrends); seg('expiry', () => { drawSession(); drawStrikes(); }); seg('metric', drawStrikes);
   $('cmp').onchange = e => { ui.cmp = e.target.value; drawStrikes(); };
   $('date').onchange = e => select(e.target.value);

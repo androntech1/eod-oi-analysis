@@ -1,10 +1,10 @@
-# 📈 NSE EOD Open Interest & Directional Shift Analyzer
+# 📈 NSE EOD Open Interest Report
 
 [![EOD analysis](https://github.com/androntech1/eod-oi-analysis/actions/workflows/eod_oi_analysis.yml/badge.svg)](https://github.com/androntech1/eod-oi-analysis/actions/workflows/eod_oi_analysis.yml)
 
 **[Live dashboard](https://androntech1.github.io/eod-oi-analysis/)** | [BTST scanner](https://androntech1.github.io/btst/)
 
-An automated Open Interest (OI) analysis engine for NSE index options. It reads NSE's official end-of-day F&O file (bhavcopy), computes Put-Call Ratios, Max Pain, Support/Resistance walls and derivative buildups, and tracks day-over-day regime shifts.
+A daily open interest (OI) report for NSE index options. It reads NSE's official end-of-day F&O file (bhavcopy), records put-call ratios, max pain, the strikes with the most OI and the ATM straddle price, with the change from the previous session. It describes positions at the close and does not forecast.
 
 GitHub Actions runs it every weekday evening (20:17 IST) with a catch-up the next morning (07:53 IST). Each run fills in every session missing since the last one, so late or skipped runs never lose or mislabel a day.
 
@@ -13,9 +13,9 @@ GitHub Actions runs it every weekday evening (20:17 IST) with a catch-up the nex
 <!-- latest:start -->
 ## Latest session: Thursday, 24 December 2026
 
-| Spot | Regime | PCR near spot | Net fresh OI | Support | Resistance | Max pain |
-| ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| 25,280.40 | Mild bearish pressure | 0.78 | -653,646 | 25,000 | 25,500 | 25,400 |
+| Spot | PCR near spot | Net OI change (puts − calls) | Most put OI | Most call OI | Max pain | ATM straddle |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 25,280.40 | 0.78 | -653,646 | 25,000 | 25,500 | 25,400 | 215.4 |
 
 [![NIFTY open interest at the latest close](reports/latest_oi_chart.png)](https://androntech1.github.io/eod-oi-analysis/)
 
@@ -29,14 +29,12 @@ GitHub Actions runs it every weekday evening (20:17 IST) with a catch-up the nex
 - **Official NSE source**: `BhavCopy_NSE_FO` from `nsearchives.nseindia.com`, one file per trading day. OI is converted from units to contracts.
 - **Weekly & Monthly Timeframes**:
   - Automatically isolates nearest upcoming weekly expiry vs current/next monthly expiries.
-  - Distinguishes tactical intraday/weekly momentum from structural monthly trends.
-- **Quantitative Analytics**:
-  - **Put-Call Ratio (PCR)**: Total OI PCR, Volume PCR, and Change-in-OI PCR.
+- **Measures**:
+  - **Put-Call Ratio (PCR)**: OI PCR near spot and for the full chain, and volume PCR.
   - **Max Pain**: Exact strike minimizing aggregate loss for option writers.
-  - **Support & Resistance**: Dynamic detection of primary walls (S1/R1) and intraday additions/unwinding.
-  - **Buildup Classification**: Strike-by-strike breakdown (Long Buildup, Short Covering, Short Buildup, Long Unwinding).
-- **Directional Shift Detector**:
-  - Compares today's snapshot with previous session to detect trend continuation or reversal (`BULLISH_REVERSAL`, `BEARISH_REVERSAL`, `BULL_CONTINUATION`, `BEAR_CONTINUATION`, `BREAKOUT`, `CONSOLIDATION`).
+  - **Most call and put OI**: The strikes near spot holding the most OI, and the largest daily changes.
+  - **ATM straddle**: Its price, and the ATM strike plus or minus that price.
+  - **Price and OI change**: Whether each option's price and OI rose or fell.
 - **Multi-Format Reporting**:
   - 🎨 **PNG Chart**: The chart at the top of this README, redrawn after every session.
   - 📝 **Markdown**: Comprehensive EOD summary in `reports/` and GitHub Job Summary.
@@ -124,7 +122,7 @@ eod-oi-analysis/
 ├── src/
 │   ├── config.py                    # URLs, symbols, headers & thresholds
 │   ├── fetcher.py                   # NSE bhavcopy download & chain builder
-│   ├── analyzer.py                  # PCR, Max Pain, Buildup & Shift detector
+│   ├── analyzer.py                  # PCR, max pain, highest-OI strikes, straddle
 │   ├── storage.py                   # Historical persistence & lookup
 │   ├── visualizer.py                # Publication-grade dark-mode chart plotter
 │   └── reporter.py                  # Markdown & CLI formatters
@@ -137,16 +135,16 @@ eod-oi-analysis/
 
 ---
 
-## ⚖️ Derivative Methodology & Cheat Sheet
+## ⚖️ What the figures do not tell you
 
-| Metric               | Bullish Condition                                  | Bearish Condition                                 | Neutral / Warning              |
-| :------------------- | :------------------------------------------------- | :------------------------------------------------ | :----------------------------- |
-| **PCR (OI)**         | $> 1.20$                                           | $< 0.80$                                          | $0.80 - 1.20$                  |
-| **PCR (Chg OI)**     | $> 1.30$ (Aggressive Put writing)                  | $< 0.75$ (Aggressive Call writing)                | $0.75 - 1.30$                  |
-| **Spot vs Max Pain** | Spot $> \text{Max Pain} + 75$                      | Spot $< \text{Max Pain} - 75$                     | Spot $\approx \text{Max Pain}$ |
-| **Call Buildup**     | Short Covering (Price $\uparrow$, OI $\downarrow$) | Short Buildup (Price $\downarrow$, OI $\uparrow$) | Long Unwinding                 |
-| **Put Buildup**      | Put Writing (Price $\downarrow$, OI $\uparrow$)    | Put Buying (Price $\uparrow$, OI $\uparrow$)      | Put Long Unwinding             |
-| **Shift Verdict**    | Support migrating higher, PCR $\uparrow$           | Resistance migrating lower, PCR $\downarrow$      | Sideways Rangebound            |
+Earlier versions added regime labels, support and resistance walls, and breakout triggers. They were checked against actual NIFTY prices for 60 sessions (28 Sep to 24 Dec 2026) and removed:
+
+- Directional labels were right on 12 of 26 next sessions.
+- Max pain missed the expiry close by 299 points on average; assuming no change missed by 272.
+- The strike with the most put OI held on 3 of the 12 sessions that touched it, and the most call OI on 6 of 13.
+- The straddle range contained the expiry close from 37 of 57 sessions. It is a rough range, not a direction.
+
+This is one three-month period, so it shows no proven edge rather than proof that none exists.
 
 ---
 

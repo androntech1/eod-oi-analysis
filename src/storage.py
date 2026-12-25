@@ -39,7 +39,6 @@ class StorageManager:
         # Update historical registry
         weekly_summary = analysis_result.get("weekly_analysis", {})
         monthly_summary = analysis_result.get("monthly_analysis", {})
-        playbook = weekly_summary.get("playbook", {})
 
         history = self._load_history()
         symbol_history = history.setdefault(symbol, [])
@@ -57,14 +56,11 @@ class StorageManager:
             "atm_ce_chg": sum(k["ce_chg_oi"] for k in weekly_summary.get("atm_window_strikes", [])),
             "atm_pe_chg": sum(k["pe_chg_oi"] for k in weekly_summary.get("atm_window_strikes", [])),
             "atm_straddle": weekly_summary.get("atm_straddle", {}).get("premium"),
-            "atm_pcr_chg_oi": weekly_summary.get("totals", {}).get("atm_pcr_chg_oi"),
             "full_chain_pcr_oi": weekly_summary.get("totals", {}).get("pcr_oi"),
             "max_pain": weekly_summary.get("max_pain"),
-            "tactical_regime": playbook.get("regime", "NEUTRAL"),
             "support_1": weekly_summary.get("sr_levels", {}).get("support_1"),
             "resistance_1": weekly_summary.get("sr_levels", {}).get("resistance_1"),
-            "monthly_atm_pcr": monthly_summary.get("totals", {}).get("atm_pcr_oi"),
-            "shift_verdict": analysis_result.get("market_shift", {}).get("shift_status")
+            "monthly_atm_pcr": monthly_summary.get("totals", {}).get("atm_pcr_oi")
         }
 
         symbol_history.append(compact_entry)
@@ -152,6 +148,4 @@ class StorageManager:
             "max_pain_shift": pain_new - pain_old,
             "support_migration": f"{s1_old:,.0f} -> {s1_new:,.0f}",
             "resistance_migration": f"{r1_old:,.0f} -> {r1_new:,.0f}",
-            "regime_old": w_old.get("playbook", {}).get("regime", "N/A"),
-            "regime_new": w_new.get("playbook", {}).get("regime", "N/A"),
         }

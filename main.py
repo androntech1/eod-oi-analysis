@@ -28,9 +28,9 @@ def print_history_table(symbol: str):
         return
 
     print("\n" + "="*84)
-    print(f"  {symbol} HISTORICAL EOD OPEN INTEREST & SHIFT REGISTRY")
+    print(f"  {symbol} EOD OPEN INTEREST HISTORY")
     print("="*84)
-    print(f"{'Date':<12} | {'Spot Close':<11} | {'ATM PCR':<8} | {'Max Pain':<9} | {'Support':<8} | {'Resist':<8} | {'Regime':<20}")
+    print(f"{'Date':<12} | {'Spot Close':<11} | {'ATM PCR':<8} | {'Max Pain':<9} | {'Most put':<8} | {'Most call':<9}")
     print("-" * 84)
     for h in history:
         d = h.get("date", "")
@@ -39,8 +39,7 @@ def print_history_table(symbol: str):
         pain = f"{h.get('max_pain', 0):,.0f}"
         s1 = f"{h.get('support_1', 0):,.0f}"
         r1 = f"{h.get('resistance_1', 0):,.0f}"
-        regime = str(h.get('tactical_regime', 'N/A'))[:20]
-        print(f"{d:<12} | {spot:<11} | {pcr:<8} | {pain:<9} | {s1:<8} | {r1:<8} | {regime:<20}")
+        print(f"{d:<12} | {spot:<11} | {pcr:<8} | {pain:<9} | {s1:<8} | {r1:<9}")
     print("="*84 + "\n")
 
 def print_comparison(symbol: str, date1: str, date2: str):
@@ -52,14 +51,13 @@ def print_comparison(symbol: str, date1: str, date2: str):
         return
 
     print("\n" + "="*72)
-    print(f"  {symbol} DAY-OVER-DAY SHIFT COMPARISON: {date2} vs {date1}")
+    print(f"  {symbol} SESSION COMPARISON: {date2} vs {date1}")
     print("="*72)
     print(f"  Spot Price       : {comp['spot_old']:,.2f} -> {comp['spot_new']:,.2f} ({comp['spot_change']:+.2f} pts, {comp['spot_change_pct']:+.2f}%)")
-    print(f"  Actionable ATM PCR: {comp['atm_pcr_old']:.2f} -> {comp['atm_pcr_new']:.2f} (Delta: {comp['atm_pcr_delta']:+.2f})")
-    print(f"  Max Pain Drift   : {comp['max_pain_old']:,.0f} -> {comp['max_pain_new']:,.0f} ({comp['max_pain_shift']:+.0f} pts)")
-    print(f"  Support (S1)     : {comp['support_migration']}")
-    print(f"  Resistance (R1)  : {comp['resistance_migration']}")
-    print(f"  Regime Evolution : {comp['regime_old']} -> {comp['regime_new']}")
+    print(f"  PCR near spot    : {comp['atm_pcr_old']:.2f} -> {comp['atm_pcr_new']:.2f} (Delta: {comp['atm_pcr_delta']:+.2f})")
+    print(f"  Max Pain         : {comp['max_pain_old']:,.0f} -> {comp['max_pain_new']:,.0f} ({comp['max_pain_shift']:+.0f} pts)")
+    print(f"  Most put OI      : {comp['support_migration']}")
+    print(f"  Most call OI     : {comp['resistance_migration']}")
     print("="*72 + "\n")
 
 def analyze_day(symbol: str, day: date, rows: list) -> dict:
@@ -82,7 +80,7 @@ def analyze_day(symbol: str, day: date, rows: list) -> dict:
         "expired_today": expiries["expired_today"],
         "weekly_analysis": weekly,
         "monthly_analysis": monthly,
-        "market_shift": analyzer.detect_market_shift(weekly, previous),
+        "day_over_day": analyzer.day_over_day(weekly, previous),
     }
     storage.save_eod_snapshot(symbol, date_str, result)
     OIReporter().generate_markdown_report(result, date_str=date_str)
@@ -137,7 +135,7 @@ def run(symbol: str = "NIFTY", date_str: str = None, since: str = None, skip_cha
     return result
 
 def main():
-    parser = argparse.ArgumentParser(description="NSE EOD Open Interest & Directional Shift Analyzer")
+    parser = argparse.ArgumentParser(description="NSE EOD Open Interest Report")
     parser.add_argument("--symbol", type=str, default="NIFTY", choices=list(SYMBOLS_CONFIG.keys()), help="Index symbol")
     parser.add_argument("--date", type=str, default=None, help="Trading date in YYYY-MM-DD (default: every session missing since the last run)")
     parser.add_argument("--history", action="store_true", help="Print table of all past recorded EOD sessions")

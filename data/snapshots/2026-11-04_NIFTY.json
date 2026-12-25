@@ -22,9 +22,7 @@
       "pcr_vol": 0.86,
       "atm_ce_oi": 992527.0,
       "atm_pe_oi": 704061.0,
-      "atm_pcr_oi": 0.71,
-      "atm_pcr_chg_oi": 1.27,
-      "pcr_chg_oi": 1.27
+      "atm_pcr_oi": 0.71
     },
     "sr_levels": {
       "resistance_1": 24000.0,
@@ -42,41 +40,6 @@
       "max_call_unwinding_strike": 23600.0,
       "max_put_unwinding_strike": null
     },
-    "sentiment": {
-      "verdict": "RANGEBOUND_CONSOLIDATION",
-      "badge_color": "#f59e0b",
-      "atm_pcr_oi": 0.71,
-      "atm_pcr_chg": 1.27,
-      "signals": [
-        "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
-        "Call writers trapped at 23,900 (Spot is trading above fresh call addition). Short covering trigger active!"
-      ]
-    },
-    "playbook": {
-      "regime": "RANGEBOUND_CONSOLIDATION",
-      "regime_desc": "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
-      "color": "#f59e0b",
-      "line_in_the_sand": 23950,
-      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 0.71 (Chg PCR: 1.27). The primary ceiling is locked at 24,000 (Highest Call OI), while the major institutional floor sits at 23,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 23,617 and 24,283.",
-      "trapped_writers": [
-        "Call writers trapped at 23,900 (Spot is trading above fresh call addition). Short covering trigger active!"
-      ],
-      "bullish_trigger": "Break & 15-min sustain above 24,000 -> Triggers Call short covering towards 24,100",
-      "bearish_trigger": "Break & 15-min sustain below 23,500 -> Triggers Put writer panic unwinding towards 23,400",
-      "range_play": "Range corridor: 23,500 - 24,000 (Expect mean reversion within this band until breakout occurs)",
-      "expected_range": "23,617 - 24,283",
-      "atm_straddle_pts": 332.9,
-      "sentiment_meta": {
-        "verdict": "RANGEBOUND_CONSOLIDATION",
-        "badge_color": "#f59e0b",
-        "atm_pcr_oi": 0.71,
-        "atm_pcr_chg": 1.27,
-        "signals": [
-          "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
-          "Call writers trapped at 23,900 (Spot is trading above fresh call addition). Short covering trigger active!"
-        ]
-      }
-    },
     "atm_window_strikes": [
       {
         "strikePrice": 23450.0,
@@ -85,13 +48,13 @@
         "ce_vol": 12850,
         "ce_ltp": 488.5,
         "ce_chg": 125.7,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 28884.0,
         "pe_chg_oi": 18038.0,
         "pe_vol": 577587,
         "pe_ltp": 32.0,
         "pe_chg": -56.6,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23500.0,
@@ -100,13 +63,13 @@
         "ce_vol": 151474,
         "ce_ltp": 446.0,
         "ce_chg": 127.55,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 109585.0,
         "pe_chg_oi": 41095.0,
         "pe_vol": 1840426,
         "pe_ltp": 39.3,
         "pe_chg": -62.05,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23550.0,
@@ -115,13 +78,13 @@
         "ce_vol": 39039,
         "ce_ltp": 399.9,
         "ce_chg": 112.5,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 35587.0,
         "pe_chg_oi": 23022.0,
         "pe_vol": 794299,
         "pe_ltp": 46.65,
         "pe_chg": -70.2,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23600.0,
@@ -130,13 +93,13 @@
         "ce_vol": 303635,
         "ce_ltp": 364.95,
         "ce_chg": 109.7,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 92336.0,
         "pe_chg_oi": 21374.0,
         "pe_vol": 1950179,
         "pe_ltp": 56.2,
         "pe_chg": -77.4,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23650.0,
@@ -145,13 +108,13 @@
         "ce_vol": 148363,
         "ce_ltp": 321.25,
         "ce_chg": 95.8,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 32141.0,
         "pe_chg_oi": 14727.0,
         "pe_vol": 960683,
         "pe_ltp": 67.05,
         "pe_chg": -85.8,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23700.0,
@@ -160,13 +123,13 @@
         "ce_vol": 856742,
         "ce_ltp": 287.5,
         "ce_chg": 90.1,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 88493.0,
         "pe_chg_oi": 32592.0,
         "pe_vol": 2269202,
         "pe_ltp": 80.4,
         "pe_chg": -94.6,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23750.0,
@@ -175,13 +138,13 @@
         "ce_vol": 930125,
         "ce_ltp": 253.35,
         "ce_chg": 81.0,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 36420.0,
         "pe_chg_oi": 22754.0,
         "pe_vol": 1540479,
         "pe_ltp": 95.1,
         "pe_chg": -104.4,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23800.0,
@@ -190,13 +153,13 @@
         "ce_vol": 2776346,
         "ce_ltp": 222.15,
         "ce_chg": 72.25,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 74088.0,
         "pe_chg_oi": 45480.0,
         "pe_vol": 3008452,
         "pe_ltp": 114.6,
         "pe_chg": -110.15,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23850.0,
@@ -205,13 +168,13 @@
         "ce_vol": 2240743,
         "ce_ltp": 195.5,
         "ce_chg": 65.45,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 36224.0,
         "pe_chg_oi": 34013.0,
         "pe_vol": 1712810,
         "pe_ltp": 136.1,
         "pe_chg": -116.35,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23900.0,
@@ -220,13 +183,13 @@
         "ce_vol": 3805050,
         "ce_ltp": 168.35,
         "ce_chg": 57.0,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 81587.0,
         "pe_chg_oi": 77044.0,
         "pe_vol": 2311345,
         "pe_ltp": 159.8,
         "pe_chg": -124.9,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23950.0,
@@ -235,13 +198,13 @@
         "ce_vol": 2075004,
         "ce_ltp": 146.6,
         "ce_chg": 52.05,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 22205.0,
         "pe_chg_oi": 21298.0,
         "pe_vol": 665066,
         "pe_ltp": 186.35,
         "pe_chg": -132.05,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24000.0,
@@ -250,13 +213,13 @@
         "ce_vol": 3843619,
         "ce_ltp": 125.55,
         "ce_chg": 44.8,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 40955.0,
         "pe_chg_oi": 26611.0,
         "pe_vol": 746781,
         "pe_ltp": 217.45,
         "pe_chg": -135.55,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24050.0,
@@ -265,13 +228,13 @@
         "ce_vol": 1281253,
         "ce_ltp": 106.1,
         "ce_chg": 38.15,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 4464.0,
         "pe_chg_oi": 3872.0,
         "pe_vol": 91417,
         "pe_ltp": 245.95,
         "pe_chg": -145.65,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24100.0,
@@ -280,13 +243,13 @@
         "ce_vol": 1781385,
         "ce_ltp": 90.5,
         "ce_chg": 32.8,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 8852.0,
         "pe_chg_oi": 8026.0,
         "pe_vol": 117568,
         "pe_ltp": 281.05,
         "pe_chg": -147.65,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24150.0,
@@ -295,13 +258,13 @@
         "ce_vol": 938604,
         "ce_ltp": 76.75,
         "ce_chg": 27.65,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 2359.0,
         "pe_chg_oi": 2048.0,
         "pe_vol": 22927,
         "pe_ltp": 312.45,
         "pe_chg": -162.2,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24200.0,
@@ -310,13 +273,13 @@
         "ce_vol": 1717338,
         "ce_ltp": 64.0,
         "ce_chg": 22.4,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 4821.0,
         "pe_chg_oi": 2924.0,
         "pe_vol": 50300,
         "pe_ltp": 353.4,
         "pe_chg": -159.35,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24250.0,
@@ -325,13 +288,13 @@
         "ce_vol": 657664,
         "ce_ltp": 53.3,
         "ce_chg": 18.15,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 1148.0,
         "pe_chg_oi": 1105.0,
         "pe_vol": 8730,
         "pe_ltp": 393.45,
         "pe_chg": -165.45,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24300.0,
@@ -340,13 +303,13 @@
         "ce_vol": 1153359,
         "ce_ltp": 45.0,
         "ce_chg": 14.95,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 1951.0,
         "pe_chg_oi": 891.0,
         "pe_vol": 16412,
         "pe_ltp": 435.4,
         "pe_chg": -167.5,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24350.0,
@@ -355,13 +318,13 @@
         "ce_vol": 577952,
         "ce_ltp": 38.0,
         "ce_chg": 12.75,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 437.0,
         "pe_chg_oi": 437.0,
         "pe_vol": 3019,
         "pe_ltp": 478.2,
         "pe_chg": -1017.3,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24400.0,
@@ -370,13 +333,13 @@
         "ce_vol": 1028349,
         "ce_ltp": 31.05,
         "ce_chg": 9.35,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 1282.0,
         "pe_chg_oi": 1131.0,
         "pe_vol": 4962,
         "pe_ltp": 521.3,
         "pe_chg": -175.9,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24450.0,
@@ -385,13 +348,13 @@
         "ce_vol": 475555,
         "ce_ltp": 26.8,
         "ce_chg": 8.55,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 242.0,
         "pe_chg_oi": 242.0,
         "pe_vol": 550,
         "pe_ltp": 568.6,
         "pe_chg": -1017.25,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       }
     ],
     "all_strikes_count": 123
@@ -415,9 +378,7 @@
       "pcr_vol": 1.14,
       "atm_ce_oi": 343365.0,
       "atm_pe_oi": 247169.0,
-      "atm_pcr_oi": 0.72,
-      "atm_pcr_chg_oi": 3.02,
-      "pcr_chg_oi": 3.02
+      "atm_pcr_oi": 0.72
     },
     "sr_levels": {
       "resistance_1": 23500.0,
@@ -435,41 +396,6 @@
       "max_call_unwinding_strike": 23500.0,
       "max_put_unwinding_strike": 23600.0
     },
-    "sentiment": {
-      "verdict": "RANGEBOUND_CONSOLIDATION",
-      "badge_color": "#f59e0b",
-      "atm_pcr_oi": 0.72,
-      "atm_pcr_chg": 3.02,
-      "signals": [
-        "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
-        "Call writers trapped at 23,900 (Spot is trading above fresh call addition). Short covering trigger active!"
-      ]
-    },
-    "playbook": {
-      "regime": "RANGEBOUND_CONSOLIDATION",
-      "regime_desc": "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
-      "color": "#f59e0b",
-      "line_in_the_sand": 23950,
-      "smart_money_verdict": "Active battleground (ATM \u00b110) shows an actionable PCR of 0.72 (Chg PCR: 3.02). The primary ceiling is locked at 23,500 (Highest Call OI), while the major institutional floor sits at 23,500 (Highest Put OI). ATM straddle indicates an expected expiration boundary between 23,367 and 24,533.",
-      "trapped_writers": [
-        "Call writers trapped at 23,900 (Spot is trading above fresh call addition). Short covering trigger active!"
-      ],
-      "bullish_trigger": "Break & 15-min sustain above 23,500 -> Triggers Call short covering towards 23,600",
-      "bearish_trigger": "Break & 15-min sustain below 23,500 -> Triggers Put writer panic unwinding towards 23,400",
-      "range_play": "Range corridor: 23,500 - 23,500 (Expect mean reversion within this band until breakout occurs)",
-      "expected_range": "23,367 - 24,533",
-      "atm_straddle_pts": 583.0,
-      "sentiment_meta": {
-        "verdict": "RANGEBOUND_CONSOLIDATION",
-        "badge_color": "#f59e0b",
-        "atm_pcr_oi": 0.72,
-        "atm_pcr_chg": 3.02,
-        "signals": [
-          "Balanced two-way writing. Market trapped inside S1-R1 strangle corridor.",
-          "Call writers trapped at 23,900 (Spot is trading above fresh call addition). Short covering trigger active!"
-        ]
-      }
-    },
     "atm_window_strikes": [
       {
         "strikePrice": 23450.0,
@@ -478,13 +404,13 @@
         "ce_vol": 1047,
         "ce_ltp": 621.75,
         "ce_chg": 113.05,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 1069.0,
         "pe_chg_oi": 132.0,
         "pe_vol": 2737,
         "pe_ltp": 125.35,
         "pe_chg": -60.6,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23500.0,
@@ -493,13 +419,13 @@
         "ce_vol": 37837,
         "ce_ltp": 588.5,
         "ce_chg": 115.35,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 91390.0,
         "pe_chg_oi": -686.0,
         "pe_vol": 118191,
         "pe_ltp": 137.5,
         "pe_chg": -65.25,
-        "pe_buildup": "Put Long Unwinding"
+        "pe_buildup": "Price down, OI down"
       },
       {
         "strikePrice": 23550.0,
@@ -508,13 +434,13 @@
         "ce_vol": 1148,
         "ce_ltp": 552.1,
         "ce_chg": 115.2,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 1434.0,
         "pe_chg_oi": 286.0,
         "pe_vol": 3798,
         "pe_ltp": 148.05,
         "pe_chg": -70.2,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23600.0,
@@ -523,13 +449,13 @@
         "ce_vol": 17976,
         "ce_ltp": 512.85,
         "ce_chg": 107.05,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 16248.0,
         "pe_chg_oi": -754.0,
         "pe_vol": 44245,
         "pe_ltp": 162.9,
         "pe_chg": -71.95,
-        "pe_buildup": "Put Long Unwinding"
+        "pe_buildup": "Price down, OI down"
       },
       {
         "strikePrice": 23650.0,
@@ -538,13 +464,13 @@
         "ce_vol": 4802,
         "ce_ltp": 475.95,
         "ce_chg": 97.9,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 3454.0,
         "pe_chg_oi": 890.0,
         "pe_vol": 8985,
         "pe_ltp": 177.1,
         "pe_chg": -75.85,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23700.0,
@@ -553,13 +479,13 @@
         "ce_vol": 28240,
         "ce_ltp": 441.0,
         "ce_chg": 95.8,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 13481.0,
         "pe_chg_oi": -506.0,
         "pe_vol": 46833,
         "pe_ltp": 191.6,
         "pe_chg": -80.75,
-        "pe_buildup": "Put Long Unwinding"
+        "pe_buildup": "Price down, OI down"
       },
       {
         "strikePrice": 23750.0,
@@ -568,13 +494,13 @@
         "ce_vol": 7005,
         "ce_ltp": 409.45,
         "ce_chg": 93.15,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 2390.0,
         "pe_chg_oi": 815.0,
         "pe_vol": 8095,
         "pe_ltp": 207.8,
         "pe_chg": -85.8,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23800.0,
@@ -583,13 +509,13 @@
         "ce_vol": 82480,
         "ce_ltp": 375.5,
         "ce_chg": 88.25,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 19427.0,
         "pe_chg_oi": 6907.0,
         "pe_vol": 76886,
         "pe_ltp": 224.6,
         "pe_chg": -90.65,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23850.0,
@@ -598,13 +524,13 @@
         "ce_vol": 14066,
         "ce_ltp": 347.45,
         "ce_chg": 85.25,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 5123.0,
         "pe_chg_oi": 4524.0,
         "pe_vol": 13149,
         "pe_ltp": 245.15,
         "pe_chg": -92.6,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23900.0,
@@ -613,13 +539,13 @@
         "ce_vol": 101416,
         "ce_ltp": 318.8,
         "ce_chg": 78.8,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 31087.0,
         "pe_chg_oi": 28482.0,
         "pe_vol": 104224,
         "pe_ltp": 266.45,
         "pe_chg": -96.0,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 23950.0,
@@ -628,13 +554,13 @@
         "ce_vol": 11337,
         "ce_ltp": 295.7,
         "ce_chg": 80.1,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 1811.0,
         "pe_chg_oi": 1543.0,
         "pe_vol": 5049,
         "pe_ltp": 287.35,
         "pe_chg": -102.0,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24000.0,
@@ -643,13 +569,13 @@
         "ce_vol": 165846,
         "ce_ltp": 264.55,
         "ce_chg": 71.35,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 49695.0,
         "pe_chg_oi": 12526.0,
         "pe_vol": 93695,
         "pe_ltp": 313.5,
         "pe_chg": -109.6,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24050.0,
@@ -658,13 +584,13 @@
         "ce_vol": 4809,
         "ce_ltp": 240.4,
         "ce_chg": 67.05,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 488.0,
         "pe_chg_oi": 297.0,
         "pe_vol": 1223,
         "pe_ltp": 333.5,
         "pe_chg": -112.75,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24100.0,
@@ -673,13 +599,13 @@
         "ce_vol": 25258,
         "ce_ltp": 217.0,
         "ce_chg": 61.2,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 2610.0,
         "pe_chg_oi": 1671.0,
         "pe_vol": 4852,
         "pe_ltp": 369.0,
         "pe_chg": -109.95,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24150.0,
@@ -688,13 +614,13 @@
         "ce_vol": 3680,
         "ce_ltp": 196.05,
         "ce_chg": 56.65,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 312.0,
         "pe_chg_oi": 197.0,
         "pe_vol": 443,
         "pe_ltp": 397.4,
         "pe_chg": -117.65,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24200.0,
@@ -703,13 +629,13 @@
         "ce_vol": 42928,
         "ce_ltp": 175.0,
         "ce_chg": 53.25,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 3863.0,
         "pe_chg_oi": 1271.0,
         "pe_vol": 6428,
         "pe_ltp": 421.1,
         "pe_chg": -122.95,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24250.0,
@@ -718,13 +644,13 @@
         "ce_vol": 5979,
         "ce_ltp": 158.05,
         "ce_chg": 48.7,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 207.0,
         "pe_chg_oi": 120.0,
         "pe_vol": 238,
         "pe_ltp": 450.7,
         "pe_chg": -135.8,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24300.0,
@@ -733,13 +659,13 @@
         "ce_vol": 30064,
         "ce_ltp": 141.0,
         "ce_chg": 45.05,
-        "ce_buildup": "Short Covering (Bullish Squeeze)",
+        "ce_buildup": "Price up, OI down",
         "pe_oi": 2090.0,
         "pe_chg_oi": 395.0,
         "pe_vol": 2406,
         "pe_ltp": 485.55,
         "pe_chg": -133.9,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24350.0,
@@ -748,13 +674,13 @@
         "ce_vol": 5688,
         "ce_ltp": 126.3,
         "ce_chg": 41.9,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 99.0,
         "pe_chg_oi": 69.0,
         "pe_vol": 138,
         "pe_ltp": 504.0,
         "pe_chg": -490.3,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24400.0,
@@ -763,13 +689,13 @@
         "ce_vol": 29724,
         "ce_ltp": 112.15,
         "ce_chg": 36.7,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 803.0,
         "pe_chg_oi": 184.0,
         "pe_vol": 1061,
         "pe_ltp": 549.3,
         "pe_chg": -147.1,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       },
       {
         "strikePrice": 24450.0,
@@ -778,32 +704,22 @@
         "ce_vol": 4755,
         "ce_ltp": 98.3,
         "ce_chg": 31.85,
-        "ce_buildup": "Long Buildup",
+        "ce_buildup": "Price up, OI up",
         "pe_oi": 88.0,
         "pe_chg_oi": 64.0,
         "pe_vol": 105,
         "pe_ltp": 586.0,
         "pe_chg": -964.0,
-        "pe_buildup": "Put Writing (Support Creation)"
+        "pe_buildup": "Price down, OI up"
       }
     ],
     "all_strikes_count": 123
   },
-  "market_shift": {
-    "has_previous_data": true,
-    "shift_status": "RANGEBOUND_CONSOLIDATION",
-    "headline": "\u2696\ufe0f Neutral Consolidation: Option writers pinning price inside S1-R1 corridor.",
-    "spot_change": 149.75,
-    "spot_change_pct": 0.63,
-    "pcr_delta": 0.08,
-    "pain_shift": 200.0,
-    "prev_verdict": "RANGEBOUND_CONSOLIDATION",
-    "curr_verdict": "RANGEBOUND_CONSOLIDATION",
-    "details": [
-      "Spot Close: 23,810.85 -> 23,960.60 (+149.75 pts, +0.63%)",
-      "Actionable ATM PCR: 0.63 -> 0.71 (+0.08)",
-      "Max Pain Drift: 23,600 -> 23,800 (+200 pts)",
-      "Range Migration: Support 23,500 (prev: 23,600) | Resistance 24,000 (prev: 24,000)"
-    ]
-  }
+  "day_over_day": [
+    "Spot close: 23,810.85 -> 23,960.60 (+149.75 pts, +0.63%)",
+    "PCR near spot: 0.63 -> 0.71 (+0.08)",
+    "Max pain: 23,600 -> 23,800 (+200 pts)",
+    "Most put OI: 23,600 -> 23,500",
+    "Most call OI: 24,000 -> 24,000"
+  ]
 }

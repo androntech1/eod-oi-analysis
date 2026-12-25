@@ -6,80 +6,41 @@ from typing import Dict, Any
 from .config import README_FILE, REPORTS_DIR
 
 class OIReporter:
-    """Generates deep institutional Markdown reports and CLI summaries."""
+    """Writes the Markdown report, README summary and CLI summary."""
 
     def __init__(self):
         self.reports_dir = REPORTS_DIR
 
     def generate_markdown_report(self, analysis_result: Dict[str, Any], date_str: str) -> Path:
-        """Generate comprehensive GitHub-flavored Markdown report with actionable intelligence."""
-        weekly = analysis_result.get("weekly_analysis", {})
-        monthly = analysis_result.get("monthly_analysis", {})
-        shift = analysis_result.get("market_shift", {})
-        playbook = weekly.get("playbook", {})
+        """Write one session's measurements as Markdown."""
+        weekly = analysis_result["weekly_analysis"]
+        monthly = analysis_result["monthly_analysis"]
+        straddle, sr = weekly["atm_straddle"], weekly["sr_levels"]
+        ce_chg = sum(s["ce_chg_oi"] for s in weekly["atm_window_strikes"])
+        pe_chg = sum(s["pe_chg_oi"] for s in weekly["atm_window_strikes"])
 
-        symbol = weekly.get("symbol", "NIFTY")
-        spot = weekly.get("underlying_price", 0.0)
-        max_pain = weekly.get("max_pain", 0.0)
-        totals = weekly.get("totals", {})
-        atm_pcr = totals.get("atm_pcr_oi", 1.0)
-        atm_pcr_chg = totals.get("atm_pcr_chg_oi", 1.0)
-        tot_pcr = totals.get("pcr_oi", 1.0)
-        regime = playbook.get("regime", "NEUTRAL").replace("_", " ")
-        sr = weekly.get("sr_levels", {})
-
-        md = []
-        md.append(f"# 🧠 {symbol} EOD Smart Money & Directional Shift Intelligence")
-        md.append(f"**Date:** `{date_str}` | **Market Close:** `{weekly.get('timestamp')}` | **Weekly Expiry:** `{weekly.get('expiry')}` | **Monthly Expiry:** `{monthly.get('expiry')}`\n")
-
-        # Actionable Shift Banner
-        shift_headline = shift.get("headline", "Market Analysis Active")
-        md.append(f"> ### {shift_headline}\n")
-
-        # Visual Intelligence Card
-        md.append("## 📈 Executive Intelligence Card")
-        md.append("![EOD Smart Money OI Intelligence Card](latest_oi_chart.png)\n")
-
-        # Institutional Playbook
-        md.append("## 🎯 Institutional Playbook & Action Plan for Next Session")
-        md.append(f"**Market Regime:** `{regime}` — *{playbook.get('regime_desc', '')}*\n")
-        md.append("| Tactical Component | Strategy & Trade Trigger |")
-        md.append("| :--- | :--- |")
-        md.append(f"| 🟢 **Bullish Trigger** | **{playbook.get('bullish_trigger')}** |")
-        md.append(f"| 🔴 **Bearish Trigger** | **{playbook.get('bearish_trigger')}** |")
-        md.append(f"| ⚖️ **Straddle Corridor** | **{playbook.get('range_play')}** |")
-        md.append(f"| 🎯 **Expected Expiry Band** | **`{playbook.get('expected_range')}`** (ATM Straddle: `{weekly.get('atm_straddle', {}).get('premium', 0):.1f}` pts) |")
-        md.append(f"| 🛡️ **Major Support Floor (S1)** | **`{sr.get('support_1'):,.0f}`** (Highest Put OI concentration) |")
-        md.append(f"| 🧱 **Major Resistance Wall (R1)** | **`{sr.get('resistance_1'):,.0f}`** (Highest Call OI concentration) |\n")
-
-        # Trapped Writers & Positioning Analysis
-        md.append("### ⚡ Trapped Writers & Smart Money Footprint")
-        for line in playbook.get("trapped_writers", []):
-            md.append(f"- **Risk Alert:** {line}")
-        md.append(f"- **Actionable ATM Battleground PCR (ATM ±10):** `{atm_pcr:.2f}` *(Unpolluted by far OTM hedge skew)*")
-        md.append(f"- **Intraday Additions PCR (ATM ±10):** `{atm_pcr_chg:.2f}` *(Where fresh margin was deployed today)*")
-        md.append(f"- **Full Chain PCR:** `{tot_pcr:.2f}` *(Included for reference; contains far OTM wing hedges)*\n")
-
-        # Day-over-Day Shift Metrics
-        if shift.get("has_previous_data"):
-            md.append("### 🔄 Day-over-Day Migration")
-            for d in shift.get("details", []):
-                md.append(f"- {d}")
+        md = [
+            f"# {weekly['symbol']} open interest at the close, {date_str}",
+            f"Nearest expiry: {weekly['expiry']} | Monthly expiry: {monthly['expiry']}\n",
+            "| Measure | Value |",
+            "| :--- | ---: |",
+            f"| Spot close | {weekly['underlying_price']:,.2f} |",
+            f"| PCR near spot (ATM ± 10 strikes) | {weekly['totals']['atm_pcr_oi']:.2f} |",
+            f"| PCR, full chain | {weekly['totals']['pcr_oi']:.2f} |",
+            f"| PCR near spot, monthly expiry | {monthly['totals']['atm_pcr_oi']:.2f} |",
+            f"| Call OI change near spot (contracts) | {ce_chg:+,.0f} |",
+            f"| Put OI change near spot (contracts) | {pe_chg:+,.0f} |",
+            f"| Strike with most call OI | {sr['resistance_1']:,.0f} |",
+            f"| Strike with most put OI | {sr['support_1']:,.0f} |",
+            f"| Max pain | {weekly['max_pain']:,.0f} |",
+            f"| ATM straddle price | {straddle['premium']:,.1f} |",
+            f"| ATM strike ± straddle | {straddle['range_lower']:,.0f} to {straddle['range_upper']:,.0f} |\n",
+        ]
+        if analysis_result["day_over_day"]:
+            md.append("## Change from the previous session")
+            md += [f"- {d}" for d in analysis_result["day_over_day"]]
             md.append("")
-
-        # Weekly vs Monthly Perspective
-        m_pcr = monthly.get("totals", {}).get("atm_pcr_oi", monthly.get("totals", {}).get("pcr_oi", 1.0))
-        m_regime = monthly.get("playbook", {}).get("regime", monthly.get("sentiment", {}).get("verdict", "NEUTRAL")).replace("_", " ")
-        md.append("### 🗓️ Tactical Weekly vs Structural Monthly Alignment")
-        md.append(f"- **Weekly Tactical View ({weekly.get('expiry')}):** `{regime}` (ATM PCR: `{atm_pcr:.2f}`)")
-        md.append(f"- **Monthly Structural View ({monthly.get('expiry')}):** `{m_regime}` (ATM PCR: `{m_pcr:.2f}`)")
-        if regime == m_regime:
-            md.append(f"- **Alignment:** Weekly and Monthly trends are **congruent ({regime})**, reinforcing trend durability.")
-        else:
-            md.append(f"- **Alignment:** **Tactical divergence detected** between weekly momentum (`{regime}`) and monthly backdrop (`{m_regime}`). Anticipate chop at S1/R1 boundaries.")
-        md.append("")
-
-        md.append("\n---\n*Auto-generated from the NSE end-of-day bhavcopy. Interactive charts: https://androntech1.github.io/eod-oi-analysis/*")
+        md.append("---\n*These figures describe positions at the close. They are not a forecast or a trade signal. Source: NSE end-of-day bhavcopy. Interactive charts: https://androntech1.github.io/eod-oi-analysis/*\n")
 
         content = "\n".join(md)
 
@@ -105,9 +66,9 @@ class OIReporter:
         block = f"""
 ## Latest session: {day:%A}, {day.day} {day:%B %Y}
 
-| Spot | Regime | PCR near spot | Net fresh OI | Support | Resistance | Max pain |
-| ---: | :--- | ---: | ---: | ---: | ---: | ---: |
-| {entry["underlying_price"]:,.2f} | {entry["tactical_regime"].replace("_", " ").capitalize()} | {entry["atm_pcr_oi"]:.2f} | {net:+,.0f} | {entry["support_1"]:,.0f} | {entry["resistance_1"]:,.0f} | {entry["max_pain"]:,.0f} |
+| Spot | PCR near spot | Net OI change (puts − calls) | Most put OI | Most call OI | Max pain | ATM straddle |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| {entry["underlying_price"]:,.2f} | {entry["atm_pcr_oi"]:.2f} | {net:+,.0f} | {entry["support_1"]:,.0f} | {entry["resistance_1"]:,.0f} | {entry["max_pain"]:,.0f} | {entry["atm_straddle"]:,.1f} |
 
 [![NIFTY open interest at the latest close](reports/latest_oi_chart.png)](https://androntech1.github.io/eod-oi-analysis/)
 
@@ -116,31 +77,17 @@ class OIReporter:
         README_FILE.write_text(head + start + block + end + tail, encoding="utf-8", newline="\n")
 
     def print_cli_summary(self, analysis_result: Dict[str, Any]) -> None:
-        """Concise, high-impact terminal summary."""
-        weekly = analysis_result.get("weekly_analysis", {})
-        monthly = analysis_result.get("monthly_analysis", {})
-        shift = analysis_result.get("market_shift", {})
-        playbook = weekly.get("playbook", {})
-
-        spot = weekly.get("underlying_price", 0.0)
-        max_pain = weekly.get("max_pain", 0.0)
-        totals = weekly.get("totals", {})
-        atm_pcr = totals.get("atm_pcr_oi", 1.0)
-        atm_pcr_chg = totals.get("atm_pcr_chg_oi", 1.0)
-        regime = playbook.get("regime", "NEUTRAL")
-        sr = weekly.get("sr_levels", {})
-
+        """Terminal summary."""
+        weekly = analysis_result["weekly_analysis"]
+        straddle, sr = weekly["atm_straddle"], weekly["sr_levels"]
         print("\n" + "="*72)
-        print(f"  {weekly.get('symbol')} EOD SMART MONEY & SHIFT INTELLIGENCE")
+        print(f"  {weekly['symbol']} EOD OPEN INTEREST")
         print("="*72)
-        print(f"  Market Close       : {weekly.get('timestamp')}")
-        print(f"  Spot Price         : {spot:,.2f}")
-        print(f"  Max Pain Strike    : {max_pain:,.0f}")
-        print(f"  Actionable ATM PCR : {atm_pcr:.2f} (Chg PCR: {atm_pcr_chg:.2f})")
-        print(f"  Expected Expiry Band: {playbook.get('expected_range')}")
-        print(f"  Major Support (S1) : {sr.get('support_1'):,.0f} (Highest Put OI Wall)")
-        print(f"  Major Resistance(R1): {sr.get('resistance_1'):,.0f} (Highest Call OI Wall)")
-        print(f"  Tactical Regime    : {regime}")
-        print(f"  [+] Bull Trigger   : {playbook.get('bullish_trigger')}")
-        print(f"  [-] Bear Trigger   : {playbook.get('bearish_trigger')}")
+        print(f"  Market close  : {weekly['timestamp']}")
+        print(f"  Spot          : {weekly['underlying_price']:,.2f}")
+        print(f"  PCR near spot : {weekly['totals']['atm_pcr_oi']:.2f}")
+        print(f"  Most call OI  : {sr['resistance_1']:,.0f}")
+        print(f"  Most put OI   : {sr['support_1']:,.0f}")
+        print(f"  Max pain      : {weekly['max_pain']:,.0f}")
+        print(f"  ATM straddle  : {straddle['premium']:,.1f} ({straddle['range_lower']:,.0f} to {straddle['range_upper']:,.0f})")
         print("="*72 + "\n")

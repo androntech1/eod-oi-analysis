@@ -10,14 +10,11 @@
       "atm_ce_chg": 1257697.0,
       "atm_pe_chg": -263809.0,
       "atm_straddle": 153.6,
-      "atm_pcr_chg_oi": 0.0,
       "full_chain_pcr_oi": 0.6,
       "max_pain": 22950.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 22800.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 0.77,
-      "shift_verdict": "FIRST_RECORDED_SNAPSHOT"
+      "monthly_atm_pcr": 0.77
     },
     {
       "date": "2026-09-29",
@@ -29,14 +26,11 @@
       "atm_ce_chg": 301366.0,
       "atm_pe_chg": 224158.0,
       "atm_straddle": 326.5,
-      "atm_pcr_chg_oi": 0.74,
       "full_chain_pcr_oi": 0.79,
       "max_pain": 22800.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 22700.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 1.61,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.61
     },
     {
       "date": "2026-09-30",
@@ -48,14 +42,11 @@
       "atm_ce_chg": 552317.0,
       "atm_pe_chg": 221506.0,
       "atm_straddle": 278.3,
-      "atm_pcr_chg_oi": 0.4,
       "full_chain_pcr_oi": 0.65,
       "max_pain": 22700.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 22500.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 1.61,
-      "shift_verdict": "BEARISH_BREAKDOWN"
+      "monthly_atm_pcr": 1.61
     },
     {
       "date": "2026-10-01",
@@ -67,14 +58,11 @@
       "atm_ce_chg": 406293.0,
       "atm_pe_chg": 109564.0,
       "atm_straddle": 260.5,
-      "atm_pcr_chg_oi": 0.27,
       "full_chain_pcr_oi": 0.69,
       "max_pain": 22550.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 22000.0,
       "resistance_1": 22700.0,
-      "monthly_atm_pcr": 1.6,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.6
     },
     {
       "date": "2026-10-05",
@@ -86,14 +74,11 @@
       "atm_ce_chg": 344986.0,
       "atm_pe_chg": 588932.0,
       "atm_straddle": 153.7,
-      "atm_pcr_chg_oi": 1.71,
       "full_chain_pcr_oi": 0.89,
       "max_pain": 22550.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 22500.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 1.2,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.2
     },
     {
       "date": "2026-10-06",
@@ -105,14 +90,11 @@
       "atm_ce_chg": 225569.0,
       "atm_pe_chg": 287666.0,
       "atm_straddle": 301.3,
-      "atm_pcr_chg_oi": 1.28,
       "full_chain_pcr_oi": 1.13,
       "max_pain": 22700.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 22700.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 1.07,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.07
     },
     {
       "date": "2026-10-07",
@@ -124,14 +106,11 @@
       "atm_ce_chg": 520729.0,
       "atm_pe_chg": 140730.0,
       "atm_straddle": 279.2,
-      "atm_pcr_chg_oi": 0.27,
       "full_chain_pcr_oi": 0.81,
       "max_pain": 22650.0,
-      "tactical_regime": "STRONG_BEARISH_EXPANSION",
       "support_1": 22600.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 1.14,
-      "shift_verdict": "BEARISH_BREAKDOWN"
+      "monthly_atm_pcr": 1.14
     },
     {
       "date": "2026-10-08",
@@ -143,14 +122,11 @@
       "atm_ce_chg": 867638.0,
       "atm_pe_chg": 54974.0,
       "atm_straddle": 286.9,
-      "atm_pcr_chg_oi": 0.06,
       "full_chain_pcr_oi": 0.62,
       "max_pain": 22400.0,
-      "tactical_regime": "STRONG_BEARISH_EXPANSION",
       "support_1": 22000.0,
       "resistance_1": 22700.0,
-      "monthly_atm_pcr": 1.44,
-      "shift_verdict": "BEAR_CONTINUATION"
+      "monthly_atm_pcr": 1.44
     },
     {
       "date": "2026-10-09",
@@ -162,14 +138,11 @@
       "atm_ce_chg": -555868.0,
       "atm_pe_chg": 743487.0,
       "atm_straddle": 211.8,
-      "atm_pcr_chg_oi": 9.99,
       "full_chain_pcr_oi": 1.28,
       "max_pain": 22500.0,
-      "tactical_regime": "MILD_BULLISH_BIAS",
       "support_1": 22500.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 1.11,
-      "shift_verdict": "BULLISH_REVERSAL"
+      "monthly_atm_pcr": 1.11
     },
     {
       "date": "2026-10-12",
@@ -181,14 +154,11 @@
       "atm_ce_chg": 1194093.0,
       "atm_pe_chg": -249245.0,
       "atm_straddle": 150.4,
-      "atm_pcr_chg_oi": 0.0,
       "full_chain_pcr_oi": 0.59,
       "max_pain": 22400.0,
-      "tactical_regime": "STRONG_BEARISH_EXPANSION",
       "support_1": 22000.0,
       "resistance_1": 22600.0,
-      "monthly_atm_pcr": 1.26,
-      "shift_verdict": "BEARISH_REVERSAL"
+      "monthly_atm_pcr": 1.26
     },
     {
       "date": "2026-10-13",
@@ -200,14 +170,11 @@
       "atm_ce_chg": 189341.0,
       "atm_pe_chg": 496902.0,
       "atm_straddle": 328.9,
-      "atm_pcr_chg_oi": 2.62,
       "full_chain_pcr_oi": 1.39,
       "max_pain": 22700.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 22500.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 0.93,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.93
     },
     {
       "date": "2026-10-14",
@@ -219,14 +186,11 @@
       "atm_ce_chg": 489828.0,
       "atm_pe_chg": 56705.0,
       "atm_straddle": 279.2,
-      "atm_pcr_chg_oi": 0.12,
       "full_chain_pcr_oi": 0.86,
       "max_pain": 22600.0,
-      "tactical_regime": "STRONG_BEARISH_EXPANSION",
       "support_1": 22500.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 0.97,
-      "shift_verdict": "BEARISH_BREAKDOWN"
+      "monthly_atm_pcr": 0.97
     },
     {
       "date": "2026-10-15",
@@ -238,14 +202,11 @@
       "atm_ce_chg": -307434.0,
       "atm_pe_chg": 807102.0,
       "atm_straddle": 231.8,
-      "atm_pcr_chg_oi": 9.99,
       "full_chain_pcr_oi": 1.66,
       "max_pain": 22900.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 22500.0,
       "resistance_1": 23500.0,
-      "monthly_atm_pcr": 0.88,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.88
     },
     {
       "date": "2026-10-16",
@@ -257,14 +218,11 @@
       "atm_ce_chg": 281053.0,
       "atm_pe_chg": 507750.0,
       "atm_straddle": 183.4,
-      "atm_pcr_chg_oi": 1.81,
       "full_chain_pcr_oi": 1.32,
       "max_pain": 23050.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 22700.0,
       "resistance_1": 23500.0,
-      "monthly_atm_pcr": 0.77,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.77
     },
     {
       "date": "2026-10-19",
@@ -276,14 +234,11 @@
       "atm_ce_chg": 345652.0,
       "atm_pe_chg": 136910.0,
       "atm_straddle": 342.4,
-      "atm_pcr_chg_oi": 0.4,
       "full_chain_pcr_oi": 0.88,
       "max_pain": 23000.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 22500.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 0.92,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.92
     },
     {
       "date": "2026-10-21",
@@ -295,14 +250,11 @@
       "atm_ce_chg": 674084.0,
       "atm_pe_chg": 158674.0,
       "atm_straddle": 336.3,
-      "atm_pcr_chg_oi": 0.24,
       "full_chain_pcr_oi": 0.7,
       "max_pain": 22900.0,
-      "tactical_regime": "STRONG_BEARISH_EXPANSION",
       "support_1": 22500.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 0.69,
-      "shift_verdict": "BEARISH_BREAKDOWN"
+      "monthly_atm_pcr": 0.69
     },
     {
       "date": "2026-10-22",
@@ -314,14 +266,11 @@
       "atm_ce_chg": 2370.0,
       "atm_pe_chg": 61529.0,
       "atm_straddle": 306.2,
-      "atm_pcr_chg_oi": 9.99,
       "full_chain_pcr_oi": 0.82,
       "max_pain": 22850.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 22500.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 0.91,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.91
     },
     {
       "date": "2026-10-23",
@@ -333,14 +282,11 @@
       "atm_ce_chg": 442581.0,
       "atm_pe_chg": -48944.0,
       "atm_straddle": 270.1,
-      "atm_pcr_chg_oi": 0.0,
       "full_chain_pcr_oi": 0.74,
       "max_pain": 22700.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 22500.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 0.79,
-      "shift_verdict": "BEARISH_BREAKDOWN"
+      "monthly_atm_pcr": 0.79
     },
     {
       "date": "2026-10-26",
@@ -352,14 +298,11 @@
       "atm_ce_chg": -46504.0,
       "atm_pe_chg": 666296.0,
       "atm_straddle": 194.0,
-      "atm_pcr_chg_oi": 9.99,
       "full_chain_pcr_oi": 1.13,
       "max_pain": 22750.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 22500.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 0.97,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.97
     },
     {
       "date": "2026-10-27",
@@ -371,14 +314,11 @@
       "atm_ce_chg": 238894.0,
       "atm_pe_chg": 161540.0,
       "atm_straddle": 395.1,
-      "atm_pcr_chg_oi": 0.68,
       "full_chain_pcr_oi": 1.01,
       "max_pain": 22750.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 22700.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 1.23,
-      "shift_verdict": "BEARISH_BREAKDOWN"
+      "monthly_atm_pcr": 1.23
     },
     {
       "date": "2026-10-28",
@@ -390,14 +330,11 @@
       "atm_ce_chg": 256763.0,
       "atm_pe_chg": 268627.0,
       "atm_straddle": 358.5,
-      "atm_pcr_chg_oi": 1.05,
       "full_chain_pcr_oi": 1.04,
       "max_pain": 22700.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 22500.0,
       "resistance_1": 23000.0,
-      "monthly_atm_pcr": 1.22,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.22
     },
     {
       "date": "2026-10-29",
@@ -409,14 +346,11 @@
       "atm_ce_chg": 45708.0,
       "atm_pe_chg": 600109.0,
       "atm_straddle": 279.7,
-      "atm_pcr_chg_oi": 9.99,
       "full_chain_pcr_oi": 1.44,
       "max_pain": 22900.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 22700.0,
       "resistance_1": 23400.0,
-      "monthly_atm_pcr": 1.1,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.1
     },
     {
       "date": "2026-10-30",
@@ -428,14 +362,11 @@
       "atm_ce_chg": 67952.0,
       "atm_pe_chg": 370549.0,
       "atm_straddle": 231.2,
-      "atm_pcr_chg_oi": 5.45,
       "full_chain_pcr_oi": 1.62,
       "max_pain": 23000.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 22700.0,
       "resistance_1": 23500.0,
-      "monthly_atm_pcr": 0.9,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.9
     },
     {
       "date": "2026-11-02",
@@ -447,14 +378,11 @@
       "atm_ce_chg": 5749.0,
       "atm_pe_chg": 763837.0,
       "atm_straddle": 173.7,
-      "atm_pcr_chg_oi": 9.99,
       "full_chain_pcr_oi": 1.67,
       "max_pain": 23250.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 23000.0,
       "resistance_1": 23500.0,
-      "monthly_atm_pcr": 0.76,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.76
     },
     {
       "date": "2026-11-03",
@@ -466,14 +394,11 @@
       "atm_ce_chg": 225892.0,
       "atm_pe_chg": 342262.0,
       "atm_straddle": 376.2,
-      "atm_pcr_chg_oi": 1.52,
       "full_chain_pcr_oi": 1.14,
       "max_pain": 23600.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 23600.0,
       "resistance_1": 24000.0,
-      "monthly_atm_pcr": 0.64,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.64
     },
     {
       "date": "2026-11-04",
@@ -485,14 +410,11 @@
       "atm_ce_chg": 314984.0,
       "atm_pe_chg": 398724.0,
       "atm_straddle": 332.9,
-      "atm_pcr_chg_oi": 1.27,
       "full_chain_pcr_oi": 1.07,
       "max_pain": 23800.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 23500.0,
       "resistance_1": 24000.0,
-      "monthly_atm_pcr": 0.72,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.72
     },
     {
       "date": "2026-11-05",
@@ -504,14 +426,11 @@
       "atm_ce_chg": -80840.0,
       "atm_pe_chg": 714046.0,
       "atm_straddle": 326.7,
-      "atm_pcr_chg_oi": 9.99,
       "full_chain_pcr_oi": 1.34,
       "max_pain": 24350.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 24400.0,
       "resistance_1": 25000.0,
-      "monthly_atm_pcr": 0.69,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.69
     },
     {
       "date": "2026-11-06",
@@ -523,14 +442,11 @@
       "atm_ce_chg": -115514.0,
       "atm_pe_chg": 532895.0,
       "atm_straddle": 364.0,
-      "atm_pcr_chg_oi": 9.99,
       "full_chain_pcr_oi": 1.65,
       "max_pain": 24700.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 24600.0,
       "resistance_1": 25000.0,
-      "monthly_atm_pcr": 0.5,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.5
     },
     {
       "date": "2026-11-08",
@@ -542,14 +458,11 @@
       "atm_ce_chg": 190273.0,
       "atm_pe_chg": 177276.0,
       "atm_straddle": 277.0,
-      "atm_pcr_chg_oi": 0.93,
       "full_chain_pcr_oi": 1.27,
       "max_pain": 24800.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 24500.0,
       "resistance_1": 25500.0,
-      "monthly_atm_pcr": 0.69,
-      "shift_verdict": "BEARISH_BREAKDOWN"
+      "monthly_atm_pcr": 0.69
     },
     {
       "date": "2026-11-09",
@@ -561,14 +474,11 @@
       "atm_ce_chg": 173784.0,
       "atm_pe_chg": 174448.0,
       "atm_straddle": 492.4,
-      "atm_pcr_chg_oi": 1.0,
       "full_chain_pcr_oi": 1.14,
       "max_pain": 24800.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 25000.0,
       "resistance_1": 25500.0,
-      "monthly_atm_pcr": 0.68,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.68
     },
     {
       "date": "2026-11-11",
@@ -580,14 +490,11 @@
       "atm_ce_chg": 341697.0,
       "atm_pe_chg": 302313.0,
       "atm_straddle": 458.9,
-      "atm_pcr_chg_oi": 0.88,
       "full_chain_pcr_oi": 0.77,
       "max_pain": 25100.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 25000.0,
       "resistance_1": 25500.0,
-      "monthly_atm_pcr": 0.98,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.98
     },
     {
       "date": "2026-11-12",
@@ -599,14 +506,11 @@
       "atm_ce_chg": 95886.0,
       "atm_pe_chg": 189672.0,
       "atm_straddle": 367.4,
-      "atm_pcr_chg_oi": 1.98,
       "full_chain_pcr_oi": 0.85,
       "max_pain": 25200.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 25000.0,
       "resistance_1": 25500.0,
-      "monthly_atm_pcr": 0.94,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.94
     },
     {
       "date": "2026-11-13",
@@ -618,14 +522,11 @@
       "atm_ce_chg": 261451.0,
       "atm_pe_chg": 66647.0,
       "atm_straddle": 274.4,
-      "atm_pcr_chg_oi": 0.25,
       "full_chain_pcr_oi": 0.83,
       "max_pain": 25100.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 25000.0,
       "resistance_1": 25500.0,
-      "monthly_atm_pcr": 1.04,
-      "shift_verdict": "BEARISH_BREAKDOWN"
+      "monthly_atm_pcr": 1.04
     },
     {
       "date": "2026-11-16",
@@ -637,14 +538,11 @@
       "atm_ce_chg": 261233.0,
       "atm_pe_chg": 430632.0,
       "atm_straddle": 167.9,
-      "atm_pcr_chg_oi": 1.65,
       "full_chain_pcr_oi": 0.94,
       "max_pain": 25200.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 25000.0,
       "resistance_1": 25500.0,
-      "monthly_atm_pcr": 0.97,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.97
     },
     {
       "date": "2026-11-17",
@@ -656,14 +554,11 @@
       "atm_ce_chg": 185819.0,
       "atm_pe_chg": 265294.0,
       "atm_straddle": 365.6,
-      "atm_pcr_chg_oi": 1.43,
       "full_chain_pcr_oi": 1.08,
       "max_pain": 25000.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 25000.0,
       "resistance_1": 25500.0,
-      "monthly_atm_pcr": 0.99,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.99
     },
     {
       "date": "2026-11-18",
@@ -675,14 +570,11 @@
       "atm_ce_chg": 491635.0,
       "atm_pe_chg": 63988.0,
       "atm_straddle": 325.9,
-      "atm_pcr_chg_oi": 0.13,
       "full_chain_pcr_oi": 0.85,
       "max_pain": 25050.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 25000.0,
       "resistance_1": 25500.0,
-      "monthly_atm_pcr": 0.77,
-      "shift_verdict": "BEARISH_BREAKDOWN"
+      "monthly_atm_pcr": 0.77
     },
     {
       "date": "2026-11-19",
@@ -694,14 +586,11 @@
       "atm_ce_chg": -261700.0,
       "atm_pe_chg": 626898.0,
       "atm_straddle": 272.6,
-      "atm_pcr_chg_oi": 9.99,
       "full_chain_pcr_oi": 1.47,
       "max_pain": 25300.0,
-      "tactical_regime": "MILD_BULLISH_BIAS",
       "support_1": 25000.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.09,
-      "shift_verdict": "BULLISH_REVERSAL"
+      "monthly_atm_pcr": 1.09
     },
     {
       "date": "2026-11-20",
@@ -713,14 +602,11 @@
       "atm_ce_chg": -12971.0,
       "atm_pe_chg": 551394.0,
       "atm_straddle": 225.2,
-      "atm_pcr_chg_oi": 9.99,
       "full_chain_pcr_oi": 1.67,
       "max_pain": 25500.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 25500.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 0.92,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.92
     },
     {
       "date": "2026-11-23",
@@ -732,14 +618,11 @@
       "atm_ce_chg": 219714.0,
       "atm_pe_chg": 125499.0,
       "atm_straddle": 499.9,
-      "atm_pcr_chg_oi": 0.57,
       "full_chain_pcr_oi": 0.7,
       "max_pain": 25500.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 25000.0,
       "resistance_1": 25500.0,
-      "monthly_atm_pcr": 1.48,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.48
     },
     {
       "date": "2026-11-25",
@@ -751,14 +634,11 @@
       "atm_ce_chg": 66646.0,
       "atm_pe_chg": 340198.0,
       "atm_straddle": 436.0,
-      "atm_pcr_chg_oi": 5.1,
       "full_chain_pcr_oi": 0.91,
       "max_pain": 25700.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 25500.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.05,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.05
     },
     {
       "date": "2026-11-26",
@@ -770,14 +650,11 @@
       "atm_ce_chg": 127452.0,
       "atm_pe_chg": 253828.0,
       "atm_straddle": 355.1,
-      "atm_pcr_chg_oi": 1.99,
       "full_chain_pcr_oi": 1.03,
       "max_pain": 25800.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 25500.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.0,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.0
     },
     {
       "date": "2026-11-27",
@@ -789,14 +666,11 @@
       "atm_ce_chg": 827369.0,
       "atm_pe_chg": -99344.0,
       "atm_straddle": 302.0,
-      "atm_pcr_chg_oi": 0.0,
       "full_chain_pcr_oi": 0.59,
       "max_pain": 25700.0,
-      "tactical_regime": "STRONG_BEARISH_EXPANSION",
       "support_1": 25500.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.07,
-      "shift_verdict": "BEARISH_BREAKDOWN"
+      "monthly_atm_pcr": 1.07
     },
     {
       "date": "2026-11-30",
@@ -808,14 +682,11 @@
       "atm_ce_chg": -635114.0,
       "atm_pe_chg": 817383.0,
       "atm_straddle": 227.1,
-      "atm_pcr_chg_oi": 9.99,
       "full_chain_pcr_oi": 1.27,
       "max_pain": 25900.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 25800.0,
       "resistance_1": 26500.0,
-      "monthly_atm_pcr": 0.62,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.62
     },
     {
       "date": "2026-12-01",
@@ -827,14 +698,11 @@
       "atm_ce_chg": 222257.0,
       "atm_pe_chg": 225016.0,
       "atm_straddle": 436.4,
-      "atm_pcr_chg_oi": 1.01,
       "full_chain_pcr_oi": 0.9,
       "max_pain": 25950.0,
-      "tactical_regime": "MILD_BULLISH_BIAS",
       "support_1": 25500.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.05,
-      "shift_verdict": "BULLISH_BREAKOUT"
+      "monthly_atm_pcr": 1.05
     },
     {
       "date": "2026-12-02",
@@ -846,14 +714,11 @@
       "atm_ce_chg": 533228.0,
       "atm_pe_chg": 62150.0,
       "atm_straddle": 387.5,
-      "atm_pcr_chg_oi": 0.12,
       "full_chain_pcr_oi": 0.68,
       "max_pain": 25700.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 25700.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.12,
-      "shift_verdict": "BEARISH_REVERSAL"
+      "monthly_atm_pcr": 1.12
     },
     {
       "date": "2026-12-03",
@@ -865,14 +730,11 @@
       "atm_ce_chg": 84799.0,
       "atm_pe_chg": 108176.0,
       "atm_straddle": 344.2,
-      "atm_pcr_chg_oi": 1.28,
       "full_chain_pcr_oi": 0.76,
       "max_pain": 25700.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 25300.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.2,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.2
     },
     {
       "date": "2026-12-04",
@@ -884,14 +746,11 @@
       "atm_ce_chg": 141283.0,
       "atm_pe_chg": 328547.0,
       "atm_straddle": 280.8,
-      "atm_pcr_chg_oi": 2.33,
       "full_chain_pcr_oi": 0.9,
       "max_pain": 25700.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 25500.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.13,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.13
     },
     {
       "date": "2026-12-07",
@@ -903,14 +762,11 @@
       "atm_ce_chg": 104012.0,
       "atm_pe_chg": 686620.0,
       "atm_straddle": 177.4,
-      "atm_pcr_chg_oi": 6.6,
       "full_chain_pcr_oi": 1.29,
       "max_pain": 25800.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 25700.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.02,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.02
     },
     {
       "date": "2026-12-08",
@@ -922,14 +778,11 @@
       "atm_ce_chg": 232373.0,
       "atm_pe_chg": 313204.0,
       "atm_straddle": 395.3,
-      "atm_pcr_chg_oi": 1.35,
       "full_chain_pcr_oi": 0.9,
       "max_pain": 26000.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 26000.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.07,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.07
     },
     {
       "date": "2026-12-09",
@@ -941,14 +794,11 @@
       "atm_ce_chg": 196061.0,
       "atm_pe_chg": 213902.0,
       "atm_straddle": 370.5,
-      "atm_pcr_chg_oi": 1.09,
       "full_chain_pcr_oi": 0.9,
       "max_pain": 26000.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 26000.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.06,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.06
     },
     {
       "date": "2026-12-10",
@@ -960,14 +810,11 @@
       "atm_ce_chg": 674535.0,
       "atm_pe_chg": 107696.0,
       "atm_straddle": 318.0,
-      "atm_pcr_chg_oi": 0.16,
       "full_chain_pcr_oi": 0.61,
       "max_pain": 25850.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 25200.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.16,
-      "shift_verdict": "BEARISH_BREAKDOWN"
+      "monthly_atm_pcr": 1.16
     },
     {
       "date": "2026-12-11",
@@ -979,14 +826,11 @@
       "atm_ce_chg": -354942.0,
       "atm_pe_chg": 641588.0,
       "atm_straddle": 277.4,
-      "atm_pcr_chg_oi": 9.99,
       "full_chain_pcr_oi": 1.23,
       "max_pain": 25900.0,
-      "tactical_regime": "MILD_BULLISH_BIAS",
       "support_1": 25500.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 0.98,
-      "shift_verdict": "BULLISH_REVERSAL"
+      "monthly_atm_pcr": 0.98
     },
     {
       "date": "2026-12-14",
@@ -998,14 +842,11 @@
       "atm_ce_chg": 727495.0,
       "atm_pe_chg": -22558.0,
       "atm_straddle": 202.4,
-      "atm_pcr_chg_oi": 0.0,
       "full_chain_pcr_oi": 0.75,
       "max_pain": 25900.0,
-      "tactical_regime": "STRONG_BEARISH_EXPANSION",
       "support_1": 25500.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 0.91,
-      "shift_verdict": "BEARISH_REVERSAL"
+      "monthly_atm_pcr": 0.91
     },
     {
       "date": "2026-12-15",
@@ -1017,14 +858,11 @@
       "atm_ce_chg": 129952.0,
       "atm_pe_chg": 230608.0,
       "atm_straddle": 390.1,
-      "atm_pcr_chg_oi": 1.77,
       "full_chain_pcr_oi": 0.84,
       "max_pain": 26000.0,
-      "tactical_regime": "MILD_BULLISH_BIAS",
       "support_1": 26000.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 0.99,
-      "shift_verdict": "BULLISH_REVERSAL"
+      "monthly_atm_pcr": 0.99
     },
     {
       "date": "2026-12-16",
@@ -1036,14 +874,11 @@
       "atm_ce_chg": 617502.0,
       "atm_pe_chg": 154164.0,
       "atm_straddle": 359.5,
-      "atm_pcr_chg_oi": 0.25,
       "full_chain_pcr_oi": 0.6,
       "max_pain": 25800.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 25200.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.14,
-      "shift_verdict": "BEARISH_REVERSAL"
+      "monthly_atm_pcr": 1.14
     },
     {
       "date": "2026-12-17",
@@ -1055,14 +890,11 @@
       "atm_ce_chg": 246598.0,
       "atm_pe_chg": 160108.0,
       "atm_straddle": 293.0,
-      "atm_pcr_chg_oi": 0.65,
       "full_chain_pcr_oi": 0.68,
       "max_pain": 25700.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 25500.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.05,
-      "shift_verdict": "BEAR_CONTINUATION"
+      "monthly_atm_pcr": 1.05
     },
     {
       "date": "2026-12-18",
@@ -1074,14 +906,11 @@
       "atm_ce_chg": -46888.0,
       "atm_pe_chg": 372899.0,
       "atm_straddle": 215.6,
-      "atm_pcr_chg_oi": 9.99,
       "full_chain_pcr_oi": 0.92,
       "max_pain": 25750.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 25500.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 1.03,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 1.03
     },
     {
       "date": "2026-12-21",
@@ -1093,14 +922,11 @@
       "atm_ce_chg": 1024495.0,
       "atm_pe_chg": -126934.0,
       "atm_straddle": 151.7,
-      "atm_pcr_chg_oi": 0.0,
       "full_chain_pcr_oi": 0.56,
       "max_pain": 25600.0,
-      "tactical_regime": "STRONG_BEARISH_EXPANSION",
       "support_1": 25500.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 0.92,
-      "shift_verdict": "BEARISH_BREAKDOWN"
+      "monthly_atm_pcr": 0.92
     },
     {
       "date": "2026-12-22",
@@ -1112,14 +938,11 @@
       "atm_ce_chg": 337262.1538461539,
       "atm_pe_chg": 184394.0,
       "atm_straddle": 306.0,
-      "atm_pcr_chg_oi": 0.55,
       "full_chain_pcr_oi": 0.77,
       "max_pain": 25500.0,
-      "tactical_regime": "RANGEBOUND_CONSOLIDATION",
       "support_1": 25500.0,
       "resistance_1": 25500.0,
-      "monthly_atm_pcr": 0.95,
-      "shift_verdict": "RANGEBOUND_CONSOLIDATION"
+      "monthly_atm_pcr": 0.95
     },
     {
       "date": "2026-12-23",
@@ -1131,14 +954,11 @@
       "atm_ce_chg": 282866.07692307694,
       "atm_pe_chg": 266543.6153846154,
       "atm_straddle": 260.2,
-      "atm_pcr_chg_oi": 0.94,
       "full_chain_pcr_oi": 0.83,
       "max_pain": 25500.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 25500.0,
       "resistance_1": 26000.0,
-      "monthly_atm_pcr": 0.78,
-      "shift_verdict": "BEARISH_BREAKDOWN"
+      "monthly_atm_pcr": 0.78
     },
     {
       "date": "2026-12-24",
@@ -1148,16 +968,13 @@
       "active_monthly_expiry": "29-Dec-2026",
       "atm_pcr_oi": 0.78,
       "atm_ce_chg": 601302.8461538461,
-      "atm_pe_chg": -52343.07692307694,
+      "atm_pe_chg": -52343.07692307692,
       "atm_straddle": 215.4,
-      "atm_pcr_chg_oi": 0.0,
       "full_chain_pcr_oi": 0.64,
       "max_pain": 25400.0,
-      "tactical_regime": "MILD_BEARISH_PRESSURE",
       "support_1": 25000.0,
       "resistance_1": 25500.0,
-      "monthly_atm_pcr": 0.78,
-      "shift_verdict": "BEAR_CONTINUATION"
+      "monthly_atm_pcr": 0.78
     }
   ]
 }

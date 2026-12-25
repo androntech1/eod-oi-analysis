@@ -1,40 +1,26 @@
-# 🧠 NIFTY EOD Smart Money & Directional Shift Intelligence
-**Date:** `2026-12-10` | **Market Close:** `10-Dec-2026 15:30:00` | **Weekly Expiry:** `15-Dec-2026` | **Monthly Expiry:** `29-Dec-2026`
+# NIFTY open interest at the close, 2026-12-10
+Nearest expiry: 15-Dec-2026 | Monthly expiry: 29-Dec-2026
 
-> ### 🔻 BREAKDOWN EXPANSION: Support gave way to aggressive Bearish selling!
+| Measure | Value |
+| :--- | ---: |
+| Spot close | 25,719.45 |
+| PCR near spot (ATM ± 10 strikes) | 0.88 |
+| PCR, full chain | 0.61 |
+| PCR near spot, monthly expiry | 1.16 |
+| Call OI change near spot (contracts) | +674,535 |
+| Put OI change near spot (contracts) | +107,696 |
+| Strike with most call OI | 26,000 |
+| Strike with most put OI | 25,200 |
+| Max pain | 25,850 |
+| ATM straddle price | 318.0 |
+| ATM strike ± straddle | 25,382 to 26,018 |
 
-## 📈 Executive Intelligence Card
-![EOD Smart Money OI Intelligence Card](latest_oi_chart.png)
-
-## 🎯 Institutional Playbook & Action Plan for Next Session
-**Market Regime:** `MILD BEARISH PRESSURE` — *Overhead Call supply capping upside rallies. Sell on rise near R1.*
-
-| Tactical Component | Strategy & Trade Trigger |
-| :--- | :--- |
-| 🟢 **Bullish Trigger** | **Break & 15-min sustain above 26,000 -> Triggers Call short covering towards 26,100** |
-| 🔴 **Bearish Trigger** | **Break & 15-min sustain below 25,200 -> Triggers Put writer panic unwinding towards 25,100** |
-| ⚖️ **Straddle Corridor** | **Range corridor: 25,200 - 26,000 (Expect mean reversion within this band until breakout occurs)** |
-| 🎯 **Expected Expiry Band** | **`25,382 - 26,018`** (ATM Straddle: `318.0` pts) |
-| 🛡️ **Major Support Floor (S1)** | **`25,200`** (Highest Put OI concentration) |
-| 🧱 **Major Resistance Wall (R1)** | **`26,000`** (Highest Call OI concentration) |
-
-### ⚡ Trapped Writers & Smart Money Footprint
-- **Risk Alert:** Writers comfortable between Support 25,200 and Resistance 26,000.
-- **Actionable ATM Battleground PCR (ATM ±10):** `0.88` *(Unpolluted by far OTM hedge skew)*
-- **Intraday Additions PCR (ATM ±10):** `0.16` *(Where fresh margin was deployed today)*
-- **Full Chain PCR:** `0.61` *(Included for reference; contains far OTM wing hedges)*
-
-### 🔄 Day-over-Day Migration
-- Spot Close: 25,963.35 -> 25,719.45 (-243.90 pts, -0.94%)
-- Actionable ATM PCR: 1.04 -> 0.88 (-0.16)
-- Max Pain Drift: 26,000 -> 25,850 (-150 pts)
-- Range Migration: Support 25,200 (prev: 26,000) | Resistance 26,000 (prev: 26,000)
-
-### 🗓️ Tactical Weekly vs Structural Monthly Alignment
-- **Weekly Tactical View (15-Dec-2026):** `MILD BEARISH PRESSURE` (ATM PCR: `0.88`)
-- **Monthly Structural View (29-Dec-2026):** `RANGEBOUND CONSOLIDATION` (ATM PCR: `1.16`)
-- **Alignment:** **Tactical divergence detected** between weekly momentum (`MILD BEARISH PRESSURE`) and monthly backdrop (`RANGEBOUND CONSOLIDATION`). Anticipate chop at S1/R1 boundaries.
-
+## Change from the previous session
+- Spot close: 25,963.35 -> 25,719.45 (-243.90 pts, -0.94%)
+- PCR near spot: 1.04 -> 0.88 (-0.16)
+- Max pain: 26,000 -> 25,850 (-150 pts)
+- Most put OI: 26,000 -> 25,200
+- Most call OI: 26,000 -> 26,000
 
 ---
-*Auto-generated from the NSE end-of-day bhavcopy. Interactive charts: https://androntech1.github.io/eod-oi-analysis/*
+*These figures describe positions at the close. They are not a forecast or a trade signal. Source: NSE end-of-day bhavcopy. Interactive charts: https://androntech1.github.io/eod-oi-analysis/*

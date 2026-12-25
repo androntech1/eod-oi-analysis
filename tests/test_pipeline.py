@@ -1,5 +1,6 @@
 """Self-contained verification test for EOD OI Analysis pipeline."""
 import sys
+import tempfile
 from datetime import date
 from pathlib import Path
 
@@ -9,6 +10,7 @@ sys.path.insert(0, str(BASE_DIR))
 
 from src.analyzer import OIAnalyzer
 from src.fetcher import build_bundle
+from src.reporter import OIReporter
 from src.storage import StorageManager
 from src.config import SNAPSHOT_DIR
 
@@ -25,39 +27,19 @@ def test_pipeline():
     max_pain = analyzer._calculate_max_pain(mock_strikes)
     assert max_pain in [22600, 22700, 22800], f"Invalid max pain: {max_pain}"
 
-    # Buildup verification
-    assert analyzer._classify_buildup(10, 5000, is_call=True) == "Long Buildup"
-    assert analyzer._classify_buildup(-10, 5000, is_call=True) == "Short Buildup (Call Writing)"
-    assert analyzer._classify_buildup(10, -5000, is_call=True) == "Short Covering (Bullish Squeeze)"
+    # Price/OI tags state the change only
+    assert analyzer._classify_buildup(10, 5000) == "Price up, OI up"
+    assert analyzer._classify_buildup(-10, 0) == "Price down, OI flat"
 
-    # Flow ratio keeps its direction when a side closes positions
-    flow = analyzer._flow_ratio
-    assert flow(150, 100) == 1.5           # both added: plain ratio
-    assert flow(714046, -80840) == 9.99    # puts added, calls closed: bullish
-    assert flow(-99344, 827369) == 0       # puts closed, calls added: bearish
-    assert flow(-100, -200) == 2           # both closed, more calls: bullish
-    assert flow(0, 0) == 1
-
-    # 2. Test Directional Shift Detection
-    prev_summary = {
-        "underlying_price": 22600.0,
-        "max_pain": 22600.0,
-        "totals": {"atm_pcr_oi": 0.75, "atm_pcr_chg_oi": 0.70},
-        "sentiment": {"verdict": "STRONG_BEARISH"},
-        "sr_levels": {"resistance_1": 22700, "support_1": 22500}
-    }
-
-    curr_summary = {
-        "underlying_price": 22750.0,
-        "max_pain": 22750.0,
-        "totals": {"atm_pcr_oi": 1.25, "atm_pcr_chg_oi": 1.40},
-        "sentiment": {"verdict": "STRONG_BULLISH"},
-        "sr_levels": {"resistance_1": 22900, "support_1": 22700}
-    }
-
-    shift = analyzer.detect_market_shift(curr_summary, prev_summary)
-    assert shift["shift_status"] == "BULLISH_REVERSAL", f"Expected BULLISH_REVERSAL, got {shift['shift_status']}"
-    assert shift["pcr_delta"] == 0.5
+    # 2. Day-over-day lines, including the expiry roll warning
+    def summary(spot, pcr, expiry):
+        return {"underlying_price": spot, "max_pain": spot, "expiry": expiry, "totals": {"atm_pcr_oi": pcr},
+                "sr_levels": {"resistance_1": 22900, "support_1": 22500}}
+    old, new = summary(22600.0, 0.75, "A"), summary(22750.0, 1.25, "A")
+    lines = analyzer.day_over_day(new, old)
+    assert "+150.00 pts" in lines[0] and "(+0.50)" in lines[1] and len(lines) == 5, lines
+    assert "not like for like" in analyzer.day_over_day(new, {**old, "expiry": "B"})[-1]
+    assert analyzer.day_over_day(new, None) == []
 
     # Bhavcopy -> chain: units become contracts, and expiry day advances to the next weekly
     def row(expiry, kind, oi):
@@ -70,6 +52,17 @@ def test_pipeline():
     assert (exp["active_weekly"], exp["active_monthly"], exp["is_expiry_day"]) == ("15-Dec-2026", "29-Dec-2026", True), exp
     leg = bundle["option_chains"]["15-Dec-2026"]["filtered"]["data"][0]["CE"]
     assert (leg["openInterest"], leg["changeinOpenInterest"], leg["lastPrice"], leg["change"]) == (10, -1, 50, -10), leg
+
+    # The report renders and carries no forecast or trade wording
+    chain = bundle["option_chains"]["15-Dec-2026"]
+    weekly = analyzer.analyze_chain(chain, "15-Dec-2026")
+    reporter = OIReporter()
+    with tempfile.TemporaryDirectory() as tmp:
+        reporter.reports_dir = Path(tmp)
+        path = reporter.generate_markdown_report({"weekly_analysis": weekly, "monthly_analysis": weekly, "day_over_day": lines}, "2026-12-08")
+        text = path.read_text(encoding="utf-8").lower()
+    for word in ("bullish", "bearish", "trigger", "trapped", "regime", "support", "resistance", "smart money"):
+        assert word not in text, word
 
     # 3. Test Storage Manager snapshot persistence
     storage = StorageManager()
